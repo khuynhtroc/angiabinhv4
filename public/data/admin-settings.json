@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-28T13:47:20.536Z",
-    "autoPublishedCount": 151,
+    "lastRunAt": "2026-11-28T23:02:08.442Z",
+    "autoPublishedCount": 152,
     "logs": [
+      {
+        "id": "news-log-1795906928442",
+        "timestamp": "2026-11-28T23:02:08.442Z",
+        "trendTitle": "'Cảnh tượng lạ' ở khu Nam TPHCM dù mưa lớn, triều cường dâng cao",
+        "generatedTitle": "'Cảnh tượng lạ' ở khu Nam TPHCM dù mưa lớn, triều cường dâng cao: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/canh-tuong-la-o-khu-nam-tphcm-du-mua-lon-trieu-cuong-dang-cao-5644.html",
+        "wordCount": 805,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1795873640536",
         "timestamp": "2026-11-28T13:47:20.536Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/pho-thu-tuong-yeu-cau-tiep-tuc-ra-soat-cac-mo-vat-lieu-xay-dung-thong-thuong-phuc-vu-cong-trinh-trong-diem-quoc-gia-6932.html",
         "wordCount": 814,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795388521946",
-        "timestamp": "2026-11-22T23:02:01.946Z",
-        "trendTitle": "Có nhà, sân bê tông, chuồng trại: Căn cứ nào xác định đất ở khi làm sổ đỏ?",
-        "generatedTitle": "Có nhà, sân bê tông, chuồng trại: Căn cứ nào xác định đất ở khi làm sổ đỏ?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/co-nha-san-be-tong-chuong-trai-can-cu-nao-xac-dinh-dat-o-khi-lam-so-do-3108.html",
-        "wordCount": 796,
-        "trendScore": 88,
         "status": "published"
       }
     ]
