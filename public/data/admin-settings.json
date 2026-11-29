@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-28T23:02:08.442Z",
-    "autoPublishedCount": 152,
+    "lastRunAt": "2026-11-29T03:24:56.831Z",
+    "autoPublishedCount": 153,
     "logs": [
+      {
+        "id": "news-log-1795922696831",
+        "timestamp": "2026-11-29T03:24:56.831Z",
+        "trendTitle": "Gia tộc doanh nhân 3 thế hệ đứng sau doanh nghiệp có 7.000 nhân sự, mạng lưới hơn 30.000 điểm bán trong và ngoài nước vừa đón nhận điều đặc biệt tại Hà Nội tối 28/11",
+        "generatedTitle": "Gia tộc doanh nhân 3 thế hệ đứng sau doanh nghiệp có 7.000 nhân sự, mạng lưới hơn 30.000 điểm bán trong và ngoài nước vừa đón nhận điều đặc biệt tại Hà Nội tối 28/11: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/gia-toc-doanh-nhan-3-the-he-dung-sau-doanh-nghiep-co-7-000-nhan-su-mang-luoi-hon-30-000-diem-ban-trong-va-ngoai-nuoc-vua-don-nhan-dieu-dac-biet-tai-ha-noi-toi-28-11-0357.html",
+        "wordCount": 822,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1795906928442",
         "timestamp": "2026-11-28T23:02:08.442Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thanh-pho-nho-nhat-viet-nam-chuan-bi-khoi-cong-2-du-an-lon-tai-dac-khu-cat-hai-ben-cang-gan-25-000-ty-dong-co-quy-mo-146-2ha-voi-tong-chieu-dai-cau-ben-1-800-m-6118.html",
         "wordCount": 841,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795404226493",
-        "timestamp": "2026-11-23T03:23:46.493Z",
-        "trendTitle": "Phó Thủ tướng yêu cầu tiếp tục rà soát các mỏ vật liệu xây dựng thông thường phục vụ công trình trọng điểm quốc gia",
-        "generatedTitle": "Phó Thủ tướng yêu cầu tiếp tục rà soát các mỏ vật liệu xây dựng thông thường phục vụ công trình trọng điểm quốc gia: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/pho-thu-tuong-yeu-cau-tiep-tuc-ra-soat-cac-mo-vat-lieu-xay-dung-thong-thuong-phuc-vu-cong-trinh-trong-diem-quoc-gia-6932.html",
-        "wordCount": 814,
-        "trendScore": 92,
         "status": "published"
       }
     ]
