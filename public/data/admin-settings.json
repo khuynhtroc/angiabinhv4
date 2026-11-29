@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-29T03:24:56.831Z",
-    "autoPublishedCount": 153,
+    "lastRunAt": "2026-11-29T05:02:06.297Z",
+    "autoPublishedCount": 154,
     "logs": [
+      {
+        "id": "news-log-1795928526297",
+        "timestamp": "2026-11-29T05:02:06.297Z",
+        "trendTitle": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển",
+        "generatedTitle": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-4817.html",
+        "wordCount": 782,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1795922696831",
         "timestamp": "2026-11-29T03:24:56.831Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/hai-phong-khoi-cong-nha-may-vat-lieu-tinh-khiet-tu-dat-hiem-5621.html",
         "wordCount": 782,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795410118542",
-        "timestamp": "2026-11-23T05:01:58.542Z",
-        "trendTitle": "Thành phố nhỏ nhất Việt Nam chuẩn bị khởi công 2 dự án lớn tại đặc khu Cát Hải: Bến cảng gần 25.000 tỷ đồng có quy mô 146,2ha với tổng chiều dài cầu bến 1.800 m",
-        "generatedTitle": "Thành phố nhỏ nhất Việt Nam chuẩn bị khởi công 2 dự án lớn tại đặc khu Cát Hải: Bến cảng gần 25.000 tỷ đồng có quy mô 146,2ha với tổng chiều dài cầu bến 1.800 m: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thanh-pho-nho-nhat-viet-nam-chuan-bi-khoi-cong-2-du-an-lon-tai-dac-khu-cat-hai-ben-cang-gan-25-000-ty-dong-co-quy-mo-146-2ha-voi-tong-chieu-dai-cau-ben-1-800-m-6118.html",
-        "wordCount": 841,
-        "trendScore": 85,
         "status": "published"
       }
     ]
