@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-29T11:02:24.664Z",
-    "autoPublishedCount": 155,
+    "lastRunAt": "2026-11-29T13:54:36.216Z",
+    "autoPublishedCount": 156,
     "logs": [
+      {
+        "id": "news-log-1795960476216",
+        "timestamp": "2026-11-29T13:54:36.216Z",
+        "trendTitle": "Đã tháo dỡ biển báo tốc độ bất hợp lý trên cao tốc Vân Phong - Nha Trang",
+        "generatedTitle": "Đã tháo dỡ biển báo tốc độ bất hợp lý trên cao tốc Vân Phong - Nha Trang: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/da-thao-do-bien-bao-toc-do-bat-hop-ly-tren-cao-toc-van-phong---nha-trang-2210.html",
+        "wordCount": 798,
+        "trendScore": 78,
+        "status": "published"
+      },
       {
         "id": "news-log-1795950144664",
         "timestamp": "2026-11-29T11:02:24.664Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/cuc-canh-sat-giao-thong-8548.html",
         "wordCount": 747,
         "trendScore": 90,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795447981189",
-        "timestamp": "2026-11-23T15:33:01.189Z",
-        "trendTitle": "Khởi công tổ hợp cảng biển và nhà máy đất hiếm hơn 26.400 tỷ đồng tại Hải Phòng",
-        "generatedTitle": "Khởi công tổ hợp cảng biển và nhà máy đất hiếm hơn 26.400 tỷ đồng tại Hải Phòng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/khoi-cong-to-hop-cang-bien-va-nha-may-dat-hiem-hon-26-400-ty-dong-tai-hai-phong-5412.html",
-        "wordCount": 811,
-        "trendScore": 88,
         "status": "published"
       }
     ]
