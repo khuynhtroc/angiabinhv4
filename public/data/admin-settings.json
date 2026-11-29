@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-29T05:02:06.297Z",
-    "autoPublishedCount": 154,
+    "lastRunAt": "2026-11-29T11:02:24.664Z",
+    "autoPublishedCount": 155,
     "logs": [
+      {
+        "id": "news-log-1795950144664",
+        "timestamp": "2026-11-29T11:02:24.664Z",
+        "trendTitle": "Phường Cát Lái: Vận động người dân bàn giao mặt bằng dự án đường liên cảng Cát Lái - Phú Hữu trước 15-1-2027",
+        "generatedTitle": "Phường Cát Lái: Vận động người dân bàn giao mặt bằng dự án đường liên cảng Cát Lái - Phú Hữu trước 15-1-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phuong-cat-lai-van-dong-nguoi-dan-ban-giao-mat-bang-du-an-duong-lien-cang-cat-lai---phu-huu-truoc-15-1-2027-6639.html",
+        "wordCount": 811,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1795928526297",
         "timestamp": "2026-11-29T05:02:06.297Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/khoi-cong-to-hop-cang-bien-va-nha-may-dat-hiem-hon-26-400-ty-dong-tai-hai-phong-5412.html",
         "wordCount": 811,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795431716168",
-        "timestamp": "2026-11-23T11:01:56.168Z",
-        "trendTitle": "Hải Phòng khởi công nhà máy vật liệu tinh khiết từ đất hiếm",
-        "generatedTitle": "Hải Phòng khởi công nhà máy vật liệu tinh khiết từ đất hiếm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/hai-phong-khoi-cong-nha-may-vat-lieu-tinh-khiet-tu-dat-hiem-5621.html",
-        "wordCount": 782,
-        "trendScore": 92,
         "status": "published"
       }
     ]
