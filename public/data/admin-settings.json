@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-30T05:01:51.570Z",
-    "autoPublishedCount": 159,
+    "lastRunAt": "2026-11-30T11:02:26.320Z",
+    "autoPublishedCount": 160,
     "logs": [
+      {
+        "id": "news-log-1796036546320",
+        "timestamp": "2026-11-30T11:02:26.320Z",
+        "trendTitle": "Phát hiện nhà thầu Việt Nam từng đổ 17.000 m³ bê tông liên tục trong 41 giờ, huy động thêm 6.500 tấn thép để xây móng tòa tháp chọc trời cao nhất cả nước",
+        "generatedTitle": "Phát hiện nhà thầu Việt Nam từng đổ 17.000 m³ bê tông liên tục trong 41 giờ, huy động thêm 6.500 tấn thép để xây móng tòa tháp chọc trời cao nhất cả nước: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phat-hien-nha-thau-viet-nam-tung-do-17-000-m-be-tong-lien-tuc-trong-41-gio-huy-dong-them-6-500-tan-thep-de-xay-mong-toa-thap-choc-troi-cao-nhat-ca-nuoc-1128.html",
+        "wordCount": 801,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796014911570",
         "timestamp": "2026-11-30T05:01:51.570Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thep-nam-kim-muon-rot-them-1-500-ty-dong-vao-cong-ty-con-2317.html",
         "wordCount": 784,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795518151329",
-        "timestamp": "2026-11-24T11:02:31.329Z",
-        "trendTitle": "Thông xe cầu vòm thép lớn nhất Quảng Trị, vốn đầu tư 1.325 tỷ đồng",
-        "generatedTitle": "Thông xe cầu vòm thép lớn nhất Quảng Trị, vốn đầu tư 1.325 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thong-xe-cau-vom-thep-lon-nhat-quang-tri-von-dau-tu-1-325-ty-dong-0777.html",
-        "wordCount": 800,
-        "trendScore": 81,
         "status": "published"
       }
     ]
