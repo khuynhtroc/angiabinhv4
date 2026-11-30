@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-30T11:02:26.320Z",
-    "autoPublishedCount": 160,
+    "lastRunAt": "2026-11-30T16:25:54.453Z",
+    "autoPublishedCount": 161,
     "logs": [
+      {
+        "id": "news-log-1796055954452",
+        "timestamp": "2026-11-30T16:25:54.452Z",
+        "trendTitle": "Hà Nội tìm lời giải căn cơ cho bài toán ùn tắc giao thông",
+        "generatedTitle": "Hà Nội tìm lời giải căn cơ cho bài toán ùn tắc giao thông: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-tim-loi-giai-can-co-cho-bai-toan-un-tac-giao-thong-4935.html",
+        "wordCount": 786,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796036546320",
         "timestamp": "2026-11-30T11:02:26.320Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/hinh-hai-duong-noi-cao-toc-bien-hoa---vung-tau-gan-14-000-ty-sau-hon-1-nam-thi-cong-6701.html",
         "wordCount": 811,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795553867651",
-        "timestamp": "2026-11-24T20:57:47.651Z",
-        "trendTitle": "Thép Nam Kim muốn ‘rót’ thêm 1.500 tỷ đồng vào công ty con",
-        "generatedTitle": "Thép Nam Kim muốn ‘rót’ thêm 1.500 tỷ đồng vào công ty con: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thep-nam-kim-muon-rot-them-1-500-ty-dong-vao-cong-ty-con-2317.html",
-        "wordCount": 784,
-        "trendScore": 85,
         "status": "published"
       }
     ]
