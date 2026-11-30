@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-29T23:02:03.033Z",
-    "autoPublishedCount": 157,
+    "lastRunAt": "2026-11-30T03:52:35.529Z",
+    "autoPublishedCount": 158,
     "logs": [
+      {
+        "id": "news-log-1796010755529",
+        "timestamp": "2026-11-30T03:52:35.529Z",
+        "trendTitle": "Sắp hoàn thành một hạng mục đặc biệt tại siêu sân bay gần 22.000 tỷ đồng do Sun Group xây dựng ở hòn đảo được mệnh danh đẹp nhất châu Á",
+        "generatedTitle": "Sắp hoàn thành một hạng mục đặc biệt tại siêu sân bay gần 22.000 tỷ đồng do Sun Group xây dựng ở hòn đảo được mệnh danh đẹp nhất châu Á: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/sap-hoan-thanh-mot-hang-muc-dac-biet-tai-sieu-san-bay-gan-22-000-ty-dong-do-sun-group-xay-dung-o-hon-dao-duoc-menh-danh-dep-nhat-chau-a-2119.html",
+        "wordCount": 800,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1795993323033",
         "timestamp": "2026-11-29T23:02:03.033Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Vành đai 3 TP.HCM: Tăng tốc thi công, áp lực về đích năm 2026: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/vanh-dai-3-tp-hcm-tang-toc-thi-cong-ap-luc-ve-dich-nam-2026-8991.html",
         "wordCount": 808,
-        "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795496548715",
-        "timestamp": "2026-11-24T05:02:28.715Z",
-        "trendTitle": "Cao tốc Cao Lãnh - An Hữu: Khó về đích trong năm 2026",
-        "generatedTitle": "Cao tốc Cao Lãnh - An Hữu: Khó về đích trong năm 2026: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cao-toc-cao-lanh---an-huu-kho-ve-dich-trong-nam-2026-3669.html",
-        "wordCount": 807,
         "trendScore": 88,
         "status": "published"
       }
