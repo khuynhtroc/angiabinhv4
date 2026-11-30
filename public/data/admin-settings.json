@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-30T16:25:54.453Z",
-    "autoPublishedCount": 161,
+    "lastRunAt": "2026-11-30T23:02:22.538Z",
+    "autoPublishedCount": 162,
     "logs": [
+      {
+        "id": "news-log-1796079742538",
+        "timestamp": "2026-11-30T23:02:22.538Z",
+        "trendTitle": "Tỉnh nhỏ nhất nước ta sắp đầu tư tuyến cao tốc hơn 13.700 tỷ đồng, dài gần 20km kết nối tới siêu sân bay lớn nhất miền Bắc",
+        "generatedTitle": "Tỉnh nhỏ nhất nước ta sắp đầu tư tuyến cao tốc hơn 13.700 tỷ đồng, dài gần 20km kết nối tới siêu sân bay lớn nhất miền Bắc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tinh-nho-nhat-nuoc-ta-sap-dau-tu-tuyen-cao-toc-hon-13-700-ty-dong-dai-gan-20km-ket-noi-toi-sieu-san-bay-lon-nhat-mien-bac-6122.html",
+        "wordCount": 797,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796055954452",
         "timestamp": "2026-11-30T16:25:54.452Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/lan-dau-tien-viet-nam-dua-cong-nghe-hien-dai-vao-tuyen-duong-sat-dai-363-km-sieu-du-an-gan-290-000-ty-dong-co-gi-dac-biet-7062.html",
         "wordCount": 812,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795561350292",
-        "timestamp": "2026-11-24T23:02:30.292Z",
-        "trendTitle": "Hình hài đường nối cao tốc Biên Hòa - Vũng Tàu gần 14.000 tỷ sau hơn 1 năm thi công",
-        "generatedTitle": "Hình hài đường nối cao tốc Biên Hòa - Vũng Tàu gần 14.000 tỷ sau hơn 1 năm thi công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/hinh-hai-duong-noi-cao-toc-bien-hoa---vung-tau-gan-14-000-ty-sau-hon-1-nam-thi-cong-6701.html",
-        "wordCount": 811,
-        "trendScore": 75,
         "status": "published"
       }
     ]
