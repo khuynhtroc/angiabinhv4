@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-11-30T03:52:35.529Z",
-    "autoPublishedCount": 158,
+    "lastRunAt": "2026-11-30T05:01:51.570Z",
+    "autoPublishedCount": 159,
     "logs": [
+      {
+        "id": "news-log-1796014911570",
+        "timestamp": "2026-11-30T05:01:51.570Z",
+        "trendTitle": "Phường Kim Liên cưỡng chế thu hồi đất phục vụ dự án đường Phương Mai - sông Lừ",
+        "generatedTitle": "Phường Kim Liên cưỡng chế thu hồi đất phục vụ dự án đường Phương Mai - sông Lừ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phuong-kim-lien-cuong-che-thu-hoi-dat-phuc-vu-du-an-duong-phuong-mai---song-lu-8954.html",
+        "wordCount": 793,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796010755529",
         "timestamp": "2026-11-30T03:52:35.529Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thong-xe-cau-vom-thep-lon-nhat-quang-tri-von-dau-tu-1-325-ty-dong-0777.html",
         "wordCount": 800,
         "trendScore": 81,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795502270669",
-        "timestamp": "2026-11-24T06:37:50.669Z",
-        "trendTitle": "Vành đai 3 TP.HCM: Tăng tốc thi công, áp lực về đích năm 2026",
-        "generatedTitle": "Vành đai 3 TP.HCM: Tăng tốc thi công, áp lực về đích năm 2026: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/vanh-dai-3-tp-hcm-tang-toc-thi-cong-ap-luc-ve-dich-nam-2026-8991.html",
-        "wordCount": 808,
-        "trendScore": 88,
         "status": "published"
       }
     ]
