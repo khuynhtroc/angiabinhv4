@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-01T11:23:31.163Z",
-    "autoPublishedCount": 165,
+    "lastRunAt": "2026-12-01T23:02:38.304Z",
+    "autoPublishedCount": 166,
     "logs": [
+      {
+        "id": "news-log-1796166158304",
+        "timestamp": "2026-12-01T23:02:38.304Z",
+        "trendTitle": "Nhìn lại quá trình phanh phui sai phạm tại dự án Sân bay Long Thành",
+        "generatedTitle": "Nhìn lại quá trình phanh phui sai phạm tại dự án Sân bay Long Thành: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nhin-lai-qua-trinh-phanh-phui-sai-pham-tai-du-an-san-bay-long-thanh-8524.html",
+        "wordCount": 830,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796124211163",
         "timestamp": "2026-12-01T11:23:31.163Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thu-nghiem-thanh-cong-bien-1-000-m-bun-nao-vet-song-thanh-vat-lieu-dap-nen-cao-toc-1032.html",
         "wordCount": 812,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795638024261",
-        "timestamp": "2026-11-25T20:20:24.261Z",
-        "trendTitle": "Tái hiện nét kiến trúc Chợ Lớn trong nhà phố hiện đại",
-        "generatedTitle": "Tái hiện nét kiến trúc Chợ Lớn trong nhà phố hiện đại: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/tai-hien-net-kien-truc-cho-lon-trong-nha-pho-hien-dai-3970.html",
-        "wordCount": 781,
-        "trendScore": 92,
         "status": "published"
       }
     ]
