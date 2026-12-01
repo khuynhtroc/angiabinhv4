@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-01T05:02:20.462Z",
-    "autoPublishedCount": 163,
+    "lastRunAt": "2026-12-01T11:02:02.464Z",
+    "autoPublishedCount": 164,
     "logs": [
+      {
+        "id": "news-log-1796122922464",
+        "timestamp": "2026-12-01T11:02:02.464Z",
+        "trendTitle": "Đón đầu kết nối sân bay Nội Bài - Gia Bình: Hà Nội tìm lời giải giữ chân khách trung chuyển",
+        "generatedTitle": "Đón đầu kết nối sân bay Nội Bài - Gia Bình: Hà Nội tìm lời giải giữ chân khách trung chuyển: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/don-dau-ket-noi-san-bay-noi-bai---gia-binh-ha-noi-tim-loi-giai-giu-chan-khach-trung-chuyen-7325.html",
+        "wordCount": 829,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796101340462",
         "timestamp": "2026-12-01T05:02:20.462Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/sieu-san-van-dong-81-000-cho-ngoi-lon-gap-doi-san-my-dinh-xac-lap-2-ky-luc-ve-mai-che-von-dau-tu-gan-21-000-ty-dong-du-kien-hoan-thanh-vao-cuoi-nam-2028-2841.html",
         "wordCount": 812,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795583437552",
-        "timestamp": "2026-11-25T05:10:37.552Z",
-        "trendTitle": "Siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD rộng hơn 1.880 ha, cách Hà Nội 40 km đón chuyến bay đặc biệt",
-        "generatedTitle": "Siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD rộng hơn 1.880 ha, cách Hà Nội 40 km đón chuyến bay đặc biệt: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/sieu-san-bay-lon-nhat-mien-bac-von-8-ty-usd-rong-hon-1-880-ha-cach-ha-noi-40-km-don-chuyen-bay-dac-biet-8982.html",
-        "wordCount": 789,
-        "trendScore": 82,
         "status": "published"
       }
     ]
