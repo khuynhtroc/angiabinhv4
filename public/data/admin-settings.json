@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-02T05:02:01.795Z",
-    "autoPublishedCount": 167,
+    "lastRunAt": "2026-12-02T11:02:14.818Z",
+    "autoPublishedCount": 168,
     "logs": [
+      {
+        "id": "news-log-1796209334818",
+        "timestamp": "2026-12-02T11:02:14.818Z",
+        "trendTitle": "Các khối bê tông nặng hàng chục nghìn tấn chìm xuống đáy biển chỉ trong 18 phút, sau đó gần 800 người quyết tâm xây dựng lại và đưa công trình tỷ USD đặc biệt quan trọng về đích",
+        "generatedTitle": "Các khối bê tông nặng hàng chục nghìn tấn chìm xuống đáy biển chỉ trong 18 phút, sau đó gần 800 người quyết tâm xây dựng lại và đưa công trình tỷ USD đặc biệt quan trọng về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/cac-khoi-be-tong-nang-hang-chuc-nghin-tan-chim-xuong-day-bien-chi-trong-18-phut-sau-do-gan-800-nguoi-quyet-tam-xay-dung-lai-va-dua-cong-trinh-ty-usd-dac-biet-quan-trong-ve-dich-0587.html",
+        "wordCount": 820,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796187721795",
         "timestamp": "2026-12-02T05:02:01.795Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/lap-mui-thi-cong-phan-ung-nhanh-vuot-kho-lam-cao-toc-voi-ban-linh-cua-linh-tho-truong-son-7480.html",
         "wordCount": 809,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795667851318",
-        "timestamp": "2026-11-26T04:37:31.318Z",
-        "trendTitle": "Vụ cọc bê tông “bẫy” ghe tàu trên biển Tây: Đã tháo dỡ 15 cọc bê tông lắp đặt sai tọa độ",
-        "generatedTitle": "Vụ cọc bê tông “bẫy” ghe tàu trên biển Tây: Đã tháo dỡ 15 cọc bê tông lắp đặt sai tọa độ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/vu-coc-be-tong-bay-ghe-tau-tren-bien-tay-da-thao-do-15-coc-be-tong-lap-dat-sai-toa-do-6990.html",
-        "wordCount": 795,
-        "trendScore": 92,
         "status": "published"
       }
     ]
