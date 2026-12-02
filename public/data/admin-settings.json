@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-02T17:58:12.151Z",
-    "autoPublishedCount": 169,
+    "lastRunAt": "2026-12-02T23:02:16.366Z",
+    "autoPublishedCount": 170,
     "logs": [
+      {
+        "id": "news-log-1796252536366",
+        "timestamp": "2026-12-02T23:02:16.366Z",
+        "trendTitle": "Trung tâm hành chính TP Cần Thơ dự kiến được khởi công vào quý I-2027",
+        "generatedTitle": "Trung tâm hành chính TP Cần Thơ dự kiến được khởi công vào quý I-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/trung-tam-hanh-chinh-tp-can-tho-du-kien-duoc-khoi-cong-vao-quy-i-2027-1299.html",
+        "wordCount": 781,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796234292151",
         "timestamp": "2026-12-02T17:58:12.151Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-tinh-mo-tuyen-buyt-so-12-ket-noi-huong-khe---ga-vinh-8591.html",
         "wordCount": 787,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795690944805",
-        "timestamp": "2026-11-26T11:02:24.805Z",
-        "trendTitle": "Chung cư cũ TPHCM: \"Chuồng cọp\" treo lơ lửng, hàng quán bịt kín lối thoát",
-        "generatedTitle": "Chung cư cũ TPHCM: \"Chuồng cọp\" treo lơ lửng, hàng quán bịt kín lối thoát: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/chung-cu-cu-tphcm-chuong-cop-treo-lo-lung-hang-quan-bit-kin-loi-thoat-8159.html",
-        "wordCount": 816,
-        "trendScore": 85,
         "status": "published"
       }
     ]
