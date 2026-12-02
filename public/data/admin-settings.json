@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-01T23:02:38.304Z",
-    "autoPublishedCount": 166,
+    "lastRunAt": "2026-12-02T05:02:01.795Z",
+    "autoPublishedCount": 167,
     "logs": [
+      {
+        "id": "news-log-1796187721795",
+        "timestamp": "2026-12-02T05:02:01.795Z",
+        "trendTitle": "Sun Group mất hơn 2 năm xây cáp treo lên \"nóc nhà\" Đông Dương: 35.000 tấn vật liệu được vận chuyển xuyên rừng, 33 cabin đưa khách lên độ cao 3.143 m, lập 2 kỷ lục Guinness",
+        "generatedTitle": "Sun Group mất hơn 2 năm xây cáp treo lên \"nóc nhà\" Đông Dương: 35.000 tấn vật liệu được vận chuyển xuyên rừng, 33 cabin đưa khách lên độ cao 3.143 m, lập 2 kỷ lục Guinness: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/sun-group-mat-hon-2-nam-xay-cap-treo-len-noc-nha-dong-duong-35-000-tan-vat-lieu-duoc-van-chuyen-xuyen-rung-33-cabin-dua-khach-len-do-cao-3-143-m-lap-2-ky-luc-guinness-0775.html",
+        "wordCount": 809,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796166158304",
         "timestamp": "2026-12-01T23:02:38.304Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/vu-coc-be-tong-bay-ghe-tau-tren-bien-tay-da-thao-do-15-coc-be-tong-lap-dat-sai-toa-do-6990.html",
         "wordCount": 795,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795647743341",
-        "timestamp": "2026-11-25T23:02:23.341Z",
-        "trendTitle": "Thử nghiệm thành công biến 1.000 m³ bùn nạo vét sông thành vật liệu đắp nền cao tốc",
-        "generatedTitle": "Thử nghiệm thành công biến 1.000 m³ bùn nạo vét sông thành vật liệu đắp nền cao tốc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thu-nghiem-thanh-cong-bien-1-000-m-bun-nao-vet-song-thanh-vat-lieu-dap-nen-cao-toc-1032.html",
-        "wordCount": 812,
-        "trendScore": 85,
         "status": "published"
       }
     ]
