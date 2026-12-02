@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-02T11:02:14.818Z",
-    "autoPublishedCount": 168,
+    "lastRunAt": "2026-12-02T17:58:12.151Z",
+    "autoPublishedCount": 169,
     "logs": [
+      {
+        "id": "news-log-1796234292151",
+        "timestamp": "2026-12-02T17:58:12.151Z",
+        "trendTitle": "Từ đại lộ cảnh quan đến tái cấu trúc không gian đô thị hai bên sông Hồng",
+        "generatedTitle": "Từ đại lộ cảnh quan đến tái cấu trúc không gian đô thị hai bên sông Hồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tu-dai-lo-canh-quan-den-tai-cau-truc-khong-gian-do-thi-hai-ben-song-hong-2700.html",
+        "wordCount": 798,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796209334818",
         "timestamp": "2026-12-02T11:02:14.818Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/chung-cu-cu-tphcm-chuong-cop-treo-lo-lung-hang-quan-bit-kin-loi-thoat-8159.html",
         "wordCount": 816,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795669345797",
-        "timestamp": "2026-11-26T05:02:25.797Z",
-        "trendTitle": "Lập mũi thi công phản ứng nhanh, vượt khó làm cao tốc với bản lĩnh của lính thợ Trường Sơn",
-        "generatedTitle": "Lập mũi thi công phản ứng nhanh, vượt khó làm cao tốc với bản lĩnh của lính thợ Trường Sơn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/lap-mui-thi-cong-phan-ung-nhanh-vuot-kho-lam-cao-toc-voi-ban-linh-cua-linh-tho-truong-son-7480.html",
-        "wordCount": 809,
-        "trendScore": 88,
         "status": "published"
       }
     ]
