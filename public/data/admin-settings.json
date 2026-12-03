@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-02T23:02:16.366Z",
-    "autoPublishedCount": 170,
+    "lastRunAt": "2026-12-03T05:02:23.872Z",
+    "autoPublishedCount": 171,
     "logs": [
+      {
+        "id": "news-log-1796274143872",
+        "timestamp": "2026-12-03T05:02:23.872Z",
+        "trendTitle": "Đại công trường cầu Trần Hưng Đạo tất bật công nhân thi công phục vụ APEC 2027",
+        "generatedTitle": "Đại công trường cầu Trần Hưng Đạo tất bật công nhân thi công phục vụ APEC 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dai-cong-truong-cau-tran-hung-dao-tat-bat-cong-nhan-thi-cong-phuc-vu-apec-2027-9250.html",
+        "wordCount": 820,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1796252536366",
         "timestamp": "2026-12-02T23:02:16.366Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dai-du-an-nha-may-thep-gan-80-000-ty-dong-cong-suat-20-trieu-tan-nam-khi-hoan-thanh-cua-vingroup-tai-ha-tinh-co-them-cong-trinh-dai-gan-30-km-von-hon-2-244-ty-dong-3588.html",
         "wordCount": 833,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795703876279",
-        "timestamp": "2026-11-26T14:37:56.279Z",
-        "trendTitle": "Hà Tĩnh mở tuyến buýt số 12 kết nối Hương Khê - ga Vinh",
-        "generatedTitle": "Hà Tĩnh mở tuyến buýt số 12 kết nối Hương Khê - ga Vinh: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-tinh-mo-tuyen-buyt-so-12-ket-noi-huong-khe---ga-vinh-8591.html",
-        "wordCount": 787,
-        "trendScore": 78,
         "status": "published"
       }
     ]
