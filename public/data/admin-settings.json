@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-03T21:56:36.399Z",
-    "autoPublishedCount": 173,
+    "lastRunAt": "2026-12-03T23:02:38.144Z",
+    "autoPublishedCount": 174,
     "logs": [
+      {
+        "id": "news-log-1796338958144",
+        "timestamp": "2026-12-03T23:02:38.144Z",
+        "trendTitle": "Chỉ đạo nóng về siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD, rộng gần 2.000 ha, cách Hà Nội 40 km, sẽ hoàn thành một khâu quan trọng ngay trong tháng này",
+        "generatedTitle": "Chỉ đạo nóng về siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD, rộng gần 2.000 ha, cách Hà Nội 40 km, sẽ hoàn thành một khâu quan trọng ngay trong tháng này: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/chi-dao-nong-ve-sieu-san-bay-lon-nhat-mien-bac-von-8-ty-usd-rong-gan-2-000-ha-cach-ha-noi-40-km-se-hoan-thanh-mot-khau-quan-trong-ngay-trong-thang-nay-6161.html",
+        "wordCount": 809,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796334996399",
         "timestamp": "2026-12-03T21:56:36.399Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dai-gia-que-goc-thanh-hoa-tung-thi-cong-vom-thep-lon-nhat-hanh-tinh-gop-mat-lam-cong-trinh-world-cup-vua-co-buoc-di-moi-bat-tay-ngan-hang-quoc-te-nghien-cuu-khoan-tai-tro-50-trieu-usd-de-mo-rong-nha-may-xanh-7471.html",
         "wordCount": 838,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795755743793",
-        "timestamp": "2026-11-27T05:02:23.793Z",
-        "trendTitle": "Cao tốc Hữu Nghị - Chi Lăng tăng tốc về đích, hướng tới khai thác dịp Tết 2027",
-        "generatedTitle": "Cao tốc Hữu Nghị - Chi Lăng tăng tốc về đích, hướng tới khai thác dịp Tết 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cao-toc-huu-nghi---chi-lang-tang-toc-ve-dich-huong-toi-khai-thac-dip-tet-2027-6877.html",
-        "wordCount": 792,
-        "trendScore": 82,
         "status": "published"
       }
     ]
