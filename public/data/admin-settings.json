@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-03T05:02:23.872Z",
-    "autoPublishedCount": 171,
+    "lastRunAt": "2026-12-03T11:02:27.147Z",
+    "autoPublishedCount": 172,
     "logs": [
+      {
+        "id": "news-log-1796295747147",
+        "timestamp": "2026-12-03T11:02:27.147Z",
+        "trendTitle": "Hà Nội khởi công tổ hợp vui chơi giải trí gần 4.000 tỷ đồng tại Sóc Sơn",
+        "generatedTitle": "Hà Nội khởi công tổ hợp vui chơi giải trí gần 4.000 tỷ đồng tại Sóc Sơn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-khoi-cong-to-hop-vui-choi-giai-tri-gan-4-000-ty-dong-tai-soc-son-3344.html",
+        "wordCount": 812,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796274143872",
         "timestamp": "2026-12-03T05:02:23.872Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/pha-do-nha-thi-dau-hon-30-nam-tuoi-tren-khu-dat-vang-tai-thanh-pho-giau-nhat-viet-nam-nhuong-cho-cho-cong-trinh-1-850-ty-dong-suc-chua-4-000-cho-ngoi-du-kien-khoi-cong-nam-2027-6643.html",
         "wordCount": 818,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795734132061",
-        "timestamp": "2026-11-26T23:02:12.061Z",
-        "trendTitle": "Đại dự án nhà máy thép gần 80.000 tỷ đồng công suất 20 triệu tấn/năm khi hoàn thành của Vingroup tại Hà Tĩnh có thêm công trình dài gần 30 km, vốn hơn 2.244 tỷ đồng",
-        "generatedTitle": "Đại dự án nhà máy thép gần 80.000 tỷ đồng công suất 20 triệu tấn/năm khi hoàn thành của Vingroup tại Hà Tĩnh có thêm công trình dài gần 30 km, vốn hơn 2.244 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dai-du-an-nha-may-thep-gan-80-000-ty-dong-cong-suat-20-trieu-tan-nam-khi-hoan-thanh-cua-vingroup-tai-ha-tinh-co-them-cong-trinh-dai-gan-30-km-von-hon-2-244-ty-dong-3588.html",
-        "wordCount": 833,
-        "trendScore": 85,
         "status": "published"
       }
     ]
