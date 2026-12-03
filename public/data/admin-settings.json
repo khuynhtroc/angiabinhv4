@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-03T11:02:27.147Z",
-    "autoPublishedCount": 172,
+    "lastRunAt": "2026-12-03T21:56:36.399Z",
+    "autoPublishedCount": 173,
     "logs": [
+      {
+        "id": "news-log-1796334996399",
+        "timestamp": "2026-12-03T21:56:36.399Z",
+        "trendTitle": "Lương nhân công xây dựng tăng vọt, nhà thầu chịu sức ép chi phí",
+        "generatedTitle": "Lương nhân công xây dựng tăng vọt, nhà thầu chịu sức ép chi phí: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/luong-nhan-cong-xay-dung-tang-vot-nha-thau-chiu-suc-ep-chi-phi-0263.html",
+        "wordCount": 793,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1796295747147",
         "timestamp": "2026-12-03T11:02:27.147Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Cao tốc Hữu Nghị - Chi Lăng tăng tốc về đích, hướng tới khai thác dịp Tết 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/cao-toc-huu-nghi---chi-lang-tang-toc-ve-dich-huong-toi-khai-thac-dip-tet-2027-6877.html",
         "wordCount": 792,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795754438766",
-        "timestamp": "2026-11-27T04:40:38.766Z",
-        "trendTitle": "Phá dỡ nhà thi đấu hơn 30 năm tuổi trên khu đất vàng tại thành phố giàu nhất Việt Nam, nhường chỗ cho công trình 1.850 tỷ đồng, sức chứa 4.000 chỗ ngồi, dự kiến khởi công năm 2027",
-        "generatedTitle": "Phá dỡ nhà thi đấu hơn 30 năm tuổi trên khu đất vàng tại thành phố giàu nhất Việt Nam, nhường chỗ cho công trình 1.850 tỷ đồng, sức chứa 4.000 chỗ ngồi, dự kiến khởi công năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/pha-do-nha-thi-dau-hon-30-nam-tuoi-tren-khu-dat-vang-tai-thanh-pho-giau-nhat-viet-nam-nhuong-cho-cho-cong-trinh-1-850-ty-dong-suc-chua-4-000-cho-ngoi-du-kien-khoi-cong-nam-2027-6643.html",
-        "wordCount": 818,
         "trendScore": 82,
         "status": "published"
       }
