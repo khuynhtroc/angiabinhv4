@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-04T05:02:22.775Z",
-    "autoPublishedCount": 175,
+    "lastRunAt": "2026-12-04T11:02:22.933Z",
+    "autoPublishedCount": 176,
     "logs": [
+      {
+        "id": "news-log-1796382142933",
+        "timestamp": "2026-12-04T11:02:22.933Z",
+        "trendTitle": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam",
+        "generatedTitle": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thanh-pho-giau-nhat-ca-nuoc-sap-co-cau-di-bo-gan-1-000-ty-dong-lop-mat-cau-chi-day-3-cm-ung-dung-cong-nghe-nhat-ban-lan-dau-tien-xuat-hien-tai-viet-nam-1047.html",
+        "wordCount": 813,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796360542775",
         "timestamp": "2026-12-04T05:02:22.775Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/san-van-dong-60-000-cho-ngoi-lon-gap-1-5-lan-san-my-dinh-do-vingroup-xay-dung-dang-lap-mang-xuyen-sang-etfe-tren-mai-vom-thep-khong-lo-nang-8-600-tan-co-the-dong-mo-trong-20-phut-4887.html",
         "wordCount": 817,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795789876203",
-        "timestamp": "2026-11-27T14:31:16.203Z",
-        "trendTitle": "thứ hạng của thép xanh nam định gặp cahn",
-        "generatedTitle": "thứ hạng của thép xanh nam định gặp cahn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thu-hang-cua-thep-xanh-nam-dinh-gap-cahn-0910.html",
-        "wordCount": 755,
-        "trendScore": 100,
         "status": "published"
       }
     ]
