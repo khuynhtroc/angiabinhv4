@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-04T11:02:22.933Z",
-    "autoPublishedCount": 176,
+    "lastRunAt": "2026-12-04T11:23:49.507Z",
+    "autoPublishedCount": 177,
     "logs": [
+      {
+        "id": "news-log-1796383429507",
+        "timestamp": "2026-12-04T11:23:49.507Z",
+        "trendTitle": "Tỷ phú Phạm Nhật Vượng dùng loạt công nghệ đặc biệt để thi công siêu trụ bê tông cao 72m tại SVĐ 135.000 chỗ ngồi lớn nhất hành tinh: Cốp pha trượt hơn 2m/ngày, cảm biến nhiệt và hệ thống giải nhiệt Cooling Pipe",
+        "generatedTitle": "Tỷ phú Phạm Nhật Vượng dùng loạt công nghệ đặc biệt để thi công siêu trụ bê tông cao 72m tại SVĐ 135.000 chỗ ngồi lớn nhất hành tinh: Cốp pha trượt hơn 2m/ngày, cảm biến nhiệt và hệ thống giải nhiệt Cooling Pipe: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ty-phu-pham-nhat-vuong-dung-loat-cong-nghe-dac-biet-de-thi-cong-sieu-tru-be-tong-cao-72m-tai-svd-135-000-cho-ngoi-lon-nhat-hanh-tinh-cop-pha-truot-hon-2m-ngay-cam-bien-nhiet-va-he-thong-giai-nhiet-cooling-pipe-5565.html",
+        "wordCount": 847,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1796382142933",
         "timestamp": "2026-12-04T11:02:22.933Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/qua-nhanh-khoi-mai-thep-nang-gap-1-2-lan-thap-eiffel-da-duoc-dua-len-do-cao-40m-mai-dai-hon-300m-che-phong-dai-tiec-11-050m2-vuot-nhip-khong-cot-81m-lon-nhat-the-gioi-cong-nghe-thuy-si-gop-suc-3683.html",
         "wordCount": 834,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795820547935",
-        "timestamp": "2026-11-27T23:02:27.935Z",
-        "trendTitle": "Sân vận động 60.000 chỗ ngồi, lớn gấp 1,5 lần sân Mỹ Đình do Vingroup xây dựng, đang lắp màng xuyên sáng ETFE trên mái vòm thép khổng lồ nặng 8.600 tấn có thể đóng mở trong 20 phút",
-        "generatedTitle": "Sân vận động 60.000 chỗ ngồi, lớn gấp 1,5 lần sân Mỹ Đình do Vingroup xây dựng, đang lắp màng xuyên sáng ETFE trên mái vòm thép khổng lồ nặng 8.600 tấn có thể đóng mở trong 20 phút: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/san-van-dong-60-000-cho-ngoi-lon-gap-1-5-lan-san-my-dinh-do-vingroup-xay-dung-dang-lap-mang-xuyen-sang-etfe-tren-mai-vom-thep-khong-lo-nang-8-600-tan-co-the-dong-mo-trong-20-phut-4887.html",
-        "wordCount": 817,
-        "trendScore": 85,
         "status": "published"
       }
     ]
