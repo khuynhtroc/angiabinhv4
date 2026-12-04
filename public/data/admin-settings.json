@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-03T23:02:38.144Z",
-    "autoPublishedCount": 174,
+    "lastRunAt": "2026-12-04T05:02:22.775Z",
+    "autoPublishedCount": 175,
     "logs": [
+      {
+        "id": "news-log-1796360542775",
+        "timestamp": "2026-12-04T05:02:22.775Z",
+        "trendTitle": "Toàn cảnh cầu lá dừa bắc qua sông Sài Gòn trước ngày về đích",
+        "generatedTitle": "Toàn cảnh cầu lá dừa bắc qua sông Sài Gòn trước ngày về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/toan-canh-cau-la-dua-bac-qua-song-sai-gon-truoc-ngay-ve-dich-6618.html",
+        "wordCount": 809,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796338958144",
         "timestamp": "2026-12-03T23:02:38.144Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thu-hang-cua-thep-xanh-nam-dinh-gap-cahn-0910.html",
         "wordCount": 755,
         "trendScore": 100,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795777333120",
-        "timestamp": "2026-11-27T11:02:13.120Z",
-        "trendTitle": "Đại gia quê gốc Thanh Hóa từng thi công vòm thép lớn nhất hành tinh, góp mặt làm công trình World Cup…vừa có bước đi mới: Bắt tay ngân hàng quốc tế, nghiên cứu khoản tài trợ 50 triệu USD để mở rộng nhà máy xanh",
-        "generatedTitle": "Đại gia quê gốc Thanh Hóa từng thi công vòm thép lớn nhất hành tinh, góp mặt làm công trình World Cup…vừa có bước đi mới: Bắt tay ngân hàng quốc tế, nghiên cứu khoản tài trợ 50 triệu USD để mở rộng nhà máy xanh: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dai-gia-que-goc-thanh-hoa-tung-thi-cong-vom-thep-lon-nhat-hanh-tinh-gop-mat-lam-cong-trinh-world-cup-vua-co-buoc-di-moi-bat-tay-ngan-hang-quoc-te-nghien-cuu-khoan-tai-tro-50-trieu-usd-de-mo-rong-nha-may-xanh-7471.html",
-        "wordCount": 838,
-        "trendScore": 92,
         "status": "published"
       }
     ]
