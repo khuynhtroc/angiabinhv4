@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-05T03:59:44.912Z",
-    "autoPublishedCount": 179,
+    "lastRunAt": "2026-12-05T05:02:28.338Z",
+    "autoPublishedCount": 180,
     "logs": [
+      {
+        "id": "news-log-1796446948338",
+        "timestamp": "2026-12-05T05:02:28.338Z",
+        "trendTitle": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM",
+        "generatedTitle": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-9324.html",
+        "wordCount": 788,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796443184912",
         "timestamp": "2026-12-05T03:59:44.912Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Liên danh Tập đoàn Tân Á Đại Thành khởi công Dự án Khu đô thị đa mục tiêu gần 300 ha tại Long Biên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/lien-danh-tap-doan-tan-a-dai-thanh-khoi-cong-du-an-khu-do-thi-da-muc-tieu-gan-300-ha-tai-long-bien-9160.html",
         "wordCount": 841,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795863736029",
-        "timestamp": "2026-11-28T11:02:16.029Z",
-        "trendTitle": "Đất rơi vãi, bụi mù mịt trên đường Vành đai 3.5 đoạn qua xã Hoài Đức",
-        "generatedTitle": "Đất rơi vãi, bụi mù mịt trên đường Vành đai 3.5 đoạn qua xã Hoài Đức: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dat-roi-vai-bui-mu-mit-tren-duong-vanh-dai-3-5-doan-qua-xa-hoai-duc-1222.html",
-        "wordCount": 798,
         "trendScore": 82,
         "status": "published"
       }
