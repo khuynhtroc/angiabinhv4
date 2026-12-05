@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-05T13:56:56.558Z",
-    "autoPublishedCount": 182,
+    "lastRunAt": "2026-12-05T23:01:58.173Z",
+    "autoPublishedCount": 183,
     "logs": [
+      {
+        "id": "news-log-1796511718173",
+        "timestamp": "2026-12-05T23:01:58.173Z",
+        "trendTitle": "Đoạn Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng dần thành hình",
+        "generatedTitle": "Đoạn Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng dần thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/doan-vanh-dai-2-5-noi-vu-pham-ham---tran-duy-hung-dan-thanh-hinh-2263.html",
+        "wordCount": 787,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796479016558",
         "timestamp": "2026-12-05T13:56:56.558Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-4817.html",
         "wordCount": 782,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795922696831",
-        "timestamp": "2026-11-29T03:24:56.831Z",
-        "trendTitle": "Gia tộc doanh nhân 3 thế hệ đứng sau doanh nghiệp có 7.000 nhân sự, mạng lưới hơn 30.000 điểm bán trong và ngoài nước vừa đón nhận điều đặc biệt tại Hà Nội tối 28/11",
-        "generatedTitle": "Gia tộc doanh nhân 3 thế hệ đứng sau doanh nghiệp có 7.000 nhân sự, mạng lưới hơn 30.000 điểm bán trong và ngoài nước vừa đón nhận điều đặc biệt tại Hà Nội tối 28/11: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/gia-toc-doanh-nhan-3-the-he-dung-sau-doanh-nghiep-co-7-000-nhan-su-mang-luoi-hon-30-000-diem-ban-trong-va-ngoai-nuoc-vua-don-nhan-dieu-dac-biet-tai-ha-noi-toi-28-11-0357.html",
-        "wordCount": 822,
-        "trendScore": 92,
         "status": "published"
       }
     ]
