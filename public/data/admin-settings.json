@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-04T23:02:05.955Z",
-    "autoPublishedCount": 178,
+    "lastRunAt": "2026-12-05T03:59:44.912Z",
+    "autoPublishedCount": 179,
     "logs": [
+      {
+        "id": "news-log-1796443184912",
+        "timestamp": "2026-12-05T03:59:44.912Z",
+        "trendTitle": "Quá khủng: Huy động 30.000 người xây siêu dự án 47 tỷ USD lớn nhất lịch sử của tỷ phú Phạm Nhật Vượng, SVĐ 135.000 chỗ ngồi lớn nhất hành tinh đã lắp 44.000 tấn thép mái, đại lộ 120m đạt 90%, 5.750ha đã GPMB",
+        "generatedTitle": "Quá khủng: Huy động 30.000 người xây siêu dự án 47 tỷ USD lớn nhất lịch sử của tỷ phú Phạm Nhật Vượng, SVĐ 135.000 chỗ ngồi lớn nhất hành tinh đã lắp 44.000 tấn thép mái, đại lộ 120m đạt 90%, 5.750ha đã GPMB: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/qua-khung-huy-dong-30-000-nguoi-xay-sieu-du-an-47-ty-usd-lon-nhat-lich-su-cua-ty-phu-pham-nhat-vuong-svd-135-000-cho-ngoi-lon-nhat-hanh-tinh-da-lap-44-000-tan-thep-mai-dai-lo-120m-dat-90-5-750ha-da-gpmb-3127.html",
+        "wordCount": 824,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796425325955",
         "timestamp": "2026-12-04T23:02:05.955Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Đất rơi vãi, bụi mù mịt trên đường Vành đai 3.5 đoạn qua xã Hoài Đức: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/dat-roi-vai-bui-mu-mit-tren-duong-vanh-dai-3-5-doan-qua-xa-hoai-duc-1222.html",
         "wordCount": 798,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795842148029",
-        "timestamp": "2026-11-28T05:02:28.029Z",
-        "trendTitle": "Hơn 1.500m³ đất đá đổ sập chắn ngang Quốc lộ 15D",
-        "generatedTitle": "Hơn 1.500m³ đất đá đổ sập chắn ngang Quốc lộ 15D: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/hon-1-500m-dat-da-do-sap-chan-ngang-quoc-lo-15d-1030.html",
-        "wordCount": 794,
         "trendScore": 82,
         "status": "published"
       }
