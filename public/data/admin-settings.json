@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-05T05:02:28.338Z",
-    "autoPublishedCount": 180,
+    "lastRunAt": "2026-12-05T11:02:13.273Z",
+    "autoPublishedCount": 181,
     "logs": [
+      {
+        "id": "news-log-1796468533273",
+        "timestamp": "2026-12-05T11:02:13.273Z",
+        "trendTitle": "Đề nghị khắc phục tình trạng hằn lún, rơi vãi vật liệu trên cao tốc Hà Nội - Thái Nguyên",
+        "generatedTitle": "Đề nghị khắc phục tình trạng hằn lún, rơi vãi vật liệu trên cao tốc Hà Nội - Thái Nguyên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/de-nghi-khac-phuc-tinh-trang-han-lun-roi-vai-vat-lieu-tren-cao-toc-ha-noi---thai-nguyen-6686.html",
+        "wordCount": 795,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1796446948338",
         "timestamp": "2026-12-05T05:02:28.338Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "'Cảnh tượng lạ' ở khu Nam TPHCM dù mưa lớn, triều cường dâng cao: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/canh-tuong-la-o-khu-nam-tphcm-du-mua-lon-trieu-cuong-dang-cao-5644.html",
         "wordCount": 805,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795873640536",
-        "timestamp": "2026-11-28T13:47:20.536Z",
-        "trendTitle": "Liên danh Tập đoàn Tân Á Đại Thành khởi công Dự án Khu đô thị đa mục tiêu gần 300 ha tại Long Biên",
-        "generatedTitle": "Liên danh Tập đoàn Tân Á Đại Thành khởi công Dự án Khu đô thị đa mục tiêu gần 300 ha tại Long Biên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/lien-danh-tap-doan-tan-a-dai-thanh-khoi-cong-du-an-khu-do-thi-da-muc-tieu-gan-300-ha-tai-long-bien-9160.html",
-        "wordCount": 841,
         "trendScore": 82,
         "status": "published"
       }
