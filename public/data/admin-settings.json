@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-05T11:02:13.273Z",
-    "autoPublishedCount": 181,
+    "lastRunAt": "2026-12-05T13:56:56.558Z",
+    "autoPublishedCount": 182,
     "logs": [
+      {
+        "id": "news-log-1796479016558",
+        "timestamp": "2026-12-05T13:56:56.558Z",
+        "trendTitle": "Vì sao nút giao cao tốc Bắc Giang - Lạng Sơn ách tắc cục bộ?",
+        "generatedTitle": "Vì sao nút giao cao tốc Bắc Giang - Lạng Sơn ách tắc cục bộ?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/vi-sao-nut-giao-cao-toc-bac-giang---lang-son-ach-tac-cuc-bo-0438.html",
+        "wordCount": 793,
+        "trendScore": 78,
+        "status": "published"
+      },
       {
         "id": "news-log-1796468533273",
         "timestamp": "2026-12-05T11:02:13.273Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/gia-toc-doanh-nhan-3-the-he-dung-sau-doanh-nghiep-co-7-000-nhan-su-mang-luoi-hon-30-000-diem-ban-trong-va-ngoai-nuoc-vua-don-nhan-dieu-dac-biet-tai-ha-noi-toi-28-11-0357.html",
         "wordCount": 822,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795906928442",
-        "timestamp": "2026-11-28T23:02:08.442Z",
-        "trendTitle": "'Cảnh tượng lạ' ở khu Nam TPHCM dù mưa lớn, triều cường dâng cao",
-        "generatedTitle": "'Cảnh tượng lạ' ở khu Nam TPHCM dù mưa lớn, triều cường dâng cao: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/canh-tuong-la-o-khu-nam-tphcm-du-mua-lon-trieu-cuong-dang-cao-5644.html",
-        "wordCount": 805,
-        "trendScore": 82,
         "status": "published"
       }
     ]
