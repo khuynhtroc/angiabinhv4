@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-06T03:38:40.238Z",
-    "autoPublishedCount": 184,
+    "lastRunAt": "2026-12-06T05:02:20.382Z",
+    "autoPublishedCount": 185,
     "logs": [
+      {
+        "id": "news-log-1796533340382",
+        "timestamp": "2026-12-06T05:02:20.382Z",
+        "trendTitle": "Thái Nguyên đề xuất bổ sung bảng giá đất: Nơi cao nhất 34 triệu đồng/m²",
+        "generatedTitle": "Thái Nguyên đề xuất bổ sung bảng giá đất: Nơi cao nhất 34 triệu đồng/m²: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thai-nguyen-de-xuat-bo-sung-bang-gia-dat-noi-cao-nhat-34-trieu-dong-m-7495.html",
+        "wordCount": 808,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796528320238",
         "timestamp": "2026-12-06T03:38:40.238Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/da-thao-do-bien-bao-toc-do-bat-hop-ly-tren-cao-toc-van-phong---nha-trang-2210.html",
         "wordCount": 798,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795950144664",
-        "timestamp": "2026-11-29T11:02:24.664Z",
-        "trendTitle": "Phường Cát Lái: Vận động người dân bàn giao mặt bằng dự án đường liên cảng Cát Lái - Phú Hữu trước 15-1-2027",
-        "generatedTitle": "Phường Cát Lái: Vận động người dân bàn giao mặt bằng dự án đường liên cảng Cát Lái - Phú Hữu trước 15-1-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/phuong-cat-lai-van-dong-nguoi-dan-ban-giao-mat-bang-du-an-duong-lien-cang-cat-lai---phu-huu-truoc-15-1-2027-6639.html",
-        "wordCount": 811,
-        "trendScore": 82,
         "status": "published"
       }
     ]
