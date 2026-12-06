@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-06T05:02:20.382Z",
-    "autoPublishedCount": 185,
+    "lastRunAt": "2026-12-06T11:02:00.226Z",
+    "autoPublishedCount": 186,
     "logs": [
+      {
+        "id": "news-log-1796554920226",
+        "timestamp": "2026-12-06T11:02:00.226Z",
+        "trendTitle": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách",
+        "generatedTitle": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/de-xuat-lap-quy-hoach-san-bay-quoc-te-ninh-binh-cong-suat-5-trieu-khach-8797.html",
+        "wordCount": 789,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796533340382",
         "timestamp": "2026-12-06T05:02:20.382Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thue-nha-o-ghep-cho-do-tien-hay-o-1-minh-cho-suong-nguoi-co-kinh-nghiem-khang-dinh-o-ghep-chua-chac-da-re-hon-8114.html",
         "wordCount": 789,
         "trendScore": 72,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795960476216",
-        "timestamp": "2026-11-29T13:54:36.216Z",
-        "trendTitle": "Đã tháo dỡ biển báo tốc độ bất hợp lý trên cao tốc Vân Phong - Nha Trang",
-        "generatedTitle": "Đã tháo dỡ biển báo tốc độ bất hợp lý trên cao tốc Vân Phong - Nha Trang: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/da-thao-do-bien-bao-toc-do-bat-hop-ly-tren-cao-toc-van-phong---nha-trang-2210.html",
-        "wordCount": 798,
-        "trendScore": 78,
         "status": "published"
       }
     ]
