@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-06T11:02:00.226Z",
-    "autoPublishedCount": 186,
+    "lastRunAt": "2026-12-06T14:06:22.519Z",
+    "autoPublishedCount": 187,
     "logs": [
+      {
+        "id": "news-log-1796565982519",
+        "timestamp": "2026-12-06T14:06:22.519Z",
+        "trendTitle": "Hà Nội thí điểm điều chỉnh giao thông đường Đỗ Mười - Vành đai 3 từ ngày 6-12",
+        "generatedTitle": "Hà Nội thí điểm điều chỉnh giao thông đường Đỗ Mười - Vành đai 3 từ ngày 6-12: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-thi-diem-dieu-chinh-giao-thong-duong-do-muoi---vanh-dai-3-tu-ngay-6-12-0816.html",
+        "wordCount": 785,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796554920226",
         "timestamp": "2026-12-06T11:02:00.226Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/sap-hoan-thanh-mot-hang-muc-dac-biet-tai-sieu-san-bay-gan-22-000-ty-dong-do-sun-group-xay-dung-o-hon-dao-duoc-menh-danh-dep-nhat-chau-a-2119.html",
         "wordCount": 800,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795993323033",
-        "timestamp": "2026-11-29T23:02:03.033Z",
-        "trendTitle": "“Thuê nhà ở ghép cho đỡ tiền hay ở 1 mình cho sướng?”: Người có kinh nghiệm khẳng định ở ghép chưa chắc đã rẻ hơn",
-        "generatedTitle": "“Thuê nhà ở ghép cho đỡ tiền hay ở 1 mình cho sướng?”: Người có kinh nghiệm khẳng định ở ghép chưa chắc đã rẻ hơn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thue-nha-o-ghep-cho-do-tien-hay-o-1-minh-cho-suong-nguoi-co-kinh-nghiem-khang-dinh-o-ghep-chua-chac-da-re-hon-8114.html",
-        "wordCount": 789,
-        "trendScore": 72,
         "status": "published"
       }
     ]
