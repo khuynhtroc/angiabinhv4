@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-06T14:06:22.519Z",
-    "autoPublishedCount": 187,
+    "lastRunAt": "2026-12-06T23:02:26.750Z",
+    "autoPublishedCount": 188,
     "logs": [
+      {
+        "id": "news-log-1796598146750",
+        "timestamp": "2026-12-06T23:02:26.750Z",
+        "trendTitle": "Lý do UBND tỉnh Thái Nguyên muốn tăng vốn đường kết nối Tuyên Quang lên hơn 12.000 tỷ đồng",
+        "generatedTitle": "Lý do UBND tỉnh Thái Nguyên muốn tăng vốn đường kết nối Tuyên Quang lên hơn 12.000 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ly-do-ubnd-tinh-thai-nguyen-muon-tang-von-duong-ket-noi-tuyen-quang-len-hon-12-000-ty-dong-1058.html",
+        "wordCount": 819,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796565982519",
         "timestamp": "2026-12-06T14:06:22.519Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Phường Kim Liên cưỡng chế thu hồi đất phục vụ dự án đường Phương Mai - sông Lừ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/phuong-kim-lien-cuong-che-thu-hoi-dat-phuc-vu-du-an-duong-phuong-mai---song-lu-8954.html",
         "wordCount": 793,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796010755529",
-        "timestamp": "2026-11-30T03:52:35.529Z",
-        "trendTitle": "Sắp hoàn thành một hạng mục đặc biệt tại siêu sân bay gần 22.000 tỷ đồng do Sun Group xây dựng ở hòn đảo được mệnh danh đẹp nhất châu Á",
-        "generatedTitle": "Sắp hoàn thành một hạng mục đặc biệt tại siêu sân bay gần 22.000 tỷ đồng do Sun Group xây dựng ở hòn đảo được mệnh danh đẹp nhất châu Á: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/sap-hoan-thanh-mot-hang-muc-dac-biet-tai-sieu-san-bay-gan-22-000-ty-dong-do-sun-group-xay-dung-o-hon-dao-duoc-menh-danh-dep-nhat-chau-a-2119.html",
-        "wordCount": 800,
         "trendScore": 82,
         "status": "published"
       }
