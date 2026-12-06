@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-05T23:01:58.173Z",
-    "autoPublishedCount": 183,
+    "lastRunAt": "2026-12-06T03:38:40.238Z",
+    "autoPublishedCount": 184,
     "logs": [
+      {
+        "id": "news-log-1796528320238",
+        "timestamp": "2026-12-06T03:38:40.238Z",
+        "trendTitle": "Nhà bê tông trần với những khoảng vườn xanh xen kẽ",
+        "generatedTitle": "Nhà bê tông trần với những khoảng vườn xanh xen kẽ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nha-be-tong-tran-voi-nhung-khoang-vuon-xanh-xen-ke-7265.html",
+        "wordCount": 805,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796511718173",
         "timestamp": "2026-12-05T23:01:58.173Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/phuong-cat-lai-van-dong-nguoi-dan-ban-giao-mat-bang-du-an-duong-lien-cang-cat-lai---phu-huu-truoc-15-1-2027-6639.html",
         "wordCount": 811,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1795928526297",
-        "timestamp": "2026-11-29T05:02:06.297Z",
-        "trendTitle": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển",
-        "generatedTitle": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-4817.html",
-        "wordCount": 782,
-        "trendScore": 85,
         "status": "published"
       }
     ]
