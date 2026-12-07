@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-07T03:55:19.144Z",
-    "autoPublishedCount": 189,
+    "lastRunAt": "2026-12-07T05:02:11.215Z",
+    "autoPublishedCount": 190,
     "logs": [
+      {
+        "id": "news-log-1796619731215",
+        "timestamp": "2026-12-07T05:02:11.215Z",
+        "trendTitle": "Loạt công trình 'khủng' sắp về đích ở TPHCM",
+        "generatedTitle": "Loạt công trình 'khủng' sắp về đích ở TPHCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/loat-cong-trinh-khung-sap-ve-dich-o-tphcm-3064.html",
+        "wordCount": 811,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796615719144",
         "timestamp": "2026-12-07T03:55:19.144Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-tim-loi-giai-can-co-cho-bai-toan-un-tac-giao-thong-4935.html",
         "wordCount": 786,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796036546320",
-        "timestamp": "2026-11-30T11:02:26.320Z",
-        "trendTitle": "Phát hiện nhà thầu Việt Nam từng đổ 17.000 m³ bê tông liên tục trong 41 giờ, huy động thêm 6.500 tấn thép để xây móng tòa tháp chọc trời cao nhất cả nước",
-        "generatedTitle": "Phát hiện nhà thầu Việt Nam từng đổ 17.000 m³ bê tông liên tục trong 41 giờ, huy động thêm 6.500 tấn thép để xây móng tòa tháp chọc trời cao nhất cả nước: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/phat-hien-nha-thau-viet-nam-tung-do-17-000-m-be-tong-lien-tuc-trong-41-gio-huy-dong-them-6-500-tan-thep-de-xay-mong-toa-thap-choc-troi-cao-nhat-ca-nuoc-1128.html",
-        "wordCount": 801,
-        "trendScore": 92,
         "status": "published"
       }
     ]
