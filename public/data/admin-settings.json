@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-06T23:02:26.750Z",
-    "autoPublishedCount": 188,
+    "lastRunAt": "2026-12-07T03:55:19.144Z",
+    "autoPublishedCount": 189,
     "logs": [
+      {
+        "id": "news-log-1796615719144",
+        "timestamp": "2026-12-07T03:55:19.144Z",
+        "trendTitle": "Thông tin mới nhất về đại đô thị hơn 9.100 ha của Vingroup, sở hữu sân vận động lớn nhất thế giới, thi công mái che 65.000 tấn đạt 70% kết cấu",
+        "generatedTitle": "Thông tin mới nhất về đại đô thị hơn 9.100 ha của Vingroup, sở hữu sân vận động lớn nhất thế giới, thi công mái che 65.000 tấn đạt 70% kết cấu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thong-tin-moi-nhat-ve-dai-do-thi-hon-9-100-ha-cua-vingroup-so-huu-san-van-dong-lon-nhat-the-gioi-thi-cong-mai-che-65-000-tan-dat-70-ket-cau-7264.html",
+        "wordCount": 824,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796598146750",
         "timestamp": "2026-12-06T23:02:26.750Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/phat-hien-nha-thau-viet-nam-tung-do-17-000-m-be-tong-lien-tuc-trong-41-gio-huy-dong-them-6-500-tan-thep-de-xay-mong-toa-thap-choc-troi-cao-nhat-ca-nuoc-1128.html",
         "wordCount": 801,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796014911570",
-        "timestamp": "2026-11-30T05:01:51.570Z",
-        "trendTitle": "Phường Kim Liên cưỡng chế thu hồi đất phục vụ dự án đường Phương Mai - sông Lừ",
-        "generatedTitle": "Phường Kim Liên cưỡng chế thu hồi đất phục vụ dự án đường Phương Mai - sông Lừ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/phuong-kim-lien-cuong-che-thu-hoi-dat-phuc-vu-du-an-duong-phuong-mai---song-lu-8954.html",
-        "wordCount": 793,
-        "trendScore": 82,
         "status": "published"
       }
     ]
