@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-07T16:33:00.896Z",
-    "autoPublishedCount": 192,
+    "lastRunAt": "2026-12-07T23:02:01.543Z",
+    "autoPublishedCount": 193,
     "logs": [
+      {
+        "id": "news-log-1796684521543",
+        "timestamp": "2026-12-07T23:02:01.543Z",
+        "trendTitle": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài",
+        "generatedTitle": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-18-500-tan-gap-1-8-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-7-8-ty-usd-tai-san-bay-rong-gap-2-2-lan-noi-bai-4167.html",
+        "wordCount": 816,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796661180895",
         "timestamp": "2026-12-07T16:33:00.895Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Đón đầu kết nối sân bay Nội Bài - Gia Bình: Hà Nội tìm lời giải giữ chân khách trung chuyển: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/don-dau-ket-noi-san-bay-noi-bai---gia-binh-ha-noi-tim-loi-giai-giu-chan-khach-trung-chuyen-7325.html",
         "wordCount": 829,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796101340462",
-        "timestamp": "2026-12-01T05:02:20.462Z",
-        "trendTitle": "Siêu dự án đường sắt hơn 67 tỷ USD lớn chưa từng có của Việt Nam, tốc độ lên tới 350km/h, kết nối hai thành phố giàu nhất cả nước, vừa có diễn biến mới tại Nghệ An",
-        "generatedTitle": "Siêu dự án đường sắt hơn 67 tỷ USD lớn chưa từng có của Việt Nam, tốc độ lên tới 350km/h, kết nối hai thành phố giàu nhất cả nước, vừa có diễn biến mới tại Nghệ An: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/sieu-du-an-duong-sat-hon-67-ty-usd-lon-chua-tung-co-cua-viet-nam-toc-do-len-toi-350km-h-ket-noi-hai-thanh-pho-giau-nhat-ca-nuoc-vua-co-dien-bien-moi-tai-nghe-an-9247.html",
-        "wordCount": 830,
         "trendScore": 82,
         "status": "published"
       }
