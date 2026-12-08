@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-08T11:02:17.044Z",
-    "autoPublishedCount": 196,
+    "lastRunAt": "2026-12-08T22:11:10.254Z",
+    "autoPublishedCount": 197,
     "logs": [
+      {
+        "id": "news-log-1796767870254",
+        "timestamp": "2026-12-08T22:11:10.254Z",
+        "trendTitle": "Vì sao mặt cầu đi bộ hình lá dừa nước qua sông Sài Gòn cần công nghệ đặc biệt?",
+        "generatedTitle": "Vì sao mặt cầu đi bộ hình lá dừa nước qua sông Sài Gòn cần công nghệ đặc biệt?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/vi-sao-mat-cau-di-bo-hinh-la-dua-nuoc-qua-song-sai-gon-can-cong-nghe-dac-biet-3540.html",
+        "wordCount": 810,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1796727737044",
         "timestamp": "2026-12-08T11:02:17.044Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Các khối bê tông nặng hàng chục nghìn tấn chìm xuống đáy biển chỉ trong 18 phút, sau đó gần 800 người quyết tâm xây dựng lại và đưa công trình tỷ USD đặc biệt quan trọng về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/cac-khoi-be-tong-nang-hang-chuc-nghin-tan-chim-xuong-day-bien-chi-trong-18-phut-sau-do-gan-800-nguoi-quyet-tam-xay-dung-lai-va-dua-cong-trinh-ty-usd-dac-biet-quan-trong-ve-dich-0587.html",
         "wordCount": 820,
-        "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796187721795",
-        "timestamp": "2026-12-02T05:02:01.795Z",
-        "trendTitle": "Sun Group mất hơn 2 năm xây cáp treo lên \"nóc nhà\" Đông Dương: 35.000 tấn vật liệu được vận chuyển xuyên rừng, 33 cabin đưa khách lên độ cao 3.143 m, lập 2 kỷ lục Guinness",
-        "generatedTitle": "Sun Group mất hơn 2 năm xây cáp treo lên \"nóc nhà\" Đông Dương: 35.000 tấn vật liệu được vận chuyển xuyên rừng, 33 cabin đưa khách lên độ cao 3.143 m, lập 2 kỷ lục Guinness: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/sun-group-mat-hon-2-nam-xay-cap-treo-len-noc-nha-dong-duong-35-000-tan-vat-lieu-duoc-van-chuyen-xuyen-rung-33-cabin-dua-khach-len-do-cao-3-143-m-lap-2-ky-luc-guinness-0775.html",
-        "wordCount": 809,
         "trendScore": 92,
         "status": "published"
       }
