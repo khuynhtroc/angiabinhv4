@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-08T05:02:25.548Z",
-    "autoPublishedCount": 194,
+    "lastRunAt": "2026-12-08T07:59:19.387Z",
+    "autoPublishedCount": 195,
     "logs": [
+      {
+        "id": "news-log-1796716759387",
+        "timestamp": "2026-12-08T07:59:19.387Z",
+        "trendTitle": "Đề xuất xây cầu vượt hơn 1.000 tỷ đồng tại nút giao quốc lộ 51 - đường Phước Bình",
+        "generatedTitle": "Đề xuất xây cầu vượt hơn 1.000 tỷ đồng tại nút giao quốc lộ 51 - đường Phước Bình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/de-xuat-xay-cau-vuot-hon-1-000-ty-dong-tai-nut-giao-quoc-lo-51---duong-phuoc-binh-2387.html",
+        "wordCount": 798,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1796706145548",
         "timestamp": "2026-12-08T05:02:25.548Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/nhin-lai-qua-trinh-phanh-phui-sai-pham-tai-du-an-san-bay-long-thanh-8524.html",
         "wordCount": 830,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796124211163",
-        "timestamp": "2026-12-01T11:23:31.163Z",
-        "trendTitle": "Vành đai 2,5 đoạn Vũ Phạm Hàm - Trần Duy Hưng: Tăng tốc thi công, chạy đua về đích",
-        "generatedTitle": "Vành đai 2,5 đoạn Vũ Phạm Hàm - Trần Duy Hưng: Tăng tốc thi công, chạy đua về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/vanh-dai-2-5-doan-vu-pham-ham---tran-duy-hung-tang-toc-thi-cong-chay-dua-ve-dich-6785.html",
-        "wordCount": 790,
-        "trendScore": 82,
         "status": "published"
       }
     ]
