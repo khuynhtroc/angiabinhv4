@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-08T22:11:10.254Z",
-    "autoPublishedCount": 197,
+    "lastRunAt": "2026-12-08T23:02:06.897Z",
+    "autoPublishedCount": 198,
     "logs": [
+      {
+        "id": "news-log-1796770926897",
+        "timestamp": "2026-12-08T23:02:06.897Z",
+        "trendTitle": "Hạ tầng tăng tốc, bất động sản phía Nam đón cơ hội dịch chuyển dòng vốn",
+        "generatedTitle": "Hạ tầng tăng tốc, bất động sản phía Nam đón cơ hội dịch chuyển dòng vốn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-tang-tang-toc-bat-dong-san-phia-nam-don-co-hoi-dich-chuyen-dong-von-9512.html",
+        "wordCount": 800,
+        "trendScore": 78,
+        "status": "published"
+      },
       {
         "id": "news-log-1796767870254",
         "timestamp": "2026-12-08T22:11:10.254Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/tu-dai-lo-canh-quan-den-tai-cau-truc-khong-gian-do-thi-hai-ben-song-hong-2700.html",
         "wordCount": 798,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796209334818",
-        "timestamp": "2026-12-02T11:02:14.818Z",
-        "trendTitle": "Các khối bê tông nặng hàng chục nghìn tấn chìm xuống đáy biển chỉ trong 18 phút, sau đó gần 800 người quyết tâm xây dựng lại và đưa công trình tỷ USD đặc biệt quan trọng về đích",
-        "generatedTitle": "Các khối bê tông nặng hàng chục nghìn tấn chìm xuống đáy biển chỉ trong 18 phút, sau đó gần 800 người quyết tâm xây dựng lại và đưa công trình tỷ USD đặc biệt quan trọng về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cac-khoi-be-tong-nang-hang-chuc-nghin-tan-chim-xuong-day-bien-chi-trong-18-phut-sau-do-gan-800-nguoi-quyet-tam-xay-dung-lai-va-dua-cong-trinh-ty-usd-dac-biet-quan-trong-ve-dich-0587.html",
-        "wordCount": 820,
-        "trendScore": 92,
         "status": "published"
       }
     ]
