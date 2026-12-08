@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-07T23:02:01.543Z",
-    "autoPublishedCount": 193,
+    "lastRunAt": "2026-12-08T05:02:25.548Z",
+    "autoPublishedCount": 194,
     "logs": [
+      {
+        "id": "news-log-1796706145548",
+        "timestamp": "2026-12-08T05:02:25.548Z",
+        "trendTitle": "Thành Điện Hải - hệ thống phòng thủ kiên cố của triều Nguyễn",
+        "generatedTitle": "Thành Điện Hải - hệ thống phòng thủ kiên cố của triều Nguyễn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thanh-dien-hai---he-thong-phong-thu-kien-co-cua-trieu-nguyen-4518.html",
+        "wordCount": 781,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1796684521543",
         "timestamp": "2026-12-07T23:02:01.543Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Vành đai 2,5 đoạn Vũ Phạm Hàm - Trần Duy Hưng: Tăng tốc thi công, chạy đua về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/vanh-dai-2-5-doan-vu-pham-ham---tran-duy-hung-tang-toc-thi-cong-chay-dua-ve-dich-6785.html",
         "wordCount": 790,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796122922464",
-        "timestamp": "2026-12-01T11:02:02.464Z",
-        "trendTitle": "Đón đầu kết nối sân bay Nội Bài - Gia Bình: Hà Nội tìm lời giải giữ chân khách trung chuyển",
-        "generatedTitle": "Đón đầu kết nối sân bay Nội Bài - Gia Bình: Hà Nội tìm lời giải giữ chân khách trung chuyển: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/don-dau-ket-noi-san-bay-noi-bai---gia-binh-ha-noi-tim-loi-giai-giu-chan-khach-trung-chuyen-7325.html",
-        "wordCount": 829,
         "trendScore": 82,
         "status": "published"
       }
