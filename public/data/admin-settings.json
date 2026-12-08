@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-08T07:59:19.387Z",
-    "autoPublishedCount": 195,
+    "lastRunAt": "2026-12-08T11:02:17.044Z",
+    "autoPublishedCount": 196,
     "logs": [
+      {
+        "id": "news-log-1796727737044",
+        "timestamp": "2026-12-08T11:02:17.044Z",
+        "trendTitle": "Thi công cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành gặp 4 nút thắt lớn",
+        "generatedTitle": "Thi công cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành gặp 4 nút thắt lớn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thi-cong-cao-toc-tp-hcm---thu-dau-mot---chon-thanh-gap-4-nut-that-lon-0477.html",
+        "wordCount": 798,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1796716759387",
         "timestamp": "2026-12-08T07:59:19.387Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/sun-group-mat-hon-2-nam-xay-cap-treo-len-noc-nha-dong-duong-35-000-tan-vat-lieu-duoc-van-chuyen-xuyen-rung-33-cabin-dua-khach-len-do-cao-3-143-m-lap-2-ky-luc-guinness-0775.html",
         "wordCount": 809,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796166158304",
-        "timestamp": "2026-12-01T23:02:38.304Z",
-        "trendTitle": "Nhìn lại quá trình phanh phui sai phạm tại dự án Sân bay Long Thành",
-        "generatedTitle": "Nhìn lại quá trình phanh phui sai phạm tại dự án Sân bay Long Thành: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/nhin-lai-qua-trinh-phanh-phui-sai-pham-tai-du-an-san-bay-long-thanh-8524.html",
-        "wordCount": 830,
-        "trendScore": 75,
         "status": "published"
       }
     ]
