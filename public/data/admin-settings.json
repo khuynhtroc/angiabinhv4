@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-09T05:02:03.960Z",
-    "autoPublishedCount": 199,
+    "lastRunAt": "2026-12-09T07:22:15.027Z",
+    "autoPublishedCount": 200,
     "logs": [
+      {
+        "id": "news-log-1796800935027",
+        "timestamp": "2026-12-09T07:22:15.027Z",
+        "trendTitle": "Cận cảnh hợp long đốt vòm đầu tiên, cầu Trần Hưng Đạo tăng tốc về đích",
+        "generatedTitle": "Cận cảnh hợp long đốt vòm đầu tiên, cầu Trần Hưng Đạo tăng tốc về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/can-canh-hop-long-dot-vom-dau-tien-cau-tran-hung-dao-tang-toc-ve-dich-7994.html",
+        "wordCount": 803,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1796792523960",
         "timestamp": "2026-12-09T05:02:03.960Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dai-cong-truong-cau-tran-hung-dao-tat-bat-cong-nhan-thi-cong-phuc-vu-apec-2027-9250.html",
         "wordCount": 820,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796252536366",
-        "timestamp": "2026-12-02T23:02:16.366Z",
-        "trendTitle": "Trung tâm hành chính TP Cần Thơ dự kiến được khởi công vào quý I-2027",
-        "generatedTitle": "Trung tâm hành chính TP Cần Thơ dự kiến được khởi công vào quý I-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/trung-tam-hanh-chinh-tp-can-tho-du-kien-duoc-khoi-cong-vao-quy-i-2027-1299.html",
-        "wordCount": 781,
-        "trendScore": 75,
         "status": "published"
       }
     ]
