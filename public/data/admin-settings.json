@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-09T11:02:17.138Z",
-    "autoPublishedCount": 201,
+    "lastRunAt": "2026-12-09T23:02:21.570Z",
+    "autoPublishedCount": 202,
     "logs": [
+      {
+        "id": "news-log-1796857341570",
+        "timestamp": "2026-12-09T23:02:21.570Z",
+        "trendTitle": "7 cầu vượt sông Hồng đồng loạt tăng tốc thi công trước APEC 2027",
+        "generatedTitle": "7 cầu vượt sông Hồng đồng loạt tăng tốc thi công trước APEC 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/7-cau-vuot-song-hong-dong-loat-tang-toc-thi-cong-truoc-apec-2027-4883.html",
+        "wordCount": 808,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796814137138",
         "timestamp": "2026-12-09T11:02:17.138Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/luong-nhan-cong-xay-dung-tang-vot-nha-thau-chiu-suc-ep-chi-phi-0263.html",
         "wordCount": 793,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796295747147",
-        "timestamp": "2026-12-03T11:02:27.147Z",
-        "trendTitle": "Hà Nội khởi công tổ hợp vui chơi giải trí gần 4.000 tỷ đồng tại Sóc Sơn",
-        "generatedTitle": "Hà Nội khởi công tổ hợp vui chơi giải trí gần 4.000 tỷ đồng tại Sóc Sơn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-khoi-cong-to-hop-vui-choi-giai-tri-gan-4-000-ty-dong-tai-soc-son-3344.html",
-        "wordCount": 812,
-        "trendScore": 82,
         "status": "published"
       }
     ]
