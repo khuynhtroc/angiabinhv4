@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-09T07:22:15.027Z",
-    "autoPublishedCount": 200,
+    "lastRunAt": "2026-12-09T11:02:17.138Z",
+    "autoPublishedCount": 201,
     "logs": [
+      {
+        "id": "news-log-1796814137138",
+        "timestamp": "2026-12-09T11:02:17.138Z",
+        "trendTitle": "Bất ngờ quỹ Mỹ rót 100 triệu USD cho Sunshine Group: Lộ toan tính của ông lớn ôm quỹ đất \"khủng\" tại thủ phủ BĐS hạng sang, nơi tháp Trump Tower đặc biệt nhất Việt Nam sắp khởi công vào năm 2027",
+        "generatedTitle": "Bất ngờ quỹ Mỹ rót 100 triệu USD cho Sunshine Group: Lộ toan tính của ông lớn ôm quỹ đất \"khủng\" tại thủ phủ BĐS hạng sang, nơi tháp Trump Tower đặc biệt nhất Việt Nam sắp khởi công vào năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/bat-ngo-quy-my-rot-100-trieu-usd-cho-sunshine-group-lo-toan-tinh-cua-ong-lon-om-quy-dat-khung-tai-thu-phu-bds-hang-sang-noi-thap-trump-tower-dac-biet-nhat-viet-nam-sap-khoi-cong-vao-nam-2027-6630.html",
+        "wordCount": 837,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796800935027",
         "timestamp": "2026-12-09T07:22:15.027Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-khoi-cong-to-hop-vui-choi-giai-tri-gan-4-000-ty-dong-tai-soc-son-3344.html",
         "wordCount": 812,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796274143872",
-        "timestamp": "2026-12-03T05:02:23.872Z",
-        "trendTitle": "Đại công trường cầu Trần Hưng Đạo tất bật công nhân thi công phục vụ APEC 2027",
-        "generatedTitle": "Đại công trường cầu Trần Hưng Đạo tất bật công nhân thi công phục vụ APEC 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dai-cong-truong-cau-tran-hung-dao-tat-bat-cong-nhan-thi-cong-phuc-vu-apec-2027-9250.html",
-        "wordCount": 820,
-        "trendScore": 85,
         "status": "published"
       }
     ]
