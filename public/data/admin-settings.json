@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-08T23:02:06.897Z",
-    "autoPublishedCount": 198,
+    "lastRunAt": "2026-12-09T05:02:03.960Z",
+    "autoPublishedCount": 199,
     "logs": [
+      {
+        "id": "news-log-1796792523960",
+        "timestamp": "2026-12-09T05:02:03.960Z",
+        "trendTitle": "Dự án mở rộng cao tốc Cam Lộ - La Sơn vào chặng nước rút: Huy động 108 mũi thi công bứt tốc vào những ngày cuối năm",
+        "generatedTitle": "Dự án mở rộng cao tốc Cam Lộ - La Sơn vào chặng nước rút: Huy động 108 mũi thi công bứt tốc vào những ngày cuối năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/du-an-mo-rong-cao-toc-cam-lo---la-son-vao-chang-nuoc-rut-huy-dong-108-mui-thi-cong-but-toc-vao-nhung-ngay-cuoi-nam-5512.html",
+        "wordCount": 842,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796770926897",
         "timestamp": "2026-12-08T23:02:06.897Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/trung-tam-hanh-chinh-tp-can-tho-du-kien-duoc-khoi-cong-vao-quy-i-2027-1299.html",
         "wordCount": 781,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796234292151",
-        "timestamp": "2026-12-02T17:58:12.151Z",
-        "trendTitle": "Từ đại lộ cảnh quan đến tái cấu trúc không gian đô thị hai bên sông Hồng",
-        "generatedTitle": "Từ đại lộ cảnh quan đến tái cấu trúc không gian đô thị hai bên sông Hồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/tu-dai-lo-canh-quan-den-tai-cau-truc-khong-gian-do-thi-hai-ben-song-hong-2700.html",
-        "wordCount": 798,
-        "trendScore": 82,
         "status": "published"
       }
     ]
