@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-10T01:13:47.720Z",
-    "autoPublishedCount": 203,
+    "lastRunAt": "2026-12-10T05:02:09.021Z",
+    "autoPublishedCount": 204,
     "logs": [
+      {
+        "id": "news-log-1796878929021",
+        "timestamp": "2026-12-10T05:02:09.021Z",
+        "trendTitle": "Tân Sơn Nhất và Nội Bài lọt bảng xếp hạng sân bay tốt nhất thế giới",
+        "generatedTitle": "Tân Sơn Nhất và Nội Bài lọt bảng xếp hạng sân bay tốt nhất thế giới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tan-son-nhat-va-noi-bai-lot-bang-xep-hang-san-bay-tot-nhat-the-gioi-6322.html",
+        "wordCount": 811,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796865227720",
         "timestamp": "2026-12-10T01:13:47.720Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/toan-canh-cau-la-dua-bac-qua-song-sai-gon-truoc-ngay-ve-dich-6618.html",
         "wordCount": 809,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796338958144",
-        "timestamp": "2026-12-03T23:02:38.144Z",
-        "trendTitle": "Chỉ đạo nóng về siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD, rộng gần 2.000 ha, cách Hà Nội 40 km, sẽ hoàn thành một khâu quan trọng ngay trong tháng này",
-        "generatedTitle": "Chỉ đạo nóng về siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD, rộng gần 2.000 ha, cách Hà Nội 40 km, sẽ hoàn thành một khâu quan trọng ngay trong tháng này: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/chi-dao-nong-ve-sieu-san-bay-lon-nhat-mien-bac-von-8-ty-usd-rong-gan-2-000-ha-cach-ha-noi-40-km-se-hoan-thanh-mot-khau-quan-trong-ngay-trong-thang-nay-6161.html",
-        "wordCount": 809,
-        "trendScore": 75,
         "status": "published"
       }
     ]
