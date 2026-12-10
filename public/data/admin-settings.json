@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-10T20:28:05.958Z",
-    "autoPublishedCount": 206,
+    "lastRunAt": "2026-12-10T23:02:32.642Z",
+    "autoPublishedCount": 207,
     "logs": [
+      {
+        "id": "news-log-1796943752642",
+        "timestamp": "2026-12-10T23:02:32.642Z",
+        "trendTitle": "Vỉa hè Hà Nội bị đào xới ngổn ngang",
+        "generatedTitle": "Vỉa hè Hà Nội bị đào xới ngổn ngang: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/via-he-ha-noi-bi-dao-xoi-ngon-ngang-4198.html",
+        "wordCount": 786,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1796934485958",
         "timestamp": "2026-12-10T20:28:05.958Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-gap-1-2-lan-thap-eiffel-da-duoc-dua-len-do-cao-40m-viet-nam-sap-so-huu-cong-trinh-co-thiet-ke-ket-cau-vuot-nhip-81m-khong-cot-lon-nhat-the-gioi-voi-toc-do-thi-cong-than-toc-0032.html",
         "wordCount": 823,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796383429507",
-        "timestamp": "2026-12-04T11:23:49.507Z",
-        "trendTitle": "Tỷ phú Phạm Nhật Vượng dùng loạt công nghệ đặc biệt để thi công siêu trụ bê tông cao 72m tại SVĐ 135.000 chỗ ngồi lớn nhất hành tinh: Cốp pha trượt hơn 2m/ngày, cảm biến nhiệt và hệ thống giải nhiệt Cooling Pipe",
-        "generatedTitle": "Tỷ phú Phạm Nhật Vượng dùng loạt công nghệ đặc biệt để thi công siêu trụ bê tông cao 72m tại SVĐ 135.000 chỗ ngồi lớn nhất hành tinh: Cốp pha trượt hơn 2m/ngày, cảm biến nhiệt và hệ thống giải nhiệt Cooling Pipe: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ty-phu-pham-nhat-vuong-dung-loat-cong-nghe-dac-biet-de-thi-cong-sieu-tru-be-tong-cao-72m-tai-svd-135-000-cho-ngoi-lon-nhat-hanh-tinh-cop-pha-truot-hon-2m-ngay-cam-bien-nhiet-va-he-thong-giai-nhiet-cooling-pipe-5565.html",
-        "wordCount": 847,
-        "trendScore": 85,
         "status": "published"
       }
     ]
