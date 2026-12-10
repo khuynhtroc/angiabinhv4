@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-09T23:02:21.570Z",
-    "autoPublishedCount": 202,
+    "lastRunAt": "2026-12-10T01:13:47.720Z",
+    "autoPublishedCount": 203,
     "logs": [
+      {
+        "id": "news-log-1796865227720",
+        "timestamp": "2026-12-10T01:13:47.720Z",
+        "trendTitle": "Ngôi biệt thự hai tầng sử dụng hệ thống kính để đón ánh sáng tự nhiên",
+        "generatedTitle": "Ngôi biệt thự hai tầng sử dụng hệ thống kính để đón ánh sáng tự nhiên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ngoi-biet-thu-hai-tang-su-dung-he-thong-kinh-de-don-anh-sang-tu-nhien-1521.html",
+        "wordCount": 830,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796857341570",
         "timestamp": "2026-12-09T23:02:21.570Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/chi-dao-nong-ve-sieu-san-bay-lon-nhat-mien-bac-von-8-ty-usd-rong-gan-2-000-ha-cach-ha-noi-40-km-se-hoan-thanh-mot-khau-quan-trong-ngay-trong-thang-nay-6161.html",
         "wordCount": 809,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796334996399",
-        "timestamp": "2026-12-03T21:56:36.399Z",
-        "trendTitle": "Lương nhân công xây dựng tăng vọt, nhà thầu chịu sức ép chi phí",
-        "generatedTitle": "Lương nhân công xây dựng tăng vọt, nhà thầu chịu sức ép chi phí: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/luong-nhan-cong-xay-dung-tang-vot-nha-thau-chiu-suc-ep-chi-phi-0263.html",
-        "wordCount": 793,
-        "trendScore": 85,
         "status": "published"
       }
     ]
