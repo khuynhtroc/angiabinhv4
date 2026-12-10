@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-10T11:02:18.092Z",
-    "autoPublishedCount": 205,
+    "lastRunAt": "2026-12-10T20:28:05.958Z",
+    "autoPublishedCount": 206,
     "logs": [
+      {
+        "id": "news-log-1796934485958",
+        "timestamp": "2026-12-10T20:28:05.958Z",
+        "trendTitle": "Quá nhanh: Đại công trình 22.000 tỷ đồng của Sun Group tại hòn đảo được mệnh danh đẹp nhất châu Á dần lộ diện, 9.500 tấm kính đã phủ kín 4 mặt, kết cấu mái gần 33.000 tấn thép cũng đang thành hình",
+        "generatedTitle": "Quá nhanh: Đại công trình 22.000 tỷ đồng của Sun Group tại hòn đảo được mệnh danh đẹp nhất châu Á dần lộ diện, 9.500 tấm kính đã phủ kín 4 mặt, kết cấu mái gần 33.000 tấn thép cũng đang thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/qua-nhanh-dai-cong-trinh-22-000-ty-dong-cua-sun-group-tai-hon-dao-duoc-menh-danh-dep-nhat-chau-a-dan-lo-dien-9-500-tam-kinh-da-phu-kin-4-mat-ket-cau-mai-gan-33-000-tan-thep-cung-dang-thanh-hinh-0472.html",
+        "wordCount": 821,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1796900538092",
         "timestamp": "2026-12-10T11:02:18.092Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ty-phu-pham-nhat-vuong-dung-loat-cong-nghe-dac-biet-de-thi-cong-sieu-tru-be-tong-cao-72m-tai-svd-135-000-cho-ngoi-lon-nhat-hanh-tinh-cop-pha-truot-hon-2m-ngay-cam-bien-nhiet-va-he-thong-giai-nhiet-cooling-pipe-5565.html",
         "wordCount": 847,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796382142933",
-        "timestamp": "2026-12-04T11:02:22.933Z",
-        "trendTitle": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam",
-        "generatedTitle": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thanh-pho-giau-nhat-ca-nuoc-sap-co-cau-di-bo-gan-1-000-ty-dong-lop-mat-cau-chi-day-3-cm-ung-dung-cong-nghe-nhat-ban-lan-dau-tien-xuat-hien-tai-viet-nam-1047.html",
-        "wordCount": 813,
-        "trendScore": 92,
         "status": "published"
       }
     ]
