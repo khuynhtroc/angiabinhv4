@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-10T05:02:09.021Z",
-    "autoPublishedCount": 204,
+    "lastRunAt": "2026-12-10T11:02:18.092Z",
+    "autoPublishedCount": 205,
     "logs": [
+      {
+        "id": "news-log-1796900538092",
+        "timestamp": "2026-12-10T11:02:18.092Z",
+        "trendTitle": "Vành đai 3 TP.HCM: Gỡ nút thắt vật liệu, tăng tốc về đích",
+        "generatedTitle": "Vành đai 3 TP.HCM: Gỡ nút thắt vật liệu, tăng tốc về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/vanh-dai-3-tp-hcm-go-nut-that-vat-lieu-tang-toc-ve-dich-5116.html",
+        "wordCount": 796,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1796878929021",
         "timestamp": "2026-12-10T05:02:09.021Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/thanh-pho-giau-nhat-ca-nuoc-sap-co-cau-di-bo-gan-1-000-ty-dong-lop-mat-cau-chi-day-3-cm-ung-dung-cong-nghe-nhat-ban-lan-dau-tien-xuat-hien-tai-viet-nam-1047.html",
         "wordCount": 813,
-        "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796360542775",
-        "timestamp": "2026-12-04T05:02:22.775Z",
-        "trendTitle": "Toàn cảnh cầu lá dừa bắc qua sông Sài Gòn trước ngày về đích",
-        "generatedTitle": "Toàn cảnh cầu lá dừa bắc qua sông Sài Gòn trước ngày về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/toan-canh-cau-la-dua-bac-qua-song-sai-gon-truoc-ngay-ve-dich-6618.html",
-        "wordCount": 809,
         "trendScore": 92,
         "status": "published"
       }
