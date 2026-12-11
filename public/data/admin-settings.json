@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-11T11:54:13.988Z",
-    "autoPublishedCount": 210,
+    "lastRunAt": "2026-12-11T23:02:21.859Z",
+    "autoPublishedCount": 211,
     "logs": [
+      {
+        "id": "news-log-1797030141859",
+        "timestamp": "2026-12-11T23:02:21.859Z",
+        "trendTitle": "Thống nhất thời điểm khởi công cao tốc gần 29.300 tỷ nối Thái Nguyên – Cao Bằng",
+        "generatedTitle": "Thống nhất thời điểm khởi công cao tốc gần 29.300 tỷ nối Thái Nguyên – Cao Bằng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thong-nhat-thoi-diem-khoi-cong-cao-toc-gan-29-300-ty-noi-thai-nguyen-cao-bang-5632.html",
+        "wordCount": 824,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1796990053988",
         "timestamp": "2026-12-11T11:54:13.988Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/vi-sao-nut-giao-cao-toc-bac-giang---lang-son-ach-tac-cuc-bo-0438.html",
         "wordCount": 793,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796468533273",
-        "timestamp": "2026-12-05T11:02:13.273Z",
-        "trendTitle": "Đề nghị khắc phục tình trạng hằn lún, rơi vãi vật liệu trên cao tốc Hà Nội - Thái Nguyên",
-        "generatedTitle": "Đề nghị khắc phục tình trạng hằn lún, rơi vãi vật liệu trên cao tốc Hà Nội - Thái Nguyên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/de-nghi-khac-phuc-tinh-trang-han-lun-roi-vai-vat-lieu-tren-cao-toc-ha-noi---thai-nguyen-6686.html",
-        "wordCount": 795,
-        "trendScore": 88,
         "status": "published"
       }
     ]
