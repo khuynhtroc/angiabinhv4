@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-11T11:02:07.157Z",
-    "autoPublishedCount": 209,
+    "lastRunAt": "2026-12-11T11:54:13.988Z",
+    "autoPublishedCount": 210,
     "logs": [
+      {
+        "id": "news-log-1796990053988",
+        "timestamp": "2026-12-11T11:54:13.988Z",
+        "trendTitle": "Nghệ An: Hoàn thành tường chắn sóng ven biển trong dự án 370 tỷ đồng",
+        "generatedTitle": "Nghệ An: Hoàn thành tường chắn sóng ven biển trong dự án 370 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nghe-an-hoan-thanh-tuong-chan-song-ven-bien-trong-du-an-370-ty-dong-8005.html",
+        "wordCount": 799,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1796986927157",
         "timestamp": "2026-12-11T11:02:07.157Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/de-nghi-khac-phuc-tinh-trang-han-lun-roi-vai-vat-lieu-tren-cao-toc-ha-noi---thai-nguyen-6686.html",
         "wordCount": 795,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796446948338",
-        "timestamp": "2026-12-05T05:02:28.338Z",
-        "trendTitle": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM",
-        "generatedTitle": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-9324.html",
-        "wordCount": 788,
-        "trendScore": 92,
         "status": "published"
       }
     ]
