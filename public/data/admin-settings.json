@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-10T23:02:32.642Z",
-    "autoPublishedCount": 207,
+    "lastRunAt": "2026-12-11T05:03:17.620Z",
+    "autoPublishedCount": 208,
     "logs": [
+      {
+        "id": "news-log-1796965397620",
+        "timestamp": "2026-12-11T05:03:17.620Z",
+        "trendTitle": "Sân bay Gia Bình: Huy động tối đa nguồn lực, tổ chức nhiều mũi thi công",
+        "generatedTitle": "Sân bay Gia Bình: Huy động tối đa nguồn lực, tổ chức nhiều mũi thi công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/san-bay-gia-binh-huy-dong-toi-da-nguon-luc-to-chuc-nhieu-mui-thi-cong-7351.html",
+        "wordCount": 811,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1796943752642",
         "timestamp": "2026-12-10T23:02:32.642Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/qua-khung-huy-dong-30-000-nguoi-xay-sieu-du-an-47-ty-usd-lon-nhat-lich-su-cua-ty-phu-pham-nhat-vuong-svd-135-000-cho-ngoi-lon-nhat-hanh-tinh-da-lap-44-000-tan-thep-mai-dai-lo-120m-dat-90-5-750ha-da-gpmb-3127.html",
         "wordCount": 824,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796425325955",
-        "timestamp": "2026-12-04T23:02:05.955Z",
-        "trendTitle": "Khối mái thép nặng gấp 1,2 lần tháp Eiffel đã được đưa lên độ cao 40m, Việt Nam sắp sở hữu công trình có thiết kế kết cấu vượt nhịp 81m không cột lớn nhất thế giới với tốc độ thi công thần tốc",
-        "generatedTitle": "Khối mái thép nặng gấp 1,2 lần tháp Eiffel đã được đưa lên độ cao 40m, Việt Nam sắp sở hữu công trình có thiết kế kết cấu vượt nhịp 81m không cột lớn nhất thế giới với tốc độ thi công thần tốc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-gap-1-2-lan-thap-eiffel-da-duoc-dua-len-do-cao-40m-viet-nam-sap-so-huu-cong-trinh-co-thiet-ke-ket-cau-vuot-nhip-81m-khong-cot-lon-nhat-the-gioi-voi-toc-do-thi-cong-than-toc-0032.html",
-        "wordCount": 823,
-        "trendScore": 75,
         "status": "published"
       }
     ]
