@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-11T05:03:17.620Z",
-    "autoPublishedCount": 208,
+    "lastRunAt": "2026-12-11T11:02:07.157Z",
+    "autoPublishedCount": 209,
     "logs": [
+      {
+        "id": "news-log-1796986927157",
+        "timestamp": "2026-12-11T11:02:07.157Z",
+        "trendTitle": "thép xanh nam định đấu với sông lam nghệ an",
+        "generatedTitle": "thép xanh nam định đấu với sông lam nghệ an: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thep-xanh-nam-dinh-dau-voi-song-lam-nghe-an-0689.html",
+        "wordCount": 757,
+        "trendScore": 100,
+        "status": "published"
+      },
       {
         "id": "news-log-1796965397620",
         "timestamp": "2026-12-11T05:03:17.620Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-9324.html",
         "wordCount": 788,
-        "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796443184912",
-        "timestamp": "2026-12-05T03:59:44.912Z",
-        "trendTitle": "Quá khủng: Huy động 30.000 người xây siêu dự án 47 tỷ USD lớn nhất lịch sử của tỷ phú Phạm Nhật Vượng, SVĐ 135.000 chỗ ngồi lớn nhất hành tinh đã lắp 44.000 tấn thép mái, đại lộ 120m đạt 90%, 5.750ha đã GPMB",
-        "generatedTitle": "Quá khủng: Huy động 30.000 người xây siêu dự án 47 tỷ USD lớn nhất lịch sử của tỷ phú Phạm Nhật Vượng, SVĐ 135.000 chỗ ngồi lớn nhất hành tinh đã lắp 44.000 tấn thép mái, đại lộ 120m đạt 90%, 5.750ha đã GPMB: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/qua-khung-huy-dong-30-000-nguoi-xay-sieu-du-an-47-ty-usd-lon-nhat-lich-su-cua-ty-phu-pham-nhat-vuong-svd-135-000-cho-ngoi-lon-nhat-hanh-tinh-da-lap-44-000-tan-thep-mai-dai-lo-120m-dat-90-5-750ha-da-gpmb-3127.html",
-        "wordCount": 824,
         "trendScore": 92,
         "status": "published"
       }
