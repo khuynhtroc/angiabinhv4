@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-12T12:04:17.275Z",
-    "autoPublishedCount": 214,
+    "lastRunAt": "2026-12-12T23:02:18.418Z",
+    "autoPublishedCount": 215,
     "logs": [
+      {
+        "id": "news-log-1797116538418",
+        "timestamp": "2026-12-12T23:02:18.418Z",
+        "trendTitle": "Tỉnh sát vách Hà Nội sắp có tuyến đường gần 20km, vốn đầu tư hơn 13.700 tỷ đồng, xây 11 cây cầu, kết nối với sân bay 5 sao, top 10 thế giới",
+        "generatedTitle": "Tỉnh sát vách Hà Nội sắp có tuyến đường gần 20km, vốn đầu tư hơn 13.700 tỷ đồng, xây 11 cây cầu, kết nối với sân bay 5 sao, top 10 thế giới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tinh-sat-vach-ha-noi-sap-co-tuyen-duong-gan-20km-von-dau-tu-hon-13-700-ty-dong-xay-11-cay-cau-ket-noi-voi-san-bay-5-sao-top-10-the-gioi-8916.html",
+        "wordCount": 802,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1797077057275",
         "timestamp": "2026-12-12T12:04:17.275Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/de-xuat-lap-quy-hoach-san-bay-quoc-te-ninh-binh-cong-suat-5-trieu-khach-8797.html",
         "wordCount": 789,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796533340382",
-        "timestamp": "2026-12-06T05:02:20.382Z",
-        "trendTitle": "Thái Nguyên đề xuất bổ sung bảng giá đất: Nơi cao nhất 34 triệu đồng/m²",
-        "generatedTitle": "Thái Nguyên đề xuất bổ sung bảng giá đất: Nơi cao nhất 34 triệu đồng/m²: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thai-nguyen-de-xuat-bo-sung-bang-gia-dat-noi-cao-nhat-34-trieu-dong-m-7495.html",
-        "wordCount": 808,
         "trendScore": 82,
         "status": "published"
       }
