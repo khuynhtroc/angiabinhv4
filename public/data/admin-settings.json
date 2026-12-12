@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-12T05:02:10.176Z",
-    "autoPublishedCount": 212,
+    "lastRunAt": "2026-12-12T11:02:23.537Z",
+    "autoPublishedCount": 213,
     "logs": [
+      {
+        "id": "news-log-1797073343537",
+        "timestamp": "2026-12-12T11:02:23.537Z",
+        "trendTitle": "Lâm Đồng nghiên cứu tuyến đường ven biển hơn 20.700 tỷ đồng, dài 34,4km, quy mô 6-8 làn xe: Liên danh CII đề xuất phương án thanh toán bằng quỹ đất",
+        "generatedTitle": "Lâm Đồng nghiên cứu tuyến đường ven biển hơn 20.700 tỷ đồng, dài 34,4km, quy mô 6-8 làn xe: Liên danh CII đề xuất phương án thanh toán bằng quỹ đất: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/lam-dong-nghien-cuu-tuyen-duong-ven-bien-hon-20-700-ty-dong-dai-34-4km-quy-mo-6-8-lan-xe-lien-danh-cii-de-xuat-phuong-an-thanh-toan-bang-quy-dat-9111.html",
+        "wordCount": 812,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797051730176",
         "timestamp": "2026-12-12T05:02:10.176Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/nha-be-tong-tran-voi-nhung-khoang-vuon-xanh-xen-ke-7265.html",
         "wordCount": 805,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796511718173",
-        "timestamp": "2026-12-05T23:01:58.173Z",
-        "trendTitle": "Đoạn Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng dần thành hình",
-        "generatedTitle": "Đoạn Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng dần thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/doan-vanh-dai-2-5-noi-vu-pham-ham---tran-duy-hung-dan-thanh-hinh-2263.html",
-        "wordCount": 787,
-        "trendScore": 75,
         "status": "published"
       }
     ]
