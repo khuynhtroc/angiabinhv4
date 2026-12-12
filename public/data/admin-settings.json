@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-11T23:02:21.859Z",
-    "autoPublishedCount": 211,
+    "lastRunAt": "2026-12-12T05:02:10.176Z",
+    "autoPublishedCount": 212,
     "logs": [
+      {
+        "id": "news-log-1797051730176",
+        "timestamp": "2026-12-12T05:02:10.176Z",
+        "trendTitle": "Dàn xe bọc thép, robot AI tại triển lãm quốc phòng 2026",
+        "generatedTitle": "Dàn xe bọc thép, robot AI tại triển lãm quốc phòng 2026: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dan-xe-boc-thep-robot-ai-tai-trien-lam-quoc-phong-2026-4779.html",
+        "wordCount": 777,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797030141859",
         "timestamp": "2026-12-11T23:02:21.859Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/doan-vanh-dai-2-5-noi-vu-pham-ham---tran-duy-hung-dan-thanh-hinh-2263.html",
         "wordCount": 787,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796479016558",
-        "timestamp": "2026-12-05T13:56:56.558Z",
-        "trendTitle": "Vì sao nút giao cao tốc Bắc Giang - Lạng Sơn ách tắc cục bộ?",
-        "generatedTitle": "Vì sao nút giao cao tốc Bắc Giang - Lạng Sơn ách tắc cục bộ?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/vi-sao-nut-giao-cao-toc-bac-giang---lang-son-ach-tac-cuc-bo-0438.html",
-        "wordCount": 793,
-        "trendScore": 78,
         "status": "published"
       }
     ]
