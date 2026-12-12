@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-12T11:02:23.537Z",
-    "autoPublishedCount": 213,
+    "lastRunAt": "2026-12-12T12:04:17.275Z",
+    "autoPublishedCount": 214,
     "logs": [
+      {
+        "id": "news-log-1797077057275",
+        "timestamp": "2026-12-12T12:04:17.275Z",
+        "trendTitle": "TP Đồng Nai: Khởi công Khu công nghiệp Minh Hưng, diện tích gần 485 ha",
+        "generatedTitle": "TP Đồng Nai: Khởi công Khu công nghiệp Minh Hưng, diện tích gần 485 ha: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tp-dong-nai-khoi-cong-khu-cong-nghiep-minh-hung-dien-tich-gan-485-ha-5206.html",
+        "wordCount": 782,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797073343537",
         "timestamp": "2026-12-12T11:02:23.537Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thai-nguyen-de-xuat-bo-sung-bang-gia-dat-noi-cao-nhat-34-trieu-dong-m-7495.html",
         "wordCount": 808,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796528320238",
-        "timestamp": "2026-12-06T03:38:40.238Z",
-        "trendTitle": "Nhà bê tông trần với những khoảng vườn xanh xen kẽ",
-        "generatedTitle": "Nhà bê tông trần với những khoảng vườn xanh xen kẽ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/nha-be-tong-tran-voi-nhung-khoang-vuon-xanh-xen-ke-7265.html",
-        "wordCount": 805,
-        "trendScore": 92,
         "status": "published"
       }
     ]
