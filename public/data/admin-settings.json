@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-13T09:52:55.331Z",
-    "autoPublishedCount": 217,
+    "lastRunAt": "2026-12-13T11:02:09.125Z",
+    "autoPublishedCount": 218,
     "logs": [
+      {
+        "id": "news-log-1797159729125",
+        "timestamp": "2026-12-13T11:02:09.125Z",
+        "trendTitle": "Lạng Sơn đề xuất tuyến đường 8.200 tỷ đi qua 12 xã",
+        "generatedTitle": "Lạng Sơn đề xuất tuyến đường 8.200 tỷ đi qua 12 xã: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/lang-son-de-xuat-tuyen-duong-8-200-ty-di-qua-12-xa-8845.html",
+        "wordCount": 807,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797155575331",
         "timestamp": "2026-12-13T09:52:55.331Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thong-tin-moi-nhat-ve-dai-do-thi-hon-9-100-ha-cua-vingroup-so-huu-san-van-dong-lon-nhat-the-gioi-thi-cong-mai-che-65-000-tan-dat-70-ket-cau-7264.html",
         "wordCount": 824,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796598146750",
-        "timestamp": "2026-12-06T23:02:26.750Z",
-        "trendTitle": "Lý do UBND tỉnh Thái Nguyên muốn tăng vốn đường kết nối Tuyên Quang lên hơn 12.000 tỷ đồng",
-        "generatedTitle": "Lý do UBND tỉnh Thái Nguyên muốn tăng vốn đường kết nối Tuyên Quang lên hơn 12.000 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ly-do-ubnd-tinh-thai-nguyen-muon-tang-von-duong-ket-noi-tuyen-quang-len-hon-12-000-ty-dong-1058.html",
-        "wordCount": 819,
-        "trendScore": 75,
         "status": "published"
       }
     ]
