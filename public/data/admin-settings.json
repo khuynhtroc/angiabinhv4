@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-12T23:02:18.418Z",
-    "autoPublishedCount": 215,
+    "lastRunAt": "2026-12-13T05:02:14.977Z",
+    "autoPublishedCount": 216,
     "logs": [
+      {
+        "id": "news-log-1797138134977",
+        "timestamp": "2026-12-13T05:02:14.977Z",
+        "trendTitle": "Khám phá vẻ đẹp tuyến đường ven sông Hương dự kiến thành phố đi bộ",
+        "generatedTitle": "Khám phá vẻ đẹp tuyến đường ven sông Hương dự kiến thành phố đi bộ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/kham-pha-ve-dep-tuyen-duong-ven-song-huong-du-kien-thanh-pho-di-bo-3732.html",
+        "wordCount": 788,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797116538418",
         "timestamp": "2026-12-12T23:02:18.418Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Hà Nội thí điểm điều chỉnh giao thông đường Đỗ Mười - Vành đai 3 từ ngày 6-12: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/ha-noi-thi-diem-dieu-chinh-giao-thong-duong-do-muoi---vanh-dai-3-tu-ngay-6-12-0816.html",
         "wordCount": 785,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796554920226",
-        "timestamp": "2026-12-06T11:02:00.226Z",
-        "trendTitle": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách",
-        "generatedTitle": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/de-xuat-lap-quy-hoach-san-bay-quoc-te-ninh-binh-cong-suat-5-trieu-khach-8797.html",
-        "wordCount": 789,
         "trendScore": 82,
         "status": "published"
       }
