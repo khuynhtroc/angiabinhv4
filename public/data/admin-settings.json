@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-13T05:02:14.977Z",
-    "autoPublishedCount": 216,
+    "lastRunAt": "2026-12-13T09:52:55.331Z",
+    "autoPublishedCount": 217,
     "logs": [
+      {
+        "id": "news-log-1797155575331",
+        "timestamp": "2026-12-13T09:52:55.331Z",
+        "trendTitle": "Hà Nội bồng bềnh trong biển sương, cảnh sắc mờ ảo như Sa Pa",
+        "generatedTitle": "Hà Nội bồng bềnh trong biển sương, cảnh sắc mờ ảo như Sa Pa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-bong-benh-trong-bien-suong-canh-sac-mo-ao-nhu-sa-pa-0391.html",
+        "wordCount": 796,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797138134977",
         "timestamp": "2026-12-13T05:02:14.977Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ly-do-ubnd-tinh-thai-nguyen-muon-tang-von-duong-ket-noi-tuyen-quang-len-hon-12-000-ty-dong-1058.html",
         "wordCount": 819,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796565982519",
-        "timestamp": "2026-12-06T14:06:22.519Z",
-        "trendTitle": "Hà Nội thí điểm điều chỉnh giao thông đường Đỗ Mười - Vành đai 3 từ ngày 6-12",
-        "generatedTitle": "Hà Nội thí điểm điều chỉnh giao thông đường Đỗ Mười - Vành đai 3 từ ngày 6-12: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-thi-diem-dieu-chinh-giao-thong-duong-do-muoi---vanh-dai-3-tu-ngay-6-12-0816.html",
-        "wordCount": 785,
-        "trendScore": 82,
         "status": "published"
       }
     ]
