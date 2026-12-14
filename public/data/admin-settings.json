@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-14T11:02:26.279Z",
-    "autoPublishedCount": 222,
+    "lastRunAt": "2026-12-14T21:52:25.496Z",
+    "autoPublishedCount": 223,
     "logs": [
+      {
+        "id": "news-log-1797285145496",
+        "timestamp": "2026-12-14T21:52:25.496Z",
+        "trendTitle": "Việt Nam huy động hàng nghìn người đưa 35.000 tấn sắt thép, xi măng xuyên rừng, vận chuyển 4.200 khối đá nặng 300 kg để xây tuyến cáp treo lên thẳng đỉnh núi cao 3.143 m, xác lập 2 kỷ lục thế giới",
+        "generatedTitle": "Việt Nam huy động hàng nghìn người đưa 35.000 tấn sắt thép, xi măng xuyên rừng, vận chuyển 4.200 khối đá nặng 300 kg để xây tuyến cáp treo lên thẳng đỉnh núi cao 3.143 m, xác lập 2 kỷ lục thế giới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-huy-dong-hang-nghin-nguoi-dua-35-000-tan-sat-thep-xi-mang-xuyen-rung-van-chuyen-4-200-khoi-da-nang-300-kg-de-xay-tuyen-cap-treo-len-thang-dinh-nui-cao-3-143-m-xac-lap-2-ky-luc-the-gioi-5542.html",
+        "wordCount": 815,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1797246146279",
         "timestamp": "2026-12-14T11:02:26.279Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thanh-dien-hai---he-thong-phong-thu-kien-co-cua-trieu-nguyen-4518.html",
         "wordCount": 781,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796684521543",
-        "timestamp": "2026-12-07T23:02:01.543Z",
-        "trendTitle": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài",
-        "generatedTitle": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-18-500-tan-gap-1-8-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-7-8-ty-usd-tai-san-bay-rong-gap-2-2-lan-noi-bai-4167.html",
-        "wordCount": 816,
-        "trendScore": 92,
         "status": "published"
       }
     ]
