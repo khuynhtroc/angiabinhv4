@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-14T02:17:19.465Z",
-    "autoPublishedCount": 220,
+    "lastRunAt": "2026-12-14T05:02:19.006Z",
+    "autoPublishedCount": 221,
     "logs": [
+      {
+        "id": "news-log-1797224539006",
+        "timestamp": "2026-12-14T05:02:19.006Z",
+        "trendTitle": "Khối mái thép nặng 10.300 tấn được các kỹ sư Nhật Bản nâng lên độ cao gần 25m: Công trình tại sân vận động 65.300 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình lập kỷ lục lớn nhất thế giới ngay khi hoàn thành",
+        "generatedTitle": "Khối mái thép nặng 10.300 tấn được các kỹ sư Nhật Bản nâng lên độ cao gần 25m: Công trình tại sân vận động 65.300 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình lập kỷ lục lớn nhất thế giới ngay khi hoàn thành: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-10-300-tan-duoc-cac-ky-su-nhat-ban-nang-len-do-cao-gan-25m-cong-trinh-tai-san-van-dong-65-300-ty-dong-lon-gap-1-2-lan-my-dinh-lap-ky-luc-lon-nhat-the-gioi-ngay-khi-hoan-thanh-1255.html",
+        "wordCount": 823,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797214639465",
         "timestamp": "2026-12-14T02:17:19.465Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/can-canh-sieu-nut-giao-4-tang-voi-cau-vuot-thep-lon-nhat-tp-hcm-dan-thanh-hinh-6586.html",
         "wordCount": 793,
         "trendScore": 81,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796641330120",
-        "timestamp": "2026-12-07T11:02:10.120Z",
-        "trendTitle": "Căn hộ mang hơi thở của rừng cây",
-        "generatedTitle": "Căn hộ mang hơi thở của rừng cây: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/can-ho-mang-hoi-tho-cua-rung-cay-6706.html",
-        "wordCount": 791,
-        "trendScore": 92,
         "status": "published"
       }
     ]
