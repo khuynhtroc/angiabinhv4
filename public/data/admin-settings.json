@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-14T05:02:19.006Z",
-    "autoPublishedCount": 221,
+    "lastRunAt": "2026-12-14T11:02:26.279Z",
+    "autoPublishedCount": 222,
     "logs": [
+      {
+        "id": "news-log-1797246146279",
+        "timestamp": "2026-12-14T11:02:26.279Z",
+        "trendTitle": "Diện mạo tuyến đường tính mở rộng 60m, 10 làn xe ở Nghệ An",
+        "generatedTitle": "Diện mạo tuyến đường tính mở rộng 60m, 10 làn xe ở Nghệ An: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dien-mao-tuyen-duong-tinh-mo-rong-60m-10-lan-xe-o-nghe-an-2989.html",
+        "wordCount": 792,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797224539006",
         "timestamp": "2026-12-14T05:02:19.006Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-18-500-tan-gap-1-8-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-7-8-ty-usd-tai-san-bay-rong-gap-2-2-lan-noi-bai-4167.html",
         "wordCount": 816,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796661180895",
-        "timestamp": "2026-12-07T16:33:00.895Z",
-        "trendTitle": "Cận cảnh siêu nút giao 4 tầng với cầu vượt thép lớn nhất TP.HCM dần thành hình",
-        "generatedTitle": "Cận cảnh siêu nút giao 4 tầng với cầu vượt thép lớn nhất TP.HCM dần thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/can-canh-sieu-nut-giao-4-tang-voi-cau-vuot-thep-lon-nhat-tp-hcm-dan-thanh-hinh-6586.html",
-        "wordCount": 793,
-        "trendScore": 81,
         "status": "published"
       }
     ]
