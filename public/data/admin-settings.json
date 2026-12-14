@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-13T23:02:17.920Z",
-    "autoPublishedCount": 219,
+    "lastRunAt": "2026-12-14T02:17:19.465Z",
+    "autoPublishedCount": 220,
     "logs": [
+      {
+        "id": "news-log-1797214639465",
+        "timestamp": "2026-12-14T02:17:19.465Z",
+        "trendTitle": "Hơn 700m đường làm gần 10 năm không xong, dân khổ sở vì 'mưa lầy, nắng bụi'",
+        "generatedTitle": "Hơn 700m đường làm gần 10 năm không xong, dân khổ sở vì 'mưa lầy, nắng bụi': Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/hon-700m-duong-lam-gan-10-nam-khong-xong-dan-kho-so-vi-mua-lay-nang-bui-4765.html",
+        "wordCount": 790,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797202937920",
         "timestamp": "2026-12-13T23:02:17.920Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/can-ho-mang-hoi-tho-cua-rung-cay-6706.html",
         "wordCount": 791,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796619731215",
-        "timestamp": "2026-12-07T05:02:11.215Z",
-        "trendTitle": "Loạt công trình 'khủng' sắp về đích ở TPHCM",
-        "generatedTitle": "Loạt công trình 'khủng' sắp về đích ở TPHCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/loat-cong-trinh-khung-sap-ve-dich-o-tphcm-3064.html",
-        "wordCount": 811,
-        "trendScore": 82,
         "status": "published"
       }
     ]
