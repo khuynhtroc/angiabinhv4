@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-15T05:02:07.729Z",
-    "autoPublishedCount": 225,
+    "lastRunAt": "2026-12-15T11:02:06.930Z",
+    "autoPublishedCount": 226,
     "logs": [
+      {
+        "id": "news-log-1797332526930",
+        "timestamp": "2026-12-15T11:02:06.930Z",
+        "trendTitle": "Việt Nam đang xây siêu dự án hơn 16.200 tỷ đồng được ví như “Bà Nà Hills thứ hai”: Có 5 tuyến cáp treo nối hồ nước với đỉnh núi cao hơn 1.000m, một số hạng mục sẽ hoàn thành vào tháng 10/2027",
+        "generatedTitle": "Việt Nam đang xây siêu dự án hơn 16.200 tỷ đồng được ví như “Bà Nà Hills thứ hai”: Có 5 tuyến cáp treo nối hồ nước với đỉnh núi cao hơn 1.000m, một số hạng mục sẽ hoàn thành vào tháng 10/2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-dang-xay-sieu-du-an-hon-16-200-ty-dong-duoc-vi-nhu-ba-na-hills-thu-hai-co-5-tuyen-cap-treo-noi-ho-nuoc-voi-dinh-nui-cao-hon-1-000m-mot-so-hang-muc-se-hoan-thanh-vao-thang-10-2027-5523.html",
+        "wordCount": 827,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797310927729",
         "timestamp": "2026-12-15T05:02:07.729Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/vi-sao-mat-cau-di-bo-hinh-la-dua-nuoc-qua-song-sai-gon-can-cong-nghe-dac-biet-3540.html",
         "wordCount": 810,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796727737044",
-        "timestamp": "2026-12-08T11:02:17.044Z",
-        "trendTitle": "Thi công cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành gặp 4 nút thắt lớn",
-        "generatedTitle": "Thi công cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành gặp 4 nút thắt lớn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thi-cong-cao-toc-tp-hcm---thu-dau-mot---chon-thanh-gap-4-nut-that-lon-0477.html",
-        "wordCount": 798,
-        "trendScore": 88,
         "status": "published"
       }
     ]
