@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-15T11:02:06.930Z",
-    "autoPublishedCount": 226,
+    "lastRunAt": "2026-12-15T16:20:49.294Z",
+    "autoPublishedCount": 227,
     "logs": [
+      {
+        "id": "news-log-1797351649294",
+        "timestamp": "2026-12-15T16:20:49.294Z",
+        "trendTitle": "Bộ trưởng Trần Hồng Minh: Quản lý chặt cấp mỏ vật liệu phục vụ cao tốc Quy Nhơn - Pleiku",
+        "generatedTitle": "Bộ trưởng Trần Hồng Minh: Quản lý chặt cấp mỏ vật liệu phục vụ cao tốc Quy Nhơn - Pleiku: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/bo-truong-tran-hong-minh-quan-ly-chat-cap-mo-vat-lieu-phuc-vu-cao-toc-quy-nhon---pleiku-5867.html",
+        "wordCount": 800,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797332526930",
         "timestamp": "2026-12-15T11:02:06.930Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-tang-tang-toc-bat-dong-san-phia-nam-don-co-hoi-dich-chuyen-dong-von-9512.html",
         "wordCount": 800,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796767870254",
-        "timestamp": "2026-12-08T22:11:10.254Z",
-        "trendTitle": "Vì sao mặt cầu đi bộ hình lá dừa nước qua sông Sài Gòn cần công nghệ đặc biệt?",
-        "generatedTitle": "Vì sao mặt cầu đi bộ hình lá dừa nước qua sông Sài Gòn cần công nghệ đặc biệt?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/vi-sao-mat-cau-di-bo-hinh-la-dua-nuoc-qua-song-sai-gon-can-cong-nghe-dac-biet-3540.html",
-        "wordCount": 810,
-        "trendScore": 85,
         "status": "published"
       }
     ]
