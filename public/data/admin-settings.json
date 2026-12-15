@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-15T16:20:49.294Z",
-    "autoPublishedCount": 227,
+    "lastRunAt": "2026-12-15T23:02:06.860Z",
+    "autoPublishedCount": 228,
     "logs": [
+      {
+        "id": "news-log-1797375726860",
+        "timestamp": "2026-12-15T23:02:06.860Z",
+        "trendTitle": "3 tuyến metro do liên danh Vinhomes của tỷ phú Phạm Nhật Vượng làm tổng thầu có chuyển động mới",
+        "generatedTitle": "3 tuyến metro do liên danh Vinhomes của tỷ phú Phạm Nhật Vượng làm tổng thầu có chuyển động mới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/3-tuyen-metro-do-lien-danh-vinhomes-cua-ty-phu-pham-nhat-vuong-lam-tong-thau-co-chuyen-dong-moi-4205.html",
+        "wordCount": 795,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1797351649294",
         "timestamp": "2026-12-15T16:20:49.294Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/du-an-mo-rong-cao-toc-cam-lo---la-son-vao-chang-nuoc-rut-huy-dong-108-mui-thi-cong-but-toc-vao-nhung-ngay-cuoi-nam-5512.html",
         "wordCount": 842,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796770926897",
-        "timestamp": "2026-12-08T23:02:06.897Z",
-        "trendTitle": "Hạ tầng tăng tốc, bất động sản phía Nam đón cơ hội dịch chuyển dòng vốn",
-        "generatedTitle": "Hạ tầng tăng tốc, bất động sản phía Nam đón cơ hội dịch chuyển dòng vốn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-tang-tang-toc-bat-dong-san-phia-nam-don-co-hoi-dich-chuyen-dong-von-9512.html",
-        "wordCount": 800,
-        "trendScore": 78,
         "status": "published"
       }
     ]
