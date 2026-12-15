@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-14T23:02:29.318Z",
-    "autoPublishedCount": 224,
+    "lastRunAt": "2026-12-15T05:02:07.729Z",
+    "autoPublishedCount": 225,
     "logs": [
+      {
+        "id": "news-log-1797310927729",
+        "timestamp": "2026-12-15T05:02:07.729Z",
+        "trendTitle": "Biệt thự ngoại ô với những hàng hiên rộng mở ra thiên nhiên",
+        "generatedTitle": "Biệt thự ngoại ô với những hàng hiên rộng mở ra thiên nhiên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/biet-thu-ngoai-o-voi-nhung-hang-hien-rong-mo-ra-thien-nhien-3291.html",
+        "wordCount": 796,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797289349318",
         "timestamp": "2026-12-14T23:02:29.318Z",
@@ -376,16 +386,6 @@
         "trendTitle": "Thi công cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành gặp 4 nút thắt lớn",
         "generatedTitle": "Thi công cao tốc TP.HCM - Thủ Dầu Một - Chơn Thành gặp 4 nút thắt lớn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/thi-cong-cao-toc-tp-hcm---thu-dau-mot---chon-thanh-gap-4-nut-that-lon-0477.html",
-        "wordCount": 798,
-        "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796716759387",
-        "timestamp": "2026-12-08T07:59:19.387Z",
-        "trendTitle": "Đề xuất xây cầu vượt hơn 1.000 tỷ đồng tại nút giao quốc lộ 51 - đường Phước Bình",
-        "generatedTitle": "Đề xuất xây cầu vượt hơn 1.000 tỷ đồng tại nút giao quốc lộ 51 - đường Phước Bình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/de-xuat-xay-cau-vuot-hon-1-000-ty-dong-tai-nut-giao-quoc-lo-51---duong-phuoc-binh-2387.html",
         "wordCount": 798,
         "trendScore": 88,
         "status": "published"
