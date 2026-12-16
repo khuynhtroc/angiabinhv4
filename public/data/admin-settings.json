@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-16T20:07:58.057Z",
-    "autoPublishedCount": 232,
+    "lastRunAt": "2026-12-16T23:02:09.780Z",
+    "autoPublishedCount": 233,
     "logs": [
+      {
+        "id": "news-log-1797462129780",
+        "timestamp": "2026-12-16T23:02:09.780Z",
+        "trendTitle": "Phân khúc bất động sản nào chống chịu tốt trong mùa thấp điểm?",
+        "generatedTitle": "Phân khúc bất động sản nào chống chịu tốt trong mùa thấp điểm?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phan-khuc-bat-dong-san-nao-chong-chiu-tot-trong-mua-thap-diem-8504.html",
+        "wordCount": 788,
+        "trendScore": 72,
+        "status": "published"
+      },
       {
         "id": "news-log-1797451678057",
         "timestamp": "2026-12-16T20:07:58.057Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/tan-son-nhat-va-noi-bai-lot-bang-xep-hang-san-bay-tot-nhat-the-gioi-6322.html",
         "wordCount": 811,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796865227720",
-        "timestamp": "2026-12-10T01:13:47.720Z",
-        "trendTitle": "Ngôi biệt thự hai tầng sử dụng hệ thống kính để đón ánh sáng tự nhiên",
-        "generatedTitle": "Ngôi biệt thự hai tầng sử dụng hệ thống kính để đón ánh sáng tự nhiên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ngoi-biet-thu-hai-tang-su-dung-he-thong-kinh-de-don-anh-sang-tu-nhien-1521.html",
-        "wordCount": 830,
-        "trendScore": 92,
         "status": "published"
       }
     ]
