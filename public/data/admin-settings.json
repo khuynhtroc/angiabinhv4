@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-16T11:02:20.177Z",
-    "autoPublishedCount": 231,
+    "lastRunAt": "2026-12-16T20:07:58.057Z",
+    "autoPublishedCount": 232,
     "logs": [
+      {
+        "id": "news-log-1797451678057",
+        "timestamp": "2026-12-16T20:07:58.057Z",
+        "trendTitle": "Phát hiện 2 báo cáo vốn ngân sách đầu tư cao tốc 'vênh' nhau hơn 18 tỷ",
+        "generatedTitle": "Phát hiện 2 báo cáo vốn ngân sách đầu tư cao tốc 'vênh' nhau hơn 18 tỷ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phat-hien-2-bao-cao-von-ngan-sach-dau-tu-cao-toc-venh-nhau-hon-18-ty-8013.html",
+        "wordCount": 810,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1797418940177",
         "timestamp": "2026-12-16T11:02:20.177Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ngoi-biet-thu-hai-tang-su-dung-he-thong-kinh-de-don-anh-sang-tu-nhien-1521.html",
         "wordCount": 830,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796857341570",
-        "timestamp": "2026-12-09T23:02:21.570Z",
-        "trendTitle": "7 cầu vượt sông Hồng đồng loạt tăng tốc thi công trước APEC 2027",
-        "generatedTitle": "7 cầu vượt sông Hồng đồng loạt tăng tốc thi công trước APEC 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/7-cau-vuot-song-hong-dong-loat-tang-toc-thi-cong-truoc-apec-2027-4883.html",
-        "wordCount": 808,
-        "trendScore": 75,
         "status": "published"
       }
     ]
