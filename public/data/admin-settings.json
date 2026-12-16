@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-16T10:02:11.694Z",
-    "autoPublishedCount": 230,
+    "lastRunAt": "2026-12-16T11:02:20.177Z",
+    "autoPublishedCount": 231,
     "logs": [
+      {
+        "id": "news-log-1797418940177",
+        "timestamp": "2026-12-16T11:02:20.177Z",
+        "trendTitle": "Thành phố sở hữu siêu sân bay 16 tỷ USD sẽ có thêm 2 dự án 18,3 tỷ USD, quy mô 1.250ha",
+        "generatedTitle": "Thành phố sở hữu siêu sân bay 16 tỷ USD sẽ có thêm 2 dự án 18,3 tỷ USD, quy mô 1.250ha: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thanh-pho-so-huu-sieu-san-bay-16-ty-usd-se-co-them-2-du-an-18-3-ty-usd-quy-mo-1-250ha-0784.html",
+        "wordCount": 807,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797415331694",
         "timestamp": "2026-12-16T10:02:11.694Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/7-cau-vuot-song-hong-dong-loat-tang-toc-thi-cong-truoc-apec-2027-4883.html",
         "wordCount": 808,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796814137138",
-        "timestamp": "2026-12-09T11:02:17.138Z",
-        "trendTitle": "Bất ngờ quỹ Mỹ rót 100 triệu USD cho Sunshine Group: Lộ toan tính của ông lớn ôm quỹ đất \"khủng\" tại thủ phủ BĐS hạng sang, nơi tháp Trump Tower đặc biệt nhất Việt Nam sắp khởi công vào năm 2027",
-        "generatedTitle": "Bất ngờ quỹ Mỹ rót 100 triệu USD cho Sunshine Group: Lộ toan tính của ông lớn ôm quỹ đất \"khủng\" tại thủ phủ BĐS hạng sang, nơi tháp Trump Tower đặc biệt nhất Việt Nam sắp khởi công vào năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/bat-ngo-quy-my-rot-100-trieu-usd-cho-sunshine-group-lo-toan-tinh-cua-ong-lon-om-quy-dat-khung-tai-thu-phu-bds-hang-sang-noi-thap-trump-tower-dac-biet-nhat-viet-nam-sap-khoi-cong-vao-nam-2027-6630.html",
-        "wordCount": 837,
-        "trendScore": 82,
         "status": "published"
       }
     ]
