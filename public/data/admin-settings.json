@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-16T05:02:03.942Z",
-    "autoPublishedCount": 229,
+    "lastRunAt": "2026-12-16T10:02:11.694Z",
+    "autoPublishedCount": 230,
     "logs": [
+      {
+        "id": "news-log-1797415331694",
+        "timestamp": "2026-12-16T10:02:11.694Z",
+        "trendTitle": "Hà Nội: Vành đai 2,5 đoạn Ngụy Như Kon Tum - Nguyễn Trãi đang thành hình",
+        "generatedTitle": "Hà Nội: Vành đai 2,5 đoạn Ngụy Như Kon Tum - Nguyễn Trãi đang thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-vanh-dai-2-5-doan-nguy-nhu-kon-tum---nguyen-trai-dang-thanh-hinh-5762.html",
+        "wordCount": 800,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797397323942",
         "timestamp": "2026-12-16T05:02:03.942Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/bat-ngo-quy-my-rot-100-trieu-usd-cho-sunshine-group-lo-toan-tinh-cua-ong-lon-om-quy-dat-khung-tai-thu-phu-bds-hang-sang-noi-thap-trump-tower-dac-biet-nhat-viet-nam-sap-khoi-cong-vao-nam-2027-6630.html",
         "wordCount": 837,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796800935027",
-        "timestamp": "2026-12-09T07:22:15.027Z",
-        "trendTitle": "Cận cảnh hợp long đốt vòm đầu tiên, cầu Trần Hưng Đạo tăng tốc về đích",
-        "generatedTitle": "Cận cảnh hợp long đốt vòm đầu tiên, cầu Trần Hưng Đạo tăng tốc về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/can-canh-hop-long-dot-vom-dau-tien-cau-tran-hung-dao-tang-toc-ve-dich-7994.html",
-        "wordCount": 803,
-        "trendScore": 88,
         "status": "published"
       }
     ]
