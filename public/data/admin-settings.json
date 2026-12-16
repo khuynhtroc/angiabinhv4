@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-15T23:02:06.860Z",
-    "autoPublishedCount": 228,
+    "lastRunAt": "2026-12-16T05:02:03.942Z",
+    "autoPublishedCount": 229,
     "logs": [
+      {
+        "id": "news-log-1797397323942",
+        "timestamp": "2026-12-16T05:02:03.942Z",
+        "trendTitle": "Chồng chéo dự án, vỉa hè đường Tam Trinh mới làm xong đã nứt vỡ",
+        "generatedTitle": "Chồng chéo dự án, vỉa hè đường Tam Trinh mới làm xong đã nứt vỡ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/chong-cheo-du-an-via-he-duong-tam-trinh-moi-lam-xong-da-nut-vo-0852.html",
+        "wordCount": 791,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797375726860",
         "timestamp": "2026-12-15T23:02:06.860Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/can-canh-hop-long-dot-vom-dau-tien-cau-tran-hung-dao-tang-toc-ve-dich-7994.html",
         "wordCount": 803,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796792523960",
-        "timestamp": "2026-12-09T05:02:03.960Z",
-        "trendTitle": "Dự án mở rộng cao tốc Cam Lộ - La Sơn vào chặng nước rút: Huy động 108 mũi thi công bứt tốc vào những ngày cuối năm",
-        "generatedTitle": "Dự án mở rộng cao tốc Cam Lộ - La Sơn vào chặng nước rút: Huy động 108 mũi thi công bứt tốc vào những ngày cuối năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/du-an-mo-rong-cao-toc-cam-lo---la-son-vao-chang-nuoc-rut-huy-dong-108-mui-thi-cong-but-toc-vao-nhung-ngay-cuoi-nam-5512.html",
-        "wordCount": 842,
-        "trendScore": 92,
         "status": "published"
       }
     ]
