@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-17T05:02:30.218Z",
-    "autoPublishedCount": 235,
+    "lastRunAt": "2026-12-17T11:02:09.613Z",
+    "autoPublishedCount": 236,
     "logs": [
+      {
+        "id": "news-log-1797505329613",
+        "timestamp": "2026-12-17T11:02:09.613Z",
+        "trendTitle": "Hiện trạng 7 tuyến phố 'điểm nóng' ở Hà Nội đang được xén vỉa hè",
+        "generatedTitle": "Hiện trạng 7 tuyến phố 'điểm nóng' ở Hà Nội đang được xén vỉa hè: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/hien-trang-7-tuyen-pho-diem-nong-o-ha-noi-dang-duoc-xen-via-he-7147.html",
+        "wordCount": 798,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797483750218",
         "timestamp": "2026-12-17T05:02:30.218Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/via-he-ha-noi-bi-dao-xoi-ngon-ngang-4198.html",
         "wordCount": 786,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796934485958",
-        "timestamp": "2026-12-10T20:28:05.958Z",
-        "trendTitle": "Quá nhanh: Đại công trình 22.000 tỷ đồng của Sun Group tại hòn đảo được mệnh danh đẹp nhất châu Á dần lộ diện, 9.500 tấm kính đã phủ kín 4 mặt, kết cấu mái gần 33.000 tấn thép cũng đang thành hình",
-        "generatedTitle": "Quá nhanh: Đại công trình 22.000 tỷ đồng của Sun Group tại hòn đảo được mệnh danh đẹp nhất châu Á dần lộ diện, 9.500 tấm kính đã phủ kín 4 mặt, kết cấu mái gần 33.000 tấn thép cũng đang thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/qua-nhanh-dai-cong-trinh-22-000-ty-dong-cua-sun-group-tai-hon-dao-duoc-menh-danh-dep-nhat-chau-a-dan-lo-dien-9-500-tam-kinh-da-phu-kin-4-mat-ket-cau-mai-gan-33-000-tan-thep-cung-dang-thanh-hinh-0472.html",
-        "wordCount": 821,
-        "trendScore": 92,
         "status": "published"
       }
     ]
