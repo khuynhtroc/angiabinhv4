@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-17T11:22:18.498Z",
-    "autoPublishedCount": 237,
+    "lastRunAt": "2026-12-17T23:02:12.043Z",
+    "autoPublishedCount": 238,
     "logs": [
+      {
+        "id": "news-log-1797548532043",
+        "timestamp": "2026-12-17T23:02:12.043Z",
+        "trendTitle": "Đường ven sông Cái tăng tốc về đích, hơn 2km chuẩn bị thảm nhựa",
+        "generatedTitle": "Đường ven sông Cái tăng tốc về đích, hơn 2km chuẩn bị thảm nhựa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/duong-ven-song-cai-tang-toc-ve-dich-hon-2km-chuan-bi-tham-nhua-7561.html",
+        "wordCount": 807,
+        "trendScore": 81,
+        "status": "published"
+      },
       {
         "id": "news-log-1797506538498",
         "timestamp": "2026-12-17T11:22:18.498Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thep-xanh-nam-dinh-dau-voi-song-lam-nghe-an-0689.html",
         "wordCount": 757,
         "trendScore": 100,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796965397620",
-        "timestamp": "2026-12-11T05:03:17.620Z",
-        "trendTitle": "Sân bay Gia Bình: Huy động tối đa nguồn lực, tổ chức nhiều mũi thi công",
-        "generatedTitle": "Sân bay Gia Bình: Huy động tối đa nguồn lực, tổ chức nhiều mũi thi công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/san-bay-gia-binh-huy-dong-toi-da-nguon-luc-to-chuc-nhieu-mui-thi-cong-7351.html",
-        "wordCount": 811,
-        "trendScore": 82,
         "status": "published"
       }
     ]
