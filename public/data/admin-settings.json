@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-17T11:02:09.613Z",
-    "autoPublishedCount": 236,
+    "lastRunAt": "2026-12-17T11:22:18.498Z",
+    "autoPublishedCount": 237,
     "logs": [
+      {
+        "id": "news-log-1797506538498",
+        "timestamp": "2026-12-17T11:22:18.498Z",
+        "trendTitle": "Chủ tịch TPHCM: Quyết tâm khởi công 5 tuyến metro trong năm 2027",
+        "generatedTitle": "Chủ tịch TPHCM: Quyết tâm khởi công 5 tuyến metro trong năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/chu-tich-tphcm-quyet-tam-khoi-cong-5-tuyen-metro-trong-nam-2027-8079.html",
+        "wordCount": 781,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797505329613",
         "timestamp": "2026-12-17T11:02:09.613Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/san-bay-gia-binh-huy-dong-toi-da-nguon-luc-to-chuc-nhieu-mui-thi-cong-7351.html",
         "wordCount": 811,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796943752642",
-        "timestamp": "2026-12-10T23:02:32.642Z",
-        "trendTitle": "Vỉa hè Hà Nội bị đào xới ngổn ngang",
-        "generatedTitle": "Vỉa hè Hà Nội bị đào xới ngổn ngang: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/via-he-ha-noi-bi-dao-xoi-ngon-ngang-4198.html",
-        "wordCount": 786,
-        "trendScore": 85,
         "status": "published"
       }
     ]
