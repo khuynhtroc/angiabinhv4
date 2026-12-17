@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-17T02:57:22.190Z",
-    "autoPublishedCount": 234,
+    "lastRunAt": "2026-12-17T05:02:30.218Z",
+    "autoPublishedCount": 235,
     "logs": [
+      {
+        "id": "news-log-1797483750218",
+        "timestamp": "2026-12-17T05:02:30.218Z",
+        "trendTitle": "Việt Nam sắp có sân bay gần 10.000 tỷ đồng tại tỉnh miền núi Tây Bắc: Quy hoạch trên diện tích 171,7ha, hướng tới đón 1,5 triệu khách mỗi năm",
+        "generatedTitle": "Việt Nam sắp có sân bay gần 10.000 tỷ đồng tại tỉnh miền núi Tây Bắc: Quy hoạch trên diện tích 171,7ha, hướng tới đón 1,5 triệu khách mỗi năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-sap-co-san-bay-gan-10-000-ty-dong-tai-tinh-mien-nui-tay-bac-quy-hoach-tren-dien-tich-171-7ha-huong-toi-don-1-5-trieu-khach-moi-nam-4733.html",
+        "wordCount": 809,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797476242190",
         "timestamp": "2026-12-17T02:57:22.190Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/qua-nhanh-dai-cong-trinh-22-000-ty-dong-cua-sun-group-tai-hon-dao-duoc-menh-danh-dep-nhat-chau-a-dan-lo-dien-9-500-tam-kinh-da-phu-kin-4-mat-ket-cau-mai-gan-33-000-tan-thep-cung-dang-thanh-hinh-0472.html",
         "wordCount": 821,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796900538092",
-        "timestamp": "2026-12-10T11:02:18.092Z",
-        "trendTitle": "Vành đai 3 TP.HCM: Gỡ nút thắt vật liệu, tăng tốc về đích",
-        "generatedTitle": "Vành đai 3 TP.HCM: Gỡ nút thắt vật liệu, tăng tốc về đích: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/vanh-dai-3-tp-hcm-go-nut-that-vat-lieu-tang-toc-ve-dich-5116.html",
-        "wordCount": 796,
-        "trendScore": 88,
         "status": "published"
       }
     ]
