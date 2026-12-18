@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-18T01:53:11.787Z",
-    "autoPublishedCount": 239,
+    "lastRunAt": "2026-12-18T05:02:36.027Z",
+    "autoPublishedCount": 240,
     "logs": [
+      {
+        "id": "news-log-1797570156027",
+        "timestamp": "2026-12-18T05:02:36.027Z",
+        "trendTitle": "Việt Nam sắp có thêm sân bay quốc tế mới rộng gần 2.000ha cách Nội Bài khoảng 40km, vốn đầu tư 196.000 tỷ đồng, có thể đón máy bay dài gần 73 m, cao tương đương tòa nhà 8 tầng",
+        "generatedTitle": "Việt Nam sắp có thêm sân bay quốc tế mới rộng gần 2.000ha cách Nội Bài khoảng 40km, vốn đầu tư 196.000 tỷ đồng, có thể đón máy bay dài gần 73 m, cao tương đương tòa nhà 8 tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-sap-co-them-san-bay-quoc-te-moi-rong-gan-2-000ha-cach-noi-bai-khoang-40km-von-dau-tu-196-000-ty-dong-co-the-don-may-bay-dai-gan-73-m-cao-tuong-duong-toa-nha-8-tang-1184.html",
+        "wordCount": 806,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797558791787",
         "timestamp": "2026-12-18T01:53:11.787Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thong-nhat-thoi-diem-khoi-cong-cao-toc-gan-29-300-ty-noi-thai-nguyen-cao-bang-5632.html",
         "wordCount": 824,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796990053988",
-        "timestamp": "2026-12-11T11:54:13.988Z",
-        "trendTitle": "Nghệ An: Hoàn thành tường chắn sóng ven biển trong dự án 370 tỷ đồng",
-        "generatedTitle": "Nghệ An: Hoàn thành tường chắn sóng ven biển trong dự án 370 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/nghe-an-hoan-thanh-tuong-chan-song-ven-bien-trong-du-an-370-ty-dong-8005.html",
-        "wordCount": 799,
-        "trendScore": 88,
         "status": "published"
       }
     ]
