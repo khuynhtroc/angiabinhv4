@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-18T10:54:19.560Z",
-    "autoPublishedCount": 241,
+    "lastRunAt": "2026-12-18T11:02:14.852Z",
+    "autoPublishedCount": 242,
     "logs": [
+      {
+        "id": "news-log-1797591734852",
+        "timestamp": "2026-12-18T11:02:14.852Z",
+        "trendTitle": "Siêu dự án sân bay 5 sao, được kỳ vọng lọt top 10 thế giới sẽ kết nối với 5 tỉnh, thành phía Bắc bằng mạng lưới 7 tuyến đường bộ dài hơn 473 km, tổng vốn đầu tư 332.000 tỷ đồng",
+        "generatedTitle": "Siêu dự án sân bay 5 sao, được kỳ vọng lọt top 10 thế giới sẽ kết nối với 5 tỉnh, thành phía Bắc bằng mạng lưới 7 tuyến đường bộ dài hơn 473 km, tổng vốn đầu tư 332.000 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/sieu-du-an-san-bay-5-sao-duoc-ky-vong-lot-top-10-the-gioi-se-ket-noi-voi-5-tinh-thanh-phia-bac-bang-mang-luoi-7-tuyen-duong-bo-dai-hon-473-km-tong-von-dau-tu-332-000-ty-dong-6114.html",
+        "wordCount": 829,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797591259560",
         "timestamp": "2026-12-18T10:54:19.560Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/lam-dong-nghien-cuu-tuyen-duong-ven-bien-hon-20-700-ty-dong-dai-34-4km-quy-mo-6-8-lan-xe-lien-danh-cii-de-xuat-phuong-an-thanh-toan-bang-quy-dat-9111.html",
         "wordCount": 812,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797051730176",
-        "timestamp": "2026-12-12T05:02:10.176Z",
-        "trendTitle": "Dàn xe bọc thép, robot AI tại triển lãm quốc phòng 2026",
-        "generatedTitle": "Dàn xe bọc thép, robot AI tại triển lãm quốc phòng 2026: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dan-xe-boc-thep-robot-ai-tai-trien-lam-quoc-phong-2026-4779.html",
-        "wordCount": 777,
-        "trendScore": 92,
         "status": "published"
       }
     ]
