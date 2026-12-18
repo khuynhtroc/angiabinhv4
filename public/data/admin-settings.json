@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-17T23:02:12.043Z",
-    "autoPublishedCount": 238,
+    "lastRunAt": "2026-12-18T01:53:11.787Z",
+    "autoPublishedCount": 239,
     "logs": [
+      {
+        "id": "news-log-1797558791787",
+        "timestamp": "2026-12-18T01:53:11.787Z",
+        "trendTitle": "“Ốc đảo xanh” và lợi thế nhất cự ly của The Vista Van La",
+        "generatedTitle": "“Ốc đảo xanh” và lợi thế nhất cự ly của The Vista Van La: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/oc-dao-xanh-va-loi-the-nhat-cu-ly-cua-the-vista-van-la-9072.html",
+        "wordCount": 811,
+        "trendScore": 72,
+        "status": "published"
+      },
       {
         "id": "news-log-1797548532043",
         "timestamp": "2026-12-17T23:02:12.043Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/nghe-an-hoan-thanh-tuong-chan-song-ven-bien-trong-du-an-370-ty-dong-8005.html",
         "wordCount": 799,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1796986927157",
-        "timestamp": "2026-12-11T11:02:07.157Z",
-        "trendTitle": "thép xanh nam định đấu với sông lam nghệ an",
-        "generatedTitle": "thép xanh nam định đấu với sông lam nghệ an: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thep-xanh-nam-dinh-dau-voi-song-lam-nghe-an-0689.html",
-        "wordCount": 757,
-        "trendScore": 100,
         "status": "published"
       }
     ]
