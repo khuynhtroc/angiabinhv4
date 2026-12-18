@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-18T11:02:14.852Z",
-    "autoPublishedCount": 242,
+    "lastRunAt": "2026-12-18T16:34:47.978Z",
+    "autoPublishedCount": 243,
     "logs": [
+      {
+        "id": "news-log-1797611687978",
+        "timestamp": "2026-12-18T16:34:47.978Z",
+        "trendTitle": "Cử tri Hà Nội kiến nghị rà soát quy hoạch đường Bạch Mai 2 'treo' 26 năm",
+        "generatedTitle": "Cử tri Hà Nội kiến nghị rà soát quy hoạch đường Bạch Mai 2 'treo' 26 năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/cu-tri-ha-noi-kien-nghi-ra-soat-quy-hoach-duong-bach-mai-2-treo-26-nam-7027.html",
+        "wordCount": 809,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797591734852",
         "timestamp": "2026-12-18T11:02:14.852Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "TP Đồng Nai: Khởi công Khu công nghiệp Minh Hưng, diện tích gần 485 ha: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/tp-dong-nai-khoi-cong-khu-cong-nghiep-minh-hung-dien-tich-gan-485-ha-5206.html",
         "wordCount": 782,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797073343537",
-        "timestamp": "2026-12-12T11:02:23.537Z",
-        "trendTitle": "Lâm Đồng nghiên cứu tuyến đường ven biển hơn 20.700 tỷ đồng, dài 34,4km, quy mô 6-8 làn xe: Liên danh CII đề xuất phương án thanh toán bằng quỹ đất",
-        "generatedTitle": "Lâm Đồng nghiên cứu tuyến đường ven biển hơn 20.700 tỷ đồng, dài 34,4km, quy mô 6-8 làn xe: Liên danh CII đề xuất phương án thanh toán bằng quỹ đất: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/lam-dong-nghien-cuu-tuyen-duong-ven-bien-hon-20-700-ty-dong-dai-34-4km-quy-mo-6-8-lan-xe-lien-danh-cii-de-xuat-phuong-an-thanh-toan-bang-quy-dat-9111.html",
-        "wordCount": 812,
         "trendScore": 82,
         "status": "published"
       }
