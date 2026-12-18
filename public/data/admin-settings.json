@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-18T05:02:36.027Z",
-    "autoPublishedCount": 240,
+    "lastRunAt": "2026-12-18T10:54:19.560Z",
+    "autoPublishedCount": 241,
     "logs": [
+      {
+        "id": "news-log-1797591259560",
+        "timestamp": "2026-12-18T10:54:19.560Z",
+        "trendTitle": "Quảng Trị tăng tốc chuẩn bị loạt dự án giao thông hơn 3.250 tỷ đồng",
+        "generatedTitle": "Quảng Trị tăng tốc chuẩn bị loạt dự án giao thông hơn 3.250 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/quang-tri-tang-toc-chuan-bi-loat-du-an-giao-thong-hon-3-250-ty-dong-3181.html",
+        "wordCount": 800,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797570156027",
         "timestamp": "2026-12-18T05:02:36.027Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dan-xe-boc-thep-robot-ai-tai-trien-lam-quoc-phong-2026-4779.html",
         "wordCount": 777,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797030141859",
-        "timestamp": "2026-12-11T23:02:21.859Z",
-        "trendTitle": "Thống nhất thời điểm khởi công cao tốc gần 29.300 tỷ nối Thái Nguyên – Cao Bằng",
-        "generatedTitle": "Thống nhất thời điểm khởi công cao tốc gần 29.300 tỷ nối Thái Nguyên – Cao Bằng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thong-nhat-thoi-diem-khoi-cong-cao-toc-gan-29-300-ty-noi-thai-nguyen-cao-bang-5632.html",
-        "wordCount": 824,
-        "trendScore": 75,
         "status": "published"
       }
     ]
