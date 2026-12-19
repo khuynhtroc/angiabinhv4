@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-19T05:02:30.378Z",
-    "autoPublishedCount": 246,
+    "lastRunAt": "2026-12-19T10:26:01.907Z",
+    "autoPublishedCount": 247,
     "logs": [
+      {
+        "id": "news-log-1797675961907",
+        "timestamp": "2026-12-19T10:26:01.907Z",
+        "trendTitle": "7 cây cầu vượt sông Hồng: Tiến độ giữa các dự án còn khoảng cách đáng kể",
+        "generatedTitle": "7 cây cầu vượt sông Hồng: Tiến độ giữa các dự án còn khoảng cách đáng kể: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/7-cay-cau-vuot-song-hong-tien-do-giua-cac-du-an-con-khoang-cach-dang-ke-7421.html",
+        "wordCount": 851,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797656550378",
         "timestamp": "2026-12-19T05:02:30.378Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Lạng Sơn đề xuất tuyến đường 8.200 tỷ đi qua 12 xã: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/lang-son-de-xuat-tuyen-duong-8-200-ty-di-qua-12-xa-8845.html",
         "wordCount": 807,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797155575331",
-        "timestamp": "2026-12-13T09:52:55.331Z",
-        "trendTitle": "Hà Nội bồng bềnh trong biển sương, cảnh sắc mờ ảo như Sa Pa",
-        "generatedTitle": "Hà Nội bồng bềnh trong biển sương, cảnh sắc mờ ảo như Sa Pa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-bong-benh-trong-bien-suong-canh-sac-mo-ao-nhu-sa-pa-0391.html",
-        "wordCount": 796,
         "trendScore": 82,
         "status": "published"
       }
