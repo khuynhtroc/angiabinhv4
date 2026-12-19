@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-19T11:02:27.013Z",
-    "autoPublishedCount": 248,
+    "lastRunAt": "2026-12-19T15:40:34.022Z",
+    "autoPublishedCount": 249,
     "logs": [
+      {
+        "id": "news-log-1797694834022",
+        "timestamp": "2026-12-19T15:40:34.022Z",
+        "trendTitle": "Bỏ kế hoạch di dời 2.000 hộ dân, Huế lý giải xây cầu vượt sông Hương",
+        "generatedTitle": "Bỏ kế hoạch di dời 2.000 hộ dân, Huế lý giải xây cầu vượt sông Hương: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/bo-ke-hoach-di-doi-2-000-ho-dan-hue-ly-giai-xay-cau-vuot-song-huong-7878.html",
+        "wordCount": 792,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797678147013",
         "timestamp": "2026-12-19T11:02:27.013Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/hon-700m-duong-lam-gan-10-nam-khong-xong-dan-kho-so-vi-mua-lay-nang-bui-4765.html",
         "wordCount": 790,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797202937920",
-        "timestamp": "2026-12-13T23:02:17.920Z",
-        "trendTitle": "bruno fernandes",
-        "generatedTitle": "bruno fernandes: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/bruno-fernandes-1094.html",
-        "wordCount": 741,
-        "trendScore": 70,
         "status": "published"
       }
     ]
