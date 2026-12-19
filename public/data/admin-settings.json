@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-19T15:40:34.022Z",
-    "autoPublishedCount": 249,
+    "lastRunAt": "2026-12-19T23:02:36.604Z",
+    "autoPublishedCount": 250,
     "logs": [
+      {
+        "id": "news-log-1797721356604",
+        "timestamp": "2026-12-19T23:02:36.604Z",
+        "trendTitle": "FPT khởi công tổ hợp giáo dục quy mô gần 4.000 học sinh, sinh viên tại Quảng Trị",
+        "generatedTitle": "FPT khởi công tổ hợp giáo dục quy mô gần 4.000 học sinh, sinh viên tại Quảng Trị: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/fpt-khoi-cong-to-hop-giao-duc-quy-mo-gan-4-000-hoc-sinh-sinh-vien-tai-quang-tri-6409.html",
+        "wordCount": 819,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1797694834022",
         "timestamp": "2026-12-19T15:40:34.022Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-10-300-tan-duoc-cac-ky-su-nhat-ban-nang-len-do-cao-gan-25m-cong-trinh-tai-san-van-dong-65-300-ty-dong-lon-gap-1-2-lan-my-dinh-lap-ky-luc-lon-nhat-the-gioi-ngay-khi-hoan-thanh-1255.html",
         "wordCount": 823,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797214639465",
-        "timestamp": "2026-12-14T02:17:19.465Z",
-        "trendTitle": "Hơn 700m đường làm gần 10 năm không xong, dân khổ sở vì 'mưa lầy, nắng bụi'",
-        "generatedTitle": "Hơn 700m đường làm gần 10 năm không xong, dân khổ sở vì 'mưa lầy, nắng bụi': Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/hon-700m-duong-lam-gan-10-nam-khong-xong-dan-kho-so-vi-mua-lay-nang-bui-4765.html",
-        "wordCount": 790,
-        "trendScore": 82,
         "status": "published"
       }
     ]
