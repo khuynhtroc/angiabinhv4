@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-19T01:48:15.133Z",
-    "autoPublishedCount": 245,
+    "lastRunAt": "2026-12-19T05:02:30.378Z",
+    "autoPublishedCount": 246,
     "logs": [
+      {
+        "id": "news-log-1797656550378",
+        "timestamp": "2026-12-19T05:02:30.378Z",
+        "trendTitle": "Mua đất, xây nhà từ 1992, đóng thuế đầy đủ, bị thu hồi 33m2 có được bồi thường?",
+        "generatedTitle": "Mua đất, xây nhà từ 1992, đóng thuế đầy đủ, bị thu hồi 33m2 có được bồi thường?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/mua-dat-xay-nha-tu-1992-dong-thue-day-du-bi-thu-hoi-33m2-co-duoc-boi-thuong-7964.html",
+        "wordCount": 804,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797644895133",
         "timestamp": "2026-12-19T01:48:15.133Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Hà Nội bồng bềnh trong biển sương, cảnh sắc mờ ảo như Sa Pa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/ha-noi-bong-benh-trong-bien-suong-canh-sac-mo-ao-nhu-sa-pa-0391.html",
         "wordCount": 796,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797138134977",
-        "timestamp": "2026-12-13T05:02:14.977Z",
-        "trendTitle": "Khám phá vẻ đẹp tuyến đường ven sông Hương dự kiến thành phố đi bộ",
-        "generatedTitle": "Khám phá vẻ đẹp tuyến đường ven sông Hương dự kiến thành phố đi bộ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/kham-pha-ve-dep-tuyen-duong-ven-song-huong-du-kien-thanh-pho-di-bo-3732.html",
-        "wordCount": 788,
         "trendScore": 82,
         "status": "published"
       }
