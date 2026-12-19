@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-19T10:26:01.907Z",
-    "autoPublishedCount": 247,
+    "lastRunAt": "2026-12-19T11:02:27.013Z",
+    "autoPublishedCount": 248,
     "logs": [
+      {
+        "id": "news-log-1797678147013",
+        "timestamp": "2026-12-19T11:02:27.013Z",
+        "trendTitle": "Cà Mau siết tiến độ, tháo gỡ điểm nghẽn giải ngân vốn đầu tư công",
+        "generatedTitle": "Cà Mau siết tiến độ, tháo gỡ điểm nghẽn giải ngân vốn đầu tư công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ca-mau-siet-tien-do-thao-go-diem-nghen-giai-ngan-von-dau-tu-cong-5134.html",
+        "wordCount": 798,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797675961907",
         "timestamp": "2026-12-19T10:26:01.907Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/bruno-fernandes-1094.html",
         "wordCount": 741,
         "trendScore": 70,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797159729125",
-        "timestamp": "2026-12-13T11:02:09.125Z",
-        "trendTitle": "Lạng Sơn đề xuất tuyến đường 8.200 tỷ đi qua 12 xã",
-        "generatedTitle": "Lạng Sơn đề xuất tuyến đường 8.200 tỷ đi qua 12 xã: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/lang-son-de-xuat-tuyen-duong-8-200-ty-di-qua-12-xa-8845.html",
-        "wordCount": 807,
-        "trendScore": 82,
         "status": "published"
       }
     ]
