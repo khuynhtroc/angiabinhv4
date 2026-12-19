@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-18T23:02:20.034Z",
-    "autoPublishedCount": 244,
+    "lastRunAt": "2026-12-19T01:48:15.133Z",
+    "autoPublishedCount": 245,
     "logs": [
+      {
+        "id": "news-log-1797644895133",
+        "timestamp": "2026-12-19T01:48:15.133Z",
+        "trendTitle": "Hà Nội: Sau 9 tháng thi công, đường Vành đai 2,5 qua Thanh Xuân thay đổi ra sao?",
+        "generatedTitle": "Hà Nội: Sau 9 tháng thi công, đường Vành đai 2,5 qua Thanh Xuân thay đổi ra sao?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-sau-9-thang-thi-cong-duong-vanh-dai-2-5-qua-thanh-xuan-thay-doi-ra-sao-1759.html",
+        "wordCount": 787,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797634940034",
         "timestamp": "2026-12-18T23:02:20.034Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/kham-pha-ve-dep-tuyen-duong-ven-song-huong-du-kien-thanh-pho-di-bo-3732.html",
         "wordCount": 788,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797116538418",
-        "timestamp": "2026-12-12T23:02:18.418Z",
-        "trendTitle": "Tỉnh sát vách Hà Nội sắp có tuyến đường gần 20km, vốn đầu tư hơn 13.700 tỷ đồng, xây 11 cây cầu, kết nối với sân bay 5 sao, top 10 thế giới",
-        "generatedTitle": "Tỉnh sát vách Hà Nội sắp có tuyến đường gần 20km, vốn đầu tư hơn 13.700 tỷ đồng, xây 11 cây cầu, kết nối với sân bay 5 sao, top 10 thế giới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/tinh-sat-vach-ha-noi-sap-co-tuyen-duong-gan-20km-von-dau-tu-hon-13-700-ty-dong-xay-11-cay-cau-ket-noi-voi-san-bay-5-sao-top-10-the-gioi-8916.html",
-        "wordCount": 802,
-        "trendScore": 75,
         "status": "published"
       }
     ]
