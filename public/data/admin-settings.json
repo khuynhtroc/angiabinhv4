@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-19T23:02:36.604Z",
-    "autoPublishedCount": 250,
+    "lastRunAt": "2026-12-20T01:34:55.331Z",
+    "autoPublishedCount": 251,
     "logs": [
+      {
+        "id": "news-log-1797730495331",
+        "timestamp": "2026-12-20T01:34:55.331Z",
+        "trendTitle": "dự báo thời tiết 10 ngày tới",
+        "generatedTitle": "dự báo thời tiết 10 ngày tới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/du-bao-thoi-tiet-10-ngay-toi-0138.html",
+        "wordCount": 751,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1797721356604",
         "timestamp": "2026-12-19T23:02:36.604Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dien-mao-tuyen-duong-tinh-mo-rong-60m-10-lan-xe-o-nghe-an-2989.html",
         "wordCount": 792,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797224539006",
-        "timestamp": "2026-12-14T05:02:19.006Z",
-        "trendTitle": "Khối mái thép nặng 10.300 tấn được các kỹ sư Nhật Bản nâng lên độ cao gần 25m: Công trình tại sân vận động 65.300 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình lập kỷ lục lớn nhất thế giới ngay khi hoàn thành",
-        "generatedTitle": "Khối mái thép nặng 10.300 tấn được các kỹ sư Nhật Bản nâng lên độ cao gần 25m: Công trình tại sân vận động 65.300 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình lập kỷ lục lớn nhất thế giới ngay khi hoàn thành: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/khoi-mai-thep-nang-10-300-tan-duoc-cac-ky-su-nhat-ban-nang-len-do-cao-gan-25m-cong-trinh-tai-san-van-dong-65-300-ty-dong-lon-gap-1-2-lan-my-dinh-lap-ky-luc-lon-nhat-the-gioi-ngay-khi-hoan-thanh-1255.html",
-        "wordCount": 823,
-        "trendScore": 92,
         "status": "published"
       }
     ]
