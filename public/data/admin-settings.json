@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-20T05:02:02.630Z",
-    "autoPublishedCount": 252,
+    "lastRunAt": "2026-12-20T10:31:29.451Z",
+    "autoPublishedCount": 253,
     "logs": [
+      {
+        "id": "news-log-1797762689451",
+        "timestamp": "2026-12-20T10:31:29.451Z",
+        "trendTitle": "Cần Thơ: Đường tỉnh 925B thi công chậm, nhà thầu gặp khó vì thiếu vật liệu",
+        "generatedTitle": "Cần Thơ: Đường tỉnh 925B thi công chậm, nhà thầu gặp khó vì thiếu vật liệu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/can-tho-duong-tinh-925b-thi-cong-cham-nha-thau-gap-kho-vi-thieu-vat-lieu-9076.html",
+        "wordCount": 807,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797742922630",
         "timestamp": "2026-12-20T05:02:02.630Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/tu-19-12-dieu-chinh-giao-thong-khu-vuc-nga-sau-dan-chu-de-thi-cong-ga-metro-4890.html",
         "wordCount": 796,
         "trendScore": 71,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797285145496",
-        "timestamp": "2026-12-14T21:52:25.496Z",
-        "trendTitle": "Việt Nam huy động hàng nghìn người đưa 35.000 tấn sắt thép, xi măng xuyên rừng, vận chuyển 4.200 khối đá nặng 300 kg để xây tuyến cáp treo lên thẳng đỉnh núi cao 3.143 m, xác lập 2 kỷ lục thế giới",
-        "generatedTitle": "Việt Nam huy động hàng nghìn người đưa 35.000 tấn sắt thép, xi măng xuyên rừng, vận chuyển 4.200 khối đá nặng 300 kg để xây tuyến cáp treo lên thẳng đỉnh núi cao 3.143 m, xác lập 2 kỷ lục thế giới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/viet-nam-huy-dong-hang-nghin-nguoi-dua-35-000-tan-sat-thep-xi-mang-xuyen-rung-van-chuyen-4-200-khoi-da-nang-300-kg-de-xay-tuyen-cap-treo-len-thang-dinh-nui-cao-3-143-m-xac-lap-2-ky-luc-the-gioi-5542.html",
-        "wordCount": 815,
-        "trendScore": 85,
         "status": "published"
       }
     ]
