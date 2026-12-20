@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-20T11:01:59.513Z",
-    "autoPublishedCount": 254,
+    "lastRunAt": "2026-12-20T15:56:08.231Z",
+    "autoPublishedCount": 255,
     "logs": [
+      {
+        "id": "news-log-1797782168230",
+        "timestamp": "2026-12-20T15:56:08.230Z",
+        "trendTitle": "Mặt bằng đứt quãng cản trở tập kết vật liệu thi công đường Vành đai trong - TP Bạc Liêu",
+        "generatedTitle": "Mặt bằng đứt quãng cản trở tập kết vật liệu thi công đường Vành đai trong - TP Bạc Liêu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/mat-bang-dut-quang-can-tro-tap-ket-vat-lieu-thi-cong-duong-vanh-dai-trong---tp-bac-lieu-9664.html",
+        "wordCount": 808,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797764519513",
         "timestamp": "2026-12-20T11:01:59.513Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/viet-nam-dang-xay-sieu-du-an-hon-16-200-ty-dong-duoc-vi-nhu-ba-na-hills-thu-hai-co-5-tuyen-cap-treo-noi-ho-nuoc-voi-dinh-nui-cao-hon-1-000m-mot-so-hang-muc-se-hoan-thanh-vao-thang-10-2027-5523.html",
         "wordCount": 827,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797310927729",
-        "timestamp": "2026-12-15T05:02:07.729Z",
-        "trendTitle": "Biệt thự ngoại ô với những hàng hiên rộng mở ra thiên nhiên",
-        "generatedTitle": "Biệt thự ngoại ô với những hàng hiên rộng mở ra thiên nhiên: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/biet-thu-ngoai-o-voi-nhung-hang-hien-rong-mo-ra-thien-nhien-3291.html",
-        "wordCount": 796,
-        "trendScore": 92,
         "status": "published"
       }
     ]
