@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-20T15:56:08.231Z",
-    "autoPublishedCount": 255,
+    "lastRunAt": "2026-12-20T23:02:37.474Z",
+    "autoPublishedCount": 256,
     "logs": [
+      {
+        "id": "news-log-1797807757474",
+        "timestamp": "2026-12-20T23:02:37.474Z",
+        "trendTitle": "Việt Nam quy hoạch sân bay quốc tế với đường băng thứ 2 dài 3.200m, tổng diện tích hơn 514ha, vốn đầu tư dự kiến 24.400 tỷ đồng",
+        "generatedTitle": "Việt Nam quy hoạch sân bay quốc tế với đường băng thứ 2 dài 3.200m, tổng diện tích hơn 514ha, vốn đầu tư dự kiến 24.400 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-quy-hoach-san-bay-quoc-te-voi-duong-bang-thu-2-dai-3-200m-tong-dien-tich-hon-514ha-von-dau-tu-du-kien-24-400-ty-dong-3226.html",
+        "wordCount": 803,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1797782168230",
         "timestamp": "2026-12-20T15:56:08.230Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/bo-truong-tran-hong-minh-quan-ly-chat-cap-mo-vat-lieu-phuc-vu-cao-toc-quy-nhon---pleiku-5867.html",
         "wordCount": 800,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797332526930",
-        "timestamp": "2026-12-15T11:02:06.930Z",
-        "trendTitle": "Việt Nam đang xây siêu dự án hơn 16.200 tỷ đồng được ví như “Bà Nà Hills thứ hai”: Có 5 tuyến cáp treo nối hồ nước với đỉnh núi cao hơn 1.000m, một số hạng mục sẽ hoàn thành vào tháng 10/2027",
-        "generatedTitle": "Việt Nam đang xây siêu dự án hơn 16.200 tỷ đồng được ví như “Bà Nà Hills thứ hai”: Có 5 tuyến cáp treo nối hồ nước với đỉnh núi cao hơn 1.000m, một số hạng mục sẽ hoàn thành vào tháng 10/2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/viet-nam-dang-xay-sieu-du-an-hon-16-200-ty-dong-duoc-vi-nhu-ba-na-hills-thu-hai-co-5-tuyen-cap-treo-noi-ho-nuoc-voi-dinh-nui-cao-hon-1-000m-mot-so-hang-muc-se-hoan-thanh-vao-thang-10-2027-5523.html",
-        "wordCount": 827,
-        "trendScore": 82,
         "status": "published"
       }
     ]
