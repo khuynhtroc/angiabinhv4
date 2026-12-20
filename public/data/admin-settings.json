@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-20T10:31:29.451Z",
-    "autoPublishedCount": 253,
+    "lastRunAt": "2026-12-20T11:01:59.513Z",
+    "autoPublishedCount": 254,
     "logs": [
+      {
+        "id": "news-log-1797764519513",
+        "timestamp": "2026-12-20T11:01:59.513Z",
+        "trendTitle": "Hà Nội định hướng phát triển mạng lưới đi bộ ngầm quanh hồ Hoàn Kiếm",
+        "generatedTitle": "Hà Nội định hướng phát triển mạng lưới đi bộ ngầm quanh hồ Hoàn Kiếm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-dinh-huong-phat-trien-mang-luoi-di-bo-ngam-quanh-ho-hoan-kiem-2329.html",
+        "wordCount": 807,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797762689451",
         "timestamp": "2026-12-20T10:31:29.451Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/biet-thu-ngoai-o-voi-nhung-hang-hien-rong-mo-ra-thien-nhien-3291.html",
         "wordCount": 796,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797289349318",
-        "timestamp": "2026-12-14T23:02:29.318Z",
-        "trendTitle": "Từ 19/12, điều chỉnh giao thông khu vực Ngã sáu Dân Chủ để thi công ga metro",
-        "generatedTitle": "Từ 19/12, điều chỉnh giao thông khu vực Ngã sáu Dân Chủ để thi công ga metro: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/tu-19-12-dieu-chinh-giao-thong-khu-vuc-nga-sau-dan-chu-de-thi-cong-ga-metro-4890.html",
-        "wordCount": 796,
-        "trendScore": 71,
         "status": "published"
       }
     ]
