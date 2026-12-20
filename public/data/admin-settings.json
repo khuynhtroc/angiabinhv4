@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-20T01:34:55.331Z",
-    "autoPublishedCount": 251,
+    "lastRunAt": "2026-12-20T05:02:02.630Z",
+    "autoPublishedCount": 252,
     "logs": [
+      {
+        "id": "news-log-1797742922630",
+        "timestamp": "2026-12-20T05:02:02.630Z",
+        "trendTitle": "Hà Nội chấn chỉnh chất lượng thi công, yêu cầu kiểm điểm tại 3 dự án giao thông",
+        "generatedTitle": "Hà Nội chấn chỉnh chất lượng thi công, yêu cầu kiểm điểm tại 3 dự án giao thông: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-chan-chinh-chat-luong-thi-cong-yeu-cau-kiem-diem-tai-3-du-an-giao-thong-6269.html",
+        "wordCount": 798,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797730495331",
         "timestamp": "2026-12-20T01:34:55.331Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/viet-nam-huy-dong-hang-nghin-nguoi-dua-35-000-tan-sat-thep-xi-mang-xuyen-rung-van-chuyen-4-200-khoi-da-nang-300-kg-de-xay-tuyen-cap-treo-len-thang-dinh-nui-cao-3-143-m-xac-lap-2-ky-luc-the-gioi-5542.html",
         "wordCount": 815,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797246146279",
-        "timestamp": "2026-12-14T11:02:26.279Z",
-        "trendTitle": "Diện mạo tuyến đường tính mở rộng 60m, 10 làn xe ở Nghệ An",
-        "generatedTitle": "Diện mạo tuyến đường tính mở rộng 60m, 10 làn xe ở Nghệ An: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dien-mao-tuyen-duong-tinh-mo-rong-60m-10-lan-xe-o-nghe-an-2989.html",
-        "wordCount": 792,
-        "trendScore": 82,
         "status": "published"
       }
     ]
