@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-21T11:02:33.856Z",
-    "autoPublishedCount": 259,
+    "lastRunAt": "2026-12-21T12:30:23.732Z",
+    "autoPublishedCount": 260,
     "logs": [
+      {
+        "id": "news-log-1797856223732",
+        "timestamp": "2026-12-21T12:30:23.732Z",
+        "trendTitle": "Hà Nội định hướng mặt cắt các trục Phạm Hùng, Cầu Giấy, Nguyễn Trãi lên đến 68 m",
+        "generatedTitle": "Hà Nội định hướng mặt cắt các trục Phạm Hùng, Cầu Giấy, Nguyễn Trãi lên đến 68 m: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-dinh-huong-mat-cat-cac-truc-pham-hung-cau-giay-nguyen-trai-len-den-68-m-1833.html",
+        "wordCount": 840,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797850953856",
         "timestamp": "2026-12-21T11:02:33.856Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thanh-pho-so-huu-sieu-san-bay-16-ty-usd-se-co-them-2-du-an-18-3-ty-usd-quy-mo-1-250ha-0784.html",
         "wordCount": 807,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797415331694",
-        "timestamp": "2026-12-16T10:02:11.694Z",
-        "trendTitle": "Hà Nội: Vành đai 2,5 đoạn Ngụy Như Kon Tum - Nguyễn Trãi đang thành hình",
-        "generatedTitle": "Hà Nội: Vành đai 2,5 đoạn Ngụy Như Kon Tum - Nguyễn Trãi đang thành hình: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-vanh-dai-2-5-doan-nguy-nhu-kon-tum---nguyen-trai-dang-thanh-hinh-5762.html",
-        "wordCount": 800,
-        "trendScore": 88,
         "status": "published"
       }
     ]
