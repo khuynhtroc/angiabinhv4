@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-21T12:30:23.732Z",
-    "autoPublishedCount": 260,
+    "lastRunAt": "2026-12-21T23:02:15.521Z",
+    "autoPublishedCount": 261,
     "logs": [
+      {
+        "id": "news-log-1797894135521",
+        "timestamp": "2026-12-21T23:02:15.521Z",
+        "trendTitle": "TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4",
+        "generatedTitle": "TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tp-hcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7-000-ty-dong-ket-noi-cao-toc-ben-luc---long-thanh-va-vanh-dai-4-4105.html",
+        "wordCount": 814,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1797856223732",
         "timestamp": "2026-12-21T12:30:23.732Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/phat-hien-2-bao-cao-von-ngan-sach-dau-tu-cao-toc-venh-nhau-hon-18-ty-8013.html",
         "wordCount": 810,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797418940177",
-        "timestamp": "2026-12-16T11:02:20.177Z",
-        "trendTitle": "Thành phố sở hữu siêu sân bay 16 tỷ USD sẽ có thêm 2 dự án 18,3 tỷ USD, quy mô 1.250ha",
-        "generatedTitle": "Thành phố sở hữu siêu sân bay 16 tỷ USD sẽ có thêm 2 dự án 18,3 tỷ USD, quy mô 1.250ha: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thanh-pho-so-huu-sieu-san-bay-16-ty-usd-se-co-them-2-du-an-18-3-ty-usd-quy-mo-1-250ha-0784.html",
-        "wordCount": 807,
-        "trendScore": 82,
         "status": "published"
       }
     ]
