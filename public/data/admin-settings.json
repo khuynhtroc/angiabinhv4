@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-21T01:44:27.294Z",
-    "autoPublishedCount": 257,
+    "lastRunAt": "2026-12-21T05:02:31.211Z",
+    "autoPublishedCount": 258,
     "logs": [
+      {
+        "id": "news-log-1797829351211",
+        "timestamp": "2026-12-21T05:02:31.211Z",
+        "trendTitle": "“Ông lớn” ngành xây dựng Việt Nam chỉ mất 16 ngày đúc phiến dầm nặng 750 tấn trên tuyến đường sắt tốc độ cao 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng",
+        "generatedTitle": "“Ông lớn” ngành xây dựng Việt Nam chỉ mất 16 ngày đúc phiến dầm nặng 750 tấn trên tuyến đường sắt tốc độ cao 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ong-lon-nganh-xay-dung-viet-nam-chi-mat-16-ngay-duc-phien-dam-nang-750-tan-tren-tuyen-duong-sat-toc-do-cao-5-6-ty-usd-cua-ty-phu-pham-nhat-vuong-8353.html",
+        "wordCount": 823,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797817467294",
         "timestamp": "2026-12-21T01:44:27.294Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/chong-cheo-du-an-via-he-duong-tam-trinh-moi-lam-xong-da-nut-vo-0852.html",
         "wordCount": 791,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797375726860",
-        "timestamp": "2026-12-15T23:02:06.860Z",
-        "trendTitle": "3 tuyến metro do liên danh Vinhomes của tỷ phú Phạm Nhật Vượng làm tổng thầu có chuyển động mới",
-        "generatedTitle": "3 tuyến metro do liên danh Vinhomes của tỷ phú Phạm Nhật Vượng làm tổng thầu có chuyển động mới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/3-tuyen-metro-do-lien-danh-vinhomes-cua-ty-phu-pham-nhat-vuong-lam-tong-thau-co-chuyen-dong-moi-4205.html",
-        "wordCount": 795,
-        "trendScore": 75,
         "status": "published"
       }
     ]
