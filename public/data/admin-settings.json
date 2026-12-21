@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-21T05:02:31.211Z",
-    "autoPublishedCount": 258,
+    "lastRunAt": "2026-12-21T11:02:33.856Z",
+    "autoPublishedCount": 259,
     "logs": [
+      {
+        "id": "news-log-1797850953856",
+        "timestamp": "2026-12-21T11:02:33.856Z",
+        "trendTitle": "Thi công mở rộng QL6 đoạn Ba La - Xuân Mai: Thiếu nhân công, vật liệu xây dựng khan hiếm",
+        "generatedTitle": "Thi công mở rộng QL6 đoạn Ba La - Xuân Mai: Thiếu nhân công, vật liệu xây dựng khan hiếm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thi-cong-mo-rong-ql6-doan-ba-la---xuan-mai-thieu-nhan-cong-vat-lieu-xay-dung-khan-hiem-8415.html",
+        "wordCount": 807,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1797829351211",
         "timestamp": "2026-12-21T05:02:31.211Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-vanh-dai-2-5-doan-nguy-nhu-kon-tum---nguyen-trai-dang-thanh-hinh-5762.html",
         "wordCount": 800,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797397323942",
-        "timestamp": "2026-12-16T05:02:03.942Z",
-        "trendTitle": "Chồng chéo dự án, vỉa hè đường Tam Trinh mới làm xong đã nứt vỡ",
-        "generatedTitle": "Chồng chéo dự án, vỉa hè đường Tam Trinh mới làm xong đã nứt vỡ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/chong-cheo-du-an-via-he-duong-tam-trinh-moi-lam-xong-da-nut-vo-0852.html",
-        "wordCount": 791,
-        "trendScore": 92,
         "status": "published"
       }
     ]
