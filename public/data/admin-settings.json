@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-20T23:02:37.474Z",
-    "autoPublishedCount": 256,
+    "lastRunAt": "2026-12-21T01:44:27.294Z",
+    "autoPublishedCount": 257,
     "logs": [
+      {
+        "id": "news-log-1797817467294",
+        "timestamp": "2026-12-21T01:44:27.294Z",
+        "trendTitle": "Thêm 57 xe buýt điện lăn bánh, Transerco tăng tốc hành trình xanh hóa giao thông Thủ đô",
+        "generatedTitle": "Thêm 57 xe buýt điện lăn bánh, Transerco tăng tốc hành trình xanh hóa giao thông Thủ đô: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/them-57-xe-buyt-dien-lan-banh-transerco-tang-toc-hanh-trinh-xanh-hoa-giao-thong-thu-do-7396.html",
+        "wordCount": 798,
+        "trendScore": 78,
+        "status": "published"
+      },
       {
         "id": "news-log-1797807757474",
         "timestamp": "2026-12-20T23:02:37.474Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/3-tuyen-metro-do-lien-danh-vinhomes-cua-ty-phu-pham-nhat-vuong-lam-tong-thau-co-chuyen-dong-moi-4205.html",
         "wordCount": 795,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797351649294",
-        "timestamp": "2026-12-15T16:20:49.294Z",
-        "trendTitle": "Bộ trưởng Trần Hồng Minh: Quản lý chặt cấp mỏ vật liệu phục vụ cao tốc Quy Nhơn - Pleiku",
-        "generatedTitle": "Bộ trưởng Trần Hồng Minh: Quản lý chặt cấp mỏ vật liệu phục vụ cao tốc Quy Nhơn - Pleiku: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/bo-truong-tran-hong-minh-quan-ly-chat-cap-mo-vat-lieu-phuc-vu-cao-toc-quy-nhon---pleiku-5867.html",
-        "wordCount": 800,
-        "trendScore": 88,
         "status": "published"
       }
     ]
