@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-22T05:02:18.390Z",
-    "autoPublishedCount": 263,
+    "lastRunAt": "2026-12-22T11:02:39.885Z",
+    "autoPublishedCount": 264,
     "logs": [
+      {
+        "id": "news-log-1797937359885",
+        "timestamp": "2026-12-22T11:02:39.885Z",
+        "trendTitle": "Đường Vành đai 2,5(Hà Nội): Đoạn vỉa hè vừa được làm xong đã bị đục lên cải tạo",
+        "generatedTitle": "Đường Vành đai 2,5(Hà Nội): Đoạn vỉa hè vừa được làm xong đã bị đục lên cải tạo: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/duong-vanh-dai-2-5-ha-noi-doan-via-he-vua-duoc-lam-xong-da-bi-duc-len-cai-tao-6269.html",
+        "wordCount": 797,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797915738390",
         "timestamp": "2026-12-22T05:02:18.390Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Việt Nam sắp có sân bay gần 10.000 tỷ đồng tại tỉnh miền núi Tây Bắc: Quy hoạch trên diện tích 171,7ha, hướng tới đón 1,5 triệu khách mỗi năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/viet-nam-sap-co-san-bay-gan-10-000-ty-dong-tai-tinh-mien-nui-tay-bac-quy-hoach-tren-dien-tich-171-7ha-huong-toi-don-1-5-trieu-khach-moi-nam-4733.html",
         "wordCount": 809,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797476242190",
-        "timestamp": "2026-12-17T02:57:22.190Z",
-        "trendTitle": "Dự án 220 tỷ vừa khởi công đã bị hủy, dân 'nín thở' qua đường độc đạo",
-        "generatedTitle": "Dự án 220 tỷ vừa khởi công đã bị hủy, dân 'nín thở' qua đường độc đạo: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/du-an-220-ty-vua-khoi-cong-da-bi-huy-dan-nin-tho-qua-duong-doc-dao-8334.html",
-        "wordCount": 804,
         "trendScore": 82,
         "status": "published"
       }
