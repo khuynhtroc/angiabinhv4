@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-22T03:38:41.383Z",
-    "autoPublishedCount": 262,
+    "lastRunAt": "2026-12-22T05:02:18.390Z",
+    "autoPublishedCount": 263,
     "logs": [
+      {
+        "id": "news-log-1797915738390",
+        "timestamp": "2026-12-22T05:02:18.390Z",
+        "trendTitle": "Không còn cái tên FLC Faros...doanh nghiệp của ông Trịnh Văn Quyết nhắm thẳng vào lĩnh hạ tầng giao thông",
+        "generatedTitle": "Không còn cái tên FLC Faros...doanh nghiệp của ông Trịnh Văn Quyết nhắm thẳng vào lĩnh hạ tầng giao thông: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/khong-con-cai-ten-flc-faros-doanh-nghiep-cua-ong-trinh-van-quyet-nham-thang-vao-linh-ha-tang-giao-thong-7678.html",
+        "wordCount": 775,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797910721383",
         "timestamp": "2026-12-22T03:38:41.383Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/du-an-220-ty-vua-khoi-cong-da-bi-huy-dan-nin-tho-qua-duong-doc-dao-8334.html",
         "wordCount": 804,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797462129780",
-        "timestamp": "2026-12-16T23:02:09.780Z",
-        "trendTitle": "Phân khúc bất động sản nào chống chịu tốt trong mùa thấp điểm?",
-        "generatedTitle": "Phân khúc bất động sản nào chống chịu tốt trong mùa thấp điểm?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/phan-khuc-bat-dong-san-nao-chong-chiu-tot-trong-mua-thap-diem-8504.html",
-        "wordCount": 788,
-        "trendScore": 72,
         "status": "published"
       }
     ]
