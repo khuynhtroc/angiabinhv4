@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-22T12:20:56.314Z",
-    "autoPublishedCount": 265,
+    "lastRunAt": "2026-12-22T23:02:29.019Z",
+    "autoPublishedCount": 266,
     "logs": [
+      {
+        "id": "news-log-1797980549019",
+        "timestamp": "2026-12-22T23:02:29.019Z",
+        "trendTitle": "Ít người biết cây cầu hơn 13.600 tỷ đồng tại Hà Nội được xây bằng công nghệ hiện đại: Hàng loạt cọc thép khổng lồ cắm sâu 38m dưới lòng sông, dựng 5 trụ tháp cao tương đương toà nhà 37 tầng",
+        "generatedTitle": "Ít người biết cây cầu hơn 13.600 tỷ đồng tại Hà Nội được xây bằng công nghệ hiện đại: Hàng loạt cọc thép khổng lồ cắm sâu 38m dưới lòng sông, dựng 5 trụ tháp cao tương đương toà nhà 37 tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/it-nguoi-biet-cay-cau-hon-13-600-ty-dong-tai-ha-noi-duoc-xay-bang-cong-nghe-hien-dai-hang-loat-coc-thep-khong-lo-cam-sau-38m-duoi-long-song-dung-5-tru-thap-cao-tuong-duong-toa-nha-37-tang-3815.html",
+        "wordCount": 841,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1797942056314",
         "timestamp": "2026-12-22T12:20:56.314Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Chủ tịch TPHCM: Quyết tâm khởi công 5 tuyến metro trong năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/chu-tich-tphcm-quyet-tam-khoi-cong-5-tuyen-metro-trong-nam-2027-8079.html",
         "wordCount": 781,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797505329613",
-        "timestamp": "2026-12-17T11:02:09.613Z",
-        "trendTitle": "Hiện trạng 7 tuyến phố 'điểm nóng' ở Hà Nội đang được xén vỉa hè",
-        "generatedTitle": "Hiện trạng 7 tuyến phố 'điểm nóng' ở Hà Nội đang được xén vỉa hè: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/hien-trang-7-tuyen-pho-diem-nong-o-ha-noi-dang-duoc-xen-via-he-7147.html",
-        "wordCount": 798,
         "trendScore": 82,
         "status": "published"
       }
