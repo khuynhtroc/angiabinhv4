@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-21T23:02:15.521Z",
-    "autoPublishedCount": 261,
+    "lastRunAt": "2026-12-22T03:38:41.383Z",
+    "autoPublishedCount": 262,
     "logs": [
+      {
+        "id": "news-log-1797910721383",
+        "timestamp": "2026-12-22T03:38:41.383Z",
+        "trendTitle": "Thành phố đáng sống bậc nhất Việt Nam dự kiến xây 2 nút giao khác mức tại cửa ngõ sân bay và phía Tây cầu Rồng, có thêm 2 công viên kết hợp bãi đỗ xe ngầm",
+        "generatedTitle": "Thành phố đáng sống bậc nhất Việt Nam dự kiến xây 2 nút giao khác mức tại cửa ngõ sân bay và phía Tây cầu Rồng, có thêm 2 công viên kết hợp bãi đỗ xe ngầm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thanh-pho-dang-song-bac-nhat-viet-nam-du-kien-xay-2-nut-giao-khac-muc-tai-cua-ngo-san-bay-va-phia-tay-cau-rong-co-them-2-cong-vien-ket-hop-bai-do-xe-ngam-8597.html",
+        "wordCount": 821,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1797894135521",
         "timestamp": "2026-12-21T23:02:15.521Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/phan-khuc-bat-dong-san-nao-chong-chiu-tot-trong-mua-thap-diem-8504.html",
         "wordCount": 788,
         "trendScore": 72,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797451678057",
-        "timestamp": "2026-12-16T20:07:58.057Z",
-        "trendTitle": "Phát hiện 2 báo cáo vốn ngân sách đầu tư cao tốc 'vênh' nhau hơn 18 tỷ",
-        "generatedTitle": "Phát hiện 2 báo cáo vốn ngân sách đầu tư cao tốc 'vênh' nhau hơn 18 tỷ: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/phat-hien-2-bao-cao-von-ngan-sach-dau-tu-cao-toc-venh-nhau-hon-18-ty-8013.html",
-        "wordCount": 810,
-        "trendScore": 75,
         "status": "published"
       }
     ]
