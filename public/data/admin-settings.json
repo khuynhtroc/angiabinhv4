@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-23T05:02:38.602Z",
-    "autoPublishedCount": 268,
+    "lastRunAt": "2026-12-23T11:02:16.440Z",
+    "autoPublishedCount": 269,
     "logs": [
+      {
+        "id": "news-log-1798023736440",
+        "timestamp": "2026-12-23T11:02:16.440Z",
+        "trendTitle": "Hà Nội rào chắn 1,25 km đường Cổ Linh, hạn chế xe tải lớn và xe khách ban ngày",
+        "generatedTitle": "Hà Nội rào chắn 1,25 km đường Cổ Linh, hạn chế xe tải lớn và xe khách ban ngày: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-rao-chan-1-25-km-duong-co-linh-han-che-xe-tai-lon-va-xe-khach-ban-ngay-5472.html",
+        "wordCount": 825,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798002158602",
         "timestamp": "2026-12-23T05:02:38.602Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/viet-nam-sap-co-them-san-bay-quoc-te-moi-rong-gan-2-000ha-cach-noi-bai-khoang-40km-von-dau-tu-196-000-ty-dong-co-the-don-may-bay-dai-gan-73-m-cao-tuong-duong-toa-nha-8-tang-1184.html",
         "wordCount": 806,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797558791787",
-        "timestamp": "2026-12-18T01:53:11.787Z",
-        "trendTitle": "“Ốc đảo xanh” và lợi thế nhất cự ly của The Vista Van La",
-        "generatedTitle": "“Ốc đảo xanh” và lợi thế nhất cự ly của The Vista Van La: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/oc-dao-xanh-va-loi-the-nhat-cu-ly-cua-the-vista-van-la-9072.html",
-        "wordCount": 811,
-        "trendScore": 72,
         "status": "published"
       }
     ]
