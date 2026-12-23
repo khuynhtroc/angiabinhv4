@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-23T11:02:16.440Z",
-    "autoPublishedCount": 269,
+    "lastRunAt": "2026-12-23T11:57:20.098Z",
+    "autoPublishedCount": 270,
     "logs": [
+      {
+        "id": "news-log-1798027040098",
+        "timestamp": "2026-12-23T11:57:20.098Z",
+        "trendTitle": "Diễn biến mới nhất về tuyến đường rộng 90m do Vingroup của tỷ phú Phạm Nhật Vượng đầu tư tại thành phố giàu nhất miền Bắc",
+        "generatedTitle": "Diễn biến mới nhất về tuyến đường rộng 90m do Vingroup của tỷ phú Phạm Nhật Vượng đầu tư tại thành phố giàu nhất miền Bắc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dien-bien-moi-nhat-ve-tuyen-duong-rong-90m-do-vingroup-cua-ty-phu-pham-nhat-vuong-dau-tu-tai-thanh-pho-giau-nhat-mien-bac-9855.html",
+        "wordCount": 822,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798023736440",
         "timestamp": "2026-12-23T11:02:16.440Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/quang-tri-tang-toc-chuan-bi-loat-du-an-giao-thong-hon-3-250-ty-dong-3181.html",
         "wordCount": 800,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797570156027",
-        "timestamp": "2026-12-18T05:02:36.027Z",
-        "trendTitle": "Việt Nam sắp có thêm sân bay quốc tế mới rộng gần 2.000ha cách Nội Bài khoảng 40km, vốn đầu tư 196.000 tỷ đồng, có thể đón máy bay dài gần 73 m, cao tương đương tòa nhà 8 tầng",
-        "generatedTitle": "Việt Nam sắp có thêm sân bay quốc tế mới rộng gần 2.000ha cách Nội Bài khoảng 40km, vốn đầu tư 196.000 tỷ đồng, có thể đón máy bay dài gần 73 m, cao tương đương tòa nhà 8 tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/viet-nam-sap-co-them-san-bay-quoc-te-moi-rong-gan-2-000ha-cach-noi-bai-khoang-40km-von-dau-tu-196-000-ty-dong-co-the-don-may-bay-dai-gan-73-m-cao-tuong-duong-toa-nha-8-tang-1184.html",
-        "wordCount": 806,
-        "trendScore": 82,
         "status": "published"
       }
     ]
