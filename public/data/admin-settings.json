@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-22T23:02:29.019Z",
-    "autoPublishedCount": 266,
+    "lastRunAt": "2026-12-23T03:01:12.662Z",
+    "autoPublishedCount": 267,
     "logs": [
+      {
+        "id": "news-log-1797994872662",
+        "timestamp": "2026-12-23T03:01:12.662Z",
+        "trendTitle": "Bụi mù mịt, đường sá ngổn ngang tại các công trường giao thông ở Hà Nội",
+        "generatedTitle": "Bụi mù mịt, đường sá ngổn ngang tại các công trường giao thông ở Hà Nội: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/bui-mu-mit-duong-sa-ngon-ngang-tai-cac-cong-truong-giao-thong-o-ha-noi-8849.html",
+        "wordCount": 803,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797980549019",
         "timestamp": "2026-12-22T23:02:29.019Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/duong-ven-song-cai-tang-toc-ve-dich-hon-2km-chuan-bi-tham-nhua-7561.html",
         "wordCount": 807,
         "trendScore": 81,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797506538498",
-        "timestamp": "2026-12-17T11:22:18.498Z",
-        "trendTitle": "Chủ tịch TPHCM: Quyết tâm khởi công 5 tuyến metro trong năm 2027",
-        "generatedTitle": "Chủ tịch TPHCM: Quyết tâm khởi công 5 tuyến metro trong năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/chu-tich-tphcm-quyet-tam-khoi-cong-5-tuyen-metro-trong-nam-2027-8079.html",
-        "wordCount": 781,
-        "trendScore": 82,
         "status": "published"
       }
     ]
