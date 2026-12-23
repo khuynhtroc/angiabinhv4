@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-23T03:01:12.662Z",
-    "autoPublishedCount": 267,
+    "lastRunAt": "2026-12-23T05:02:38.602Z",
+    "autoPublishedCount": 268,
     "logs": [
+      {
+        "id": "news-log-1798002158602",
+        "timestamp": "2026-12-23T05:02:38.602Z",
+        "trendTitle": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật",
+        "generatedTitle": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/qua-nhanh-nha-ga-hinh-phuong-hoang-lua-tai-san-bay-58-000-ty-dong-da-hoan-thanh-mai-thep-33-000-tan-lap-9-500-tam-kinh-chuan-bi-thu-nghiem-chuyen-bay-ky-thuat-1071.html",
+        "wordCount": 814,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1797994872662",
         "timestamp": "2026-12-23T03:01:12.662Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/oc-dao-xanh-va-loi-the-nhat-cu-ly-cua-the-vista-van-la-9072.html",
         "wordCount": 811,
         "trendScore": 72,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797548532043",
-        "timestamp": "2026-12-17T23:02:12.043Z",
-        "trendTitle": "Đường ven sông Cái tăng tốc về đích, hơn 2km chuẩn bị thảm nhựa",
-        "generatedTitle": "Đường ven sông Cái tăng tốc về đích, hơn 2km chuẩn bị thảm nhựa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/duong-ven-song-cai-tang-toc-ve-dich-hon-2km-chuan-bi-tham-nhua-7561.html",
-        "wordCount": 807,
-        "trendScore": 81,
         "status": "published"
       }
     ]
