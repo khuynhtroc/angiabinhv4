@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-23T11:57:20.098Z",
-    "autoPublishedCount": 270,
+    "lastRunAt": "2026-12-23T23:02:24.546Z",
+    "autoPublishedCount": 271,
     "logs": [
+      {
+        "id": "news-log-1798066944546",
+        "timestamp": "2026-12-23T23:02:24.546Z",
+        "trendTitle": "Diễn biến mới nhất về cầu dây văng rộng nhất Hải Phòng, sở hữu trụ tháp cao bằng tòa nhà 40 tầng, nằm sát vách dự án hơn 2 tỷ USD của Vingroup",
+        "generatedTitle": "Diễn biến mới nhất về cầu dây văng rộng nhất Hải Phòng, sở hữu trụ tháp cao bằng tòa nhà 40 tầng, nằm sát vách dự án hơn 2 tỷ USD của Vingroup: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dien-bien-moi-nhat-ve-cau-day-vang-rong-nhat-hai-phong-so-huu-tru-thap-cao-bang-toa-nha-40-tang-nam-sat-vach-du-an-hon-2-ty-usd-cua-vingroup-9417.html",
+        "wordCount": 802,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1798027040098",
         "timestamp": "2026-12-23T11:57:20.098Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/sieu-du-an-san-bay-5-sao-duoc-ky-vong-lot-top-10-the-gioi-se-ket-noi-voi-5-tinh-thanh-phia-bac-bang-mang-luoi-7-tuyen-duong-bo-dai-hon-473-km-tong-von-dau-tu-332-000-ty-dong-6114.html",
         "wordCount": 829,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797591259560",
-        "timestamp": "2026-12-18T10:54:19.560Z",
-        "trendTitle": "Quảng Trị tăng tốc chuẩn bị loạt dự án giao thông hơn 3.250 tỷ đồng",
-        "generatedTitle": "Quảng Trị tăng tốc chuẩn bị loạt dự án giao thông hơn 3.250 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/quang-tri-tang-toc-chuan-bi-loat-du-an-giao-thong-hon-3-250-ty-dong-3181.html",
-        "wordCount": 800,
-        "trendScore": 88,
         "status": "published"
       }
     ]
