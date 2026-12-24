@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-24T05:01:59.874Z",
-    "autoPublishedCount": 273,
+    "lastRunAt": "2026-12-24T11:02:30.824Z",
+    "autoPublishedCount": 274,
     "logs": [
+      {
+        "id": "news-log-1798110150824",
+        "timestamp": "2026-12-24T11:02:30.824Z",
+        "trendTitle": "3 ông lớn Vingroup, Sun Group, Sunshine Group đồng loạt kích hoạt cuộc chơi lớn: Người nhắm siêu đô thị 1,2 triệu tỷ, người đặt cược vào Phú Quốc, người hút 2 tỷ USD vốn ngoại",
+        "generatedTitle": "3 ông lớn Vingroup, Sun Group, Sunshine Group đồng loạt kích hoạt cuộc chơi lớn: Người nhắm siêu đô thị 1,2 triệu tỷ, người đặt cược vào Phú Quốc, người hút 2 tỷ USD vốn ngoại: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/3-ong-lon-vingroup-sun-group-sunshine-group-dong-loat-kich-hoat-cuoc-choi-lon-nguoi-nham-sieu-do-thi-1-2-trieu-ty-nguoi-dat-cuoc-vao-phu-quoc-nguoi-hut-2-ty-usd-von-ngoai-7409.html",
+        "wordCount": 820,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798088519874",
         "timestamp": "2026-12-24T05:01:59.874Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Hà Nội: Sau 9 tháng thi công, đường Vành đai 2,5 qua Thanh Xuân thay đổi ra sao?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/ha-noi-sau-9-thang-thi-cong-duong-vanh-dai-2-5-qua-thanh-xuan-thay-doi-ra-sao-1759.html",
         "wordCount": 787,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797634940034",
-        "timestamp": "2026-12-18T23:02:20.034Z",
-        "trendTitle": "Hạ tầng giao thông sẽ định hình lại bản đồ bất động sản TP HCM",
-        "generatedTitle": "Hạ tầng giao thông sẽ định hình lại bản đồ bất động sản TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-tang-giao-thong-se-dinh-hinh-lai-ban-do-bat-dong-san-tp-hcm-7876.html",
-        "wordCount": 801,
         "trendScore": 82,
         "status": "published"
       }
