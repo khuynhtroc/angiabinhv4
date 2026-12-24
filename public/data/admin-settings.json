@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-24T02:59:30.335Z",
-    "autoPublishedCount": 272,
+    "lastRunAt": "2026-12-24T05:01:59.874Z",
+    "autoPublishedCount": 273,
     "logs": [
+      {
+        "id": "news-log-1798088519874",
+        "timestamp": "2026-12-24T05:01:59.874Z",
+        "trendTitle": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí đến ngày 1-6-2027",
+        "generatedTitle": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí đến ngày 1-6-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/cao-toc-dien-chau---bai-vot-lui-thoi-diem-tang-phi-den-ngay-1-6-2027-7005.html",
+        "wordCount": 821,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798081170335",
         "timestamp": "2026-12-24T02:59:30.335Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Hạ tầng giao thông sẽ định hình lại bản đồ bất động sản TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/ha-tang-giao-thong-se-dinh-hinh-lai-ban-do-bat-dong-san-tp-hcm-7876.html",
         "wordCount": 801,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797611687978",
-        "timestamp": "2026-12-18T16:34:47.978Z",
-        "trendTitle": "Cử tri Hà Nội kiến nghị rà soát quy hoạch đường Bạch Mai 2 'treo' 26 năm",
-        "generatedTitle": "Cử tri Hà Nội kiến nghị rà soát quy hoạch đường Bạch Mai 2 'treo' 26 năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cu-tri-ha-noi-kien-nghi-ra-soat-quy-hoach-duong-bach-mai-2-treo-26-nam-7027.html",
-        "wordCount": 809,
         "trendScore": 82,
         "status": "published"
       }
