@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-24T12:02:08.155Z",
-    "autoPublishedCount": 275,
+    "lastRunAt": "2026-12-24T23:02:28.790Z",
+    "autoPublishedCount": 276,
     "logs": [
+      {
+        "id": "news-log-1798153348790",
+        "timestamp": "2026-12-24T23:02:28.790Z",
+        "trendTitle": "Việt Nam dựng con rồng thép dài 568m, nặng gần 9.000 tấn giữa sông Hàn: Kỹ sư dùng thiết bị nâng 200 tấn để lắp vòm thép",
+        "generatedTitle": "Việt Nam dựng con rồng thép dài 568m, nặng gần 9.000 tấn giữa sông Hàn: Kỹ sư dùng thiết bị nâng 200 tấn để lắp vòm thép: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-dung-con-rong-thep-dai-568m-nang-gan-9-000-tan-giua-song-han-ky-su-dung-thiet-bi-nang-200-tan-de-lap-vom-thep-4295.html",
+        "wordCount": 795,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798113728155",
         "timestamp": "2026-12-24T12:02:08.155Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/7-cay-cau-vuot-song-hong-tien-do-giua-cac-du-an-con-khoang-cach-dang-ke-7421.html",
         "wordCount": 851,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797656550378",
-        "timestamp": "2026-12-19T05:02:30.378Z",
-        "trendTitle": "Mua đất, xây nhà từ 1992, đóng thuế đầy đủ, bị thu hồi 33m2 có được bồi thường?",
-        "generatedTitle": "Mua đất, xây nhà từ 1992, đóng thuế đầy đủ, bị thu hồi 33m2 có được bồi thường?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/mua-dat-xay-nha-tu-1992-dong-thue-day-du-bi-thu-hoi-33m2-co-duoc-boi-thuong-7964.html",
-        "wordCount": 804,
-        "trendScore": 82,
         "status": "published"
       }
     ]
