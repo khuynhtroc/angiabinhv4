@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-23T23:02:24.546Z",
-    "autoPublishedCount": 271,
+    "lastRunAt": "2026-12-24T02:59:30.335Z",
+    "autoPublishedCount": 272,
     "logs": [
+      {
+        "id": "news-log-1798081170335",
+        "timestamp": "2026-12-24T02:59:30.335Z",
+        "trendTitle": "Phê duyệt phương án tổ chức giao thông cao tốc Cao Bồ-Mai Sơn sau mở rộng 6 làn xe",
+        "generatedTitle": "Phê duyệt phương án tổ chức giao thông cao tốc Cao Bồ-Mai Sơn sau mở rộng 6 làn xe: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phe-duyet-phuong-an-to-chuc-giao-thong-cao-toc-cao-bo-mai-son-sau-mo-rong-6-lan-xe-6558.html",
+        "wordCount": 828,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798066944546",
         "timestamp": "2026-12-23T23:02:24.546Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Cử tri Hà Nội kiến nghị rà soát quy hoạch đường Bạch Mai 2 'treo' 26 năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/cu-tri-ha-noi-kien-nghi-ra-soat-quy-hoach-duong-bach-mai-2-treo-26-nam-7027.html",
         "wordCount": 809,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797591734852",
-        "timestamp": "2026-12-18T11:02:14.852Z",
-        "trendTitle": "Siêu dự án sân bay 5 sao, được kỳ vọng lọt top 10 thế giới sẽ kết nối với 5 tỉnh, thành phía Bắc bằng mạng lưới 7 tuyến đường bộ dài hơn 473 km, tổng vốn đầu tư 332.000 tỷ đồng",
-        "generatedTitle": "Siêu dự án sân bay 5 sao, được kỳ vọng lọt top 10 thế giới sẽ kết nối với 5 tỉnh, thành phía Bắc bằng mạng lưới 7 tuyến đường bộ dài hơn 473 km, tổng vốn đầu tư 332.000 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/sieu-du-an-san-bay-5-sao-duoc-ky-vong-lot-top-10-the-gioi-se-ket-noi-voi-5-tinh-thanh-phia-bac-bang-mang-luoi-7-tuyen-duong-bo-dai-hon-473-km-tong-von-dau-tu-332-000-ty-dong-6114.html",
-        "wordCount": 829,
         "trendScore": 82,
         "status": "published"
       }
