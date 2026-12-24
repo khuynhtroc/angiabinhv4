@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-24T11:02:30.824Z",
-    "autoPublishedCount": 274,
+    "lastRunAt": "2026-12-24T12:02:08.155Z",
+    "autoPublishedCount": 275,
     "logs": [
+      {
+        "id": "news-log-1798113728155",
+        "timestamp": "2026-12-24T12:02:08.155Z",
+        "trendTitle": "Tỉnh được loạt “ông lớn” Vingroup, T&T, Tập đoàn Trump tìm đến đầu tư: Sắp có tuyến đường rộng gấp hơn 2 lần đường băng sân bay, chạy xuyên khu đô thị Ecopark",
+        "generatedTitle": "Tỉnh được loạt “ông lớn” Vingroup, T&T, Tập đoàn Trump tìm đến đầu tư: Sắp có tuyến đường rộng gấp hơn 2 lần đường băng sân bay, chạy xuyên khu đô thị Ecopark: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tinh-duoc-loat-ong-lon-vingroup-t-t-tap-doan-trump-tim-den-dau-tu-sap-co-tuyen-duong-rong-gap-hon-2-lan-duong-bang-san-bay-chay-xuyen-khu-do-thi-ecopark-5350.html",
+        "wordCount": 831,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798110150824",
         "timestamp": "2026-12-24T11:02:30.824Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Mua đất, xây nhà từ 1992, đóng thuế đầy đủ, bị thu hồi 33m2 có được bồi thường?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/mua-dat-xay-nha-tu-1992-dong-thue-day-du-bi-thu-hoi-33m2-co-duoc-boi-thuong-7964.html",
         "wordCount": 804,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797644895133",
-        "timestamp": "2026-12-19T01:48:15.133Z",
-        "trendTitle": "Hà Nội: Sau 9 tháng thi công, đường Vành đai 2,5 qua Thanh Xuân thay đổi ra sao?",
-        "generatedTitle": "Hà Nội: Sau 9 tháng thi công, đường Vành đai 2,5 qua Thanh Xuân thay đổi ra sao?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-sau-9-thang-thi-cong-duong-vanh-dai-2-5-qua-thanh-xuan-thay-doi-ra-sao-1759.html",
-        "wordCount": 787,
         "trendScore": 82,
         "status": "published"
       }
