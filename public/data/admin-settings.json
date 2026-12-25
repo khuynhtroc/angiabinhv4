@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-25T11:54:04.342Z",
-    "autoPublishedCount": 280,
+    "lastRunAt": "2026-12-25T23:02:40.288Z",
+    "autoPublishedCount": 281,
     "logs": [
+      {
+        "id": "news-log-1798239760288",
+        "timestamp": "2026-12-25T23:02:40.288Z",
+        "trendTitle": "Nhà vườn 130 m2 lấy cảm hứng từ lò nung gạch",
+        "generatedTitle": "Nhà vườn 130 m2 lấy cảm hứng từ lò nung gạch: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nha-vuon-130-m2-lay-cam-hung-tu-lo-nung-gach-0340.html",
+        "wordCount": 782,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798199644342",
         "timestamp": "2026-12-25T11:54:04.342Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-chan-chinh-chat-luong-thi-cong-yeu-cau-kiem-diem-tai-3-du-an-giao-thong-6269.html",
         "wordCount": 798,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797730495331",
-        "timestamp": "2026-12-20T01:34:55.331Z",
-        "trendTitle": "dự báo thời tiết 10 ngày tới",
-        "generatedTitle": "dự báo thời tiết 10 ngày tới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/du-bao-thoi-tiet-10-ngay-toi-0138.html",
-        "wordCount": 751,
-        "trendScore": 85,
         "status": "published"
       }
     ]
