@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-24T23:02:28.790Z",
-    "autoPublishedCount": 276,
+    "lastRunAt": "2026-12-25T02:52:34.672Z",
+    "autoPublishedCount": 277,
     "logs": [
+      {
+        "id": "news-log-1798167154672",
+        "timestamp": "2026-12-25T02:52:34.672Z",
+        "trendTitle": "Sản xuất gạch từ rác thải nhựa",
+        "generatedTitle": "Sản xuất gạch từ rác thải nhựa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/san-xuat-gach-tu-rac-thai-nhua-1859.html",
+        "wordCount": 788,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798153348790",
         "timestamp": "2026-12-24T23:02:28.790Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ca-mau-siet-tien-do-thao-go-diem-nghen-giai-ngan-von-dau-tu-cong-5134.html",
         "wordCount": 798,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797675961907",
-        "timestamp": "2026-12-19T10:26:01.907Z",
-        "trendTitle": "7 cây cầu vượt sông Hồng: Tiến độ giữa các dự án còn khoảng cách đáng kể",
-        "generatedTitle": "7 cây cầu vượt sông Hồng: Tiến độ giữa các dự án còn khoảng cách đáng kể: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/7-cay-cau-vuot-song-hong-tien-do-giua-cac-du-an-con-khoang-cach-dang-ke-7421.html",
-        "wordCount": 851,
-        "trendScore": 92,
         "status": "published"
       }
     ]
