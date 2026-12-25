@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-25T05:02:34.196Z",
-    "autoPublishedCount": 278,
+    "lastRunAt": "2026-12-25T11:02:17.799Z",
+    "autoPublishedCount": 279,
     "logs": [
+      {
+        "id": "news-log-1798196537799",
+        "timestamp": "2026-12-25T11:02:17.799Z",
+        "trendTitle": "Siết an toàn thi công trạm dừng nghỉ trên cao tốc Cam Lộ - La Sơn",
+        "generatedTitle": "Siết an toàn thi công trạm dừng nghỉ trên cao tốc Cam Lộ - La Sơn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/siet-an-toan-thi-cong-tram-dung-nghi-tren-cao-toc-cam-lo---la-son-5649.html",
+        "wordCount": 809,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1798174954196",
         "timestamp": "2026-12-25T05:02:34.196Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/fpt-khoi-cong-to-hop-giao-duc-quy-mo-gan-4-000-hoc-sinh-sinh-vien-tai-quang-tri-6409.html",
         "wordCount": 819,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797694834022",
-        "timestamp": "2026-12-19T15:40:34.022Z",
-        "trendTitle": "Bỏ kế hoạch di dời 2.000 hộ dân, Huế lý giải xây cầu vượt sông Hương",
-        "generatedTitle": "Bỏ kế hoạch di dời 2.000 hộ dân, Huế lý giải xây cầu vượt sông Hương: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/bo-ke-hoach-di-doi-2-000-ho-dan-hue-ly-giai-xay-cau-vuot-song-huong-7878.html",
-        "wordCount": 792,
-        "trendScore": 82,
         "status": "published"
       }
     ]
