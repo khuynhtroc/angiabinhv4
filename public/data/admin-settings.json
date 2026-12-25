@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-25T02:52:34.672Z",
-    "autoPublishedCount": 277,
+    "lastRunAt": "2026-12-25T05:02:34.196Z",
+    "autoPublishedCount": 278,
     "logs": [
+      {
+        "id": "news-log-1798174954196",
+        "timestamp": "2026-12-25T05:02:34.196Z",
+        "trendTitle": "Chưa từng có: Khách sạn 1,1 tỷ USD cao 160m có 3 khoảng rỗng khổng lồ xuyên tòa nhà, tiêu tốn hơn 28.000 tấn thép, do kiến trúc sư lừng danh thế giới thiết kế",
+        "generatedTitle": "Chưa từng có: Khách sạn 1,1 tỷ USD cao 160m có 3 khoảng rỗng khổng lồ xuyên tòa nhà, tiêu tốn hơn 28.000 tấn thép, do kiến trúc sư lừng danh thế giới thiết kế: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/chua-tung-co-khach-san-1-1-ty-usd-cao-160m-co-3-khoang-rong-khong-lo-xuyen-toa-nha-tieu-ton-hon-28-000-tan-thep-do-kien-truc-su-lung-danh-the-gioi-thiet-ke-9874.html",
+        "wordCount": 814,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798167154672",
         "timestamp": "2026-12-25T02:52:34.672Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/bo-ke-hoach-di-doi-2-000-ho-dan-hue-ly-giai-xay-cau-vuot-song-huong-7878.html",
         "wordCount": 792,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797678147013",
-        "timestamp": "2026-12-19T11:02:27.013Z",
-        "trendTitle": "Cà Mau siết tiến độ, tháo gỡ điểm nghẽn giải ngân vốn đầu tư công",
-        "generatedTitle": "Cà Mau siết tiến độ, tháo gỡ điểm nghẽn giải ngân vốn đầu tư công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ca-mau-siet-tien-do-thao-go-diem-nghen-giai-ngan-von-dau-tu-cong-5134.html",
-        "wordCount": 798,
-        "trendScore": 88,
         "status": "published"
       }
     ]
