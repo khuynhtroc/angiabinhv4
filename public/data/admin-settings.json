@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-25T11:02:17.799Z",
-    "autoPublishedCount": 279,
+    "lastRunAt": "2026-12-25T11:54:04.342Z",
+    "autoPublishedCount": 280,
     "logs": [
+      {
+        "id": "news-log-1798199644342",
+        "timestamp": "2026-12-25T11:54:04.342Z",
+        "trendTitle": "Lào Cai khánh thành đường nối hơn 600 tỷ đồng với cao tốc",
+        "generatedTitle": "Lào Cai khánh thành đường nối hơn 600 tỷ đồng với cao tốc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/lao-cai-khanh-thanh-duong-noi-hon-600-ty-dong-voi-cao-toc-2168.html",
+        "wordCount": 797,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798196537799",
         "timestamp": "2026-12-25T11:02:17.799Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/du-bao-thoi-tiet-10-ngay-toi-0138.html",
         "wordCount": 751,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797721356604",
-        "timestamp": "2026-12-19T23:02:36.604Z",
-        "trendTitle": "FPT khởi công tổ hợp giáo dục quy mô gần 4.000 học sinh, sinh viên tại Quảng Trị",
-        "generatedTitle": "FPT khởi công tổ hợp giáo dục quy mô gần 4.000 học sinh, sinh viên tại Quảng Trị: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/fpt-khoi-cong-to-hop-giao-duc-quy-mo-gan-4-000-hoc-sinh-sinh-vien-tai-quang-tri-6409.html",
-        "wordCount": 819,
-        "trendScore": 75,
         "status": "published"
       }
     ]
