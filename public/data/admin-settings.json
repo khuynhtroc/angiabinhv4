@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-26T05:02:14.175Z",
-    "autoPublishedCount": 283,
+    "lastRunAt": "2026-12-26T11:02:21.716Z",
+    "autoPublishedCount": 284,
     "logs": [
+      {
+        "id": "news-log-1798282941716",
+        "timestamp": "2026-12-26T11:02:21.716Z",
+        "trendTitle": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM",
+        "generatedTitle": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/can-cau-do-ra-duong-de-nguoi-di-xe-may-o-tp-hcm-9683.html",
+        "wordCount": 787,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798261334175",
         "timestamp": "2026-12-26T05:02:14.175Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/mat-bang-dut-quang-can-tro-tap-ket-vat-lieu-thi-cong-duong-vanh-dai-trong---tp-bac-lieu-9664.html",
         "wordCount": 808,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797764519513",
-        "timestamp": "2026-12-20T11:01:59.513Z",
-        "trendTitle": "Hà Nội định hướng phát triển mạng lưới đi bộ ngầm quanh hồ Hoàn Kiếm",
-        "generatedTitle": "Hà Nội định hướng phát triển mạng lưới đi bộ ngầm quanh hồ Hoàn Kiếm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-dinh-huong-phat-trien-mang-luoi-di-bo-ngam-quanh-ho-hoan-kiem-2329.html",
-        "wordCount": 807,
-        "trendScore": 82,
         "status": "published"
       }
     ]
