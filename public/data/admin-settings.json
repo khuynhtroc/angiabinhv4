@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-26T02:43:29.330Z",
-    "autoPublishedCount": 282,
+    "lastRunAt": "2026-12-26T05:02:14.175Z",
+    "autoPublishedCount": 283,
     "logs": [
+      {
+        "id": "news-log-1798261334175",
+        "timestamp": "2026-12-26T05:02:14.175Z",
+        "trendTitle": "Hà Nội tăng tốc thi công hầm chui gần 750 tỷ đồng, phấn đấu về đích sớm 8 tháng",
+        "generatedTitle": "Hà Nội tăng tốc thi công hầm chui gần 750 tỷ đồng, phấn đấu về đích sớm 8 tháng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-tang-toc-thi-cong-ham-chui-gan-750-ty-dong-phan-dau-ve-dich-som-8-thang-0686.html",
+        "wordCount": 794,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798253009330",
         "timestamp": "2026-12-26T02:43:29.330Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-dinh-huong-phat-trien-mang-luoi-di-bo-ngam-quanh-ho-hoan-kiem-2329.html",
         "wordCount": 807,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797762689451",
-        "timestamp": "2026-12-20T10:31:29.451Z",
-        "trendTitle": "Cần Thơ: Đường tỉnh 925B thi công chậm, nhà thầu gặp khó vì thiếu vật liệu",
-        "generatedTitle": "Cần Thơ: Đường tỉnh 925B thi công chậm, nhà thầu gặp khó vì thiếu vật liệu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/can-tho-duong-tinh-925b-thi-cong-cham-nha-thau-gap-kho-vi-thieu-vat-lieu-9076.html",
-        "wordCount": 807,
-        "trendScore": 88,
         "status": "published"
       }
     ]
