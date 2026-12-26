@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-26T11:23:39.003Z",
-    "autoPublishedCount": 285,
+    "lastRunAt": "2026-12-26T23:02:34.948Z",
+    "autoPublishedCount": 286,
     "logs": [
+      {
+        "id": "news-log-1798326154948",
+        "timestamp": "2026-12-26T23:02:34.948Z",
+        "trendTitle": "Công trình cao hơn 170m ở Thủ Thiêm đang được xây dựng với thiết kế 4 tòa tháp nối với nhau bằng 9 cây cầu thép trên cao do Sun Group đầu tư",
+        "generatedTitle": "Công trình cao hơn 170m ở Thủ Thiêm đang được xây dựng với thiết kế 4 tòa tháp nối với nhau bằng 9 cây cầu thép trên cao do Sun Group đầu tư: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/cong-trinh-cao-hon-170m-o-thu-thiem-dang-duoc-xay-dung-voi-thiet-ke-4-toa-thap-noi-voi-nhau-bang-9-cay-cau-thep-tren-cao-do-sun-group-dau-tu-7634.html",
+        "wordCount": 804,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798284219003",
         "timestamp": "2026-12-26T11:23:39.003Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/them-57-xe-buyt-dien-lan-banh-transerco-tang-toc-hanh-trinh-xanh-hoa-giao-thong-thu-do-7396.html",
         "wordCount": 798,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797807757474",
-        "timestamp": "2026-12-20T23:02:37.474Z",
-        "trendTitle": "Việt Nam quy hoạch sân bay quốc tế với đường băng thứ 2 dài 3.200m, tổng diện tích hơn 514ha, vốn đầu tư dự kiến 24.400 tỷ đồng",
-        "generatedTitle": "Việt Nam quy hoạch sân bay quốc tế với đường băng thứ 2 dài 3.200m, tổng diện tích hơn 514ha, vốn đầu tư dự kiến 24.400 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/viet-nam-quy-hoach-san-bay-quoc-te-voi-duong-bang-thu-2-dai-3-200m-tong-dien-tich-hon-514ha-von-dau-tu-du-kien-24-400-ty-dong-3226.html",
-        "wordCount": 803,
-        "trendScore": 75,
         "status": "published"
       }
     ]
