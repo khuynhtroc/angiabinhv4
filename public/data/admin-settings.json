@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-25T23:02:40.288Z",
-    "autoPublishedCount": 281,
+    "lastRunAt": "2026-12-26T02:43:29.330Z",
+    "autoPublishedCount": 282,
     "logs": [
+      {
+        "id": "news-log-1798253009330",
+        "timestamp": "2026-12-26T02:43:29.330Z",
+        "trendTitle": "Cây cầu hình hoa độc đáo ở Hà Nội trước ngày thông xe",
+        "generatedTitle": "Cây cầu hình hoa độc đáo ở Hà Nội trước ngày thông xe: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/cay-cau-hinh-hoa-doc-dao-o-ha-noi-truoc-ngay-thong-xe-1425.html",
+        "wordCount": 807,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798239760288",
         "timestamp": "2026-12-25T23:02:40.288Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/can-tho-duong-tinh-925b-thi-cong-cham-nha-thau-gap-kho-vi-thieu-vat-lieu-9076.html",
         "wordCount": 807,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797742922630",
-        "timestamp": "2026-12-20T05:02:02.630Z",
-        "trendTitle": "Hà Nội chấn chỉnh chất lượng thi công, yêu cầu kiểm điểm tại 3 dự án giao thông",
-        "generatedTitle": "Hà Nội chấn chỉnh chất lượng thi công, yêu cầu kiểm điểm tại 3 dự án giao thông: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-chan-chinh-chat-luong-thi-cong-yeu-cau-kiem-diem-tai-3-du-an-giao-thong-6269.html",
-        "wordCount": 798,
-        "trendScore": 82,
         "status": "published"
       }
     ]
