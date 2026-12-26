@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-26T11:02:21.716Z",
-    "autoPublishedCount": 284,
+    "lastRunAt": "2026-12-26T11:23:39.003Z",
+    "autoPublishedCount": 285,
     "logs": [
+      {
+        "id": "news-log-1798284219003",
+        "timestamp": "2026-12-26T11:23:39.003Z",
+        "trendTitle": "Dòng xe nối dài ở cửa ngõ Hà Nội những ngày cận Tết",
+        "generatedTitle": "Dòng xe nối dài ở cửa ngõ Hà Nội những ngày cận Tết: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dong-xe-noi-dai-o-cua-ngo-ha-noi-nhung-ngay-can-tet-2889.html",
+        "wordCount": 790,
+        "trendScore": 78,
+        "status": "published"
+      },
       {
         "id": "news-log-1798282941716",
         "timestamp": "2026-12-26T11:02:21.716Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/viet-nam-quy-hoach-san-bay-quoc-te-voi-duong-bang-thu-2-dai-3-200m-tong-dien-tich-hon-514ha-von-dau-tu-du-kien-24-400-ty-dong-3226.html",
         "wordCount": 803,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797782168230",
-        "timestamp": "2026-12-20T15:56:08.230Z",
-        "trendTitle": "Mặt bằng đứt quãng cản trở tập kết vật liệu thi công đường Vành đai trong - TP Bạc Liêu",
-        "generatedTitle": "Mặt bằng đứt quãng cản trở tập kết vật liệu thi công đường Vành đai trong - TP Bạc Liêu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/mat-bang-dut-quang-can-tro-tap-ket-vat-lieu-thi-cong-duong-vanh-dai-trong---tp-bac-lieu-9664.html",
-        "wordCount": 808,
-        "trendScore": 88,
         "status": "published"
       }
     ]
