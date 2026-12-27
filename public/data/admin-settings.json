@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-26T23:02:34.948Z",
-    "autoPublishedCount": 286,
+    "lastRunAt": "2026-12-27T02:08:37.721Z",
+    "autoPublishedCount": 287,
     "logs": [
+      {
+        "id": "news-log-1798337317721",
+        "timestamp": "2026-12-27T02:08:37.721Z",
+        "trendTitle": "Điều kiện bồi thường về đất khi Nhà nước thu hồi đất",
+        "generatedTitle": "Điều kiện bồi thường về đất khi Nhà nước thu hồi đất: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dieu-kien-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-9410.html",
+        "wordCount": 816,
+        "trendScore": 72,
+        "status": "published"
+      },
       {
         "id": "news-log-1798326154948",
         "timestamp": "2026-12-26T23:02:34.948Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ong-lon-nganh-xay-dung-viet-nam-chi-mat-16-ngay-duc-phien-dam-nang-750-tan-tren-tuyen-duong-sat-toc-do-cao-5-6-ty-usd-cua-ty-phu-pham-nhat-vuong-8353.html",
         "wordCount": 823,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797817467294",
-        "timestamp": "2026-12-21T01:44:27.294Z",
-        "trendTitle": "Thêm 57 xe buýt điện lăn bánh, Transerco tăng tốc hành trình xanh hóa giao thông Thủ đô",
-        "generatedTitle": "Thêm 57 xe buýt điện lăn bánh, Transerco tăng tốc hành trình xanh hóa giao thông Thủ đô: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/them-57-xe-buyt-dien-lan-banh-transerco-tang-toc-hanh-trinh-xanh-hoa-giao-thong-thu-do-7396.html",
-        "wordCount": 798,
-        "trendScore": 78,
         "status": "published"
       }
     ]
