@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-27T02:08:37.721Z",
-    "autoPublishedCount": 287,
+    "lastRunAt": "2026-12-27T05:02:12.419Z",
+    "autoPublishedCount": 288,
     "logs": [
+      {
+        "id": "news-log-1798347732419",
+        "timestamp": "2026-12-27T05:02:12.419Z",
+        "trendTitle": "Hà Nội cấm phương tiện lưu thông trên một đoạn đường Lĩnh Nam từ ngày 27-12",
+        "generatedTitle": "Hà Nội cấm phương tiện lưu thông trên một đoạn đường Lĩnh Nam từ ngày 27-12: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-noi-cam-phuong-tien-luu-thong-tren-mot-doan-duong-linh-nam-tu-ngay-27-12-3992.html",
+        "wordCount": 825,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798337317721",
         "timestamp": "2026-12-27T02:08:37.721Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thi-cong-mo-rong-ql6-doan-ba-la---xuan-mai-thieu-nhan-cong-vat-lieu-xay-dung-khan-hiem-8415.html",
         "wordCount": 807,
         "trendScore": 88,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797829351211",
-        "timestamp": "2026-12-21T05:02:31.211Z",
-        "trendTitle": "“Ông lớn” ngành xây dựng Việt Nam chỉ mất 16 ngày đúc phiến dầm nặng 750 tấn trên tuyến đường sắt tốc độ cao 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng",
-        "generatedTitle": "“Ông lớn” ngành xây dựng Việt Nam chỉ mất 16 ngày đúc phiến dầm nặng 750 tấn trên tuyến đường sắt tốc độ cao 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ong-lon-nganh-xay-dung-viet-nam-chi-mat-16-ngay-duc-phien-dam-nang-750-tan-tren-tuyen-duong-sat-toc-do-cao-5-6-ty-usd-cua-ty-phu-pham-nhat-vuong-8353.html",
-        "wordCount": 823,
-        "trendScore": 92,
         "status": "published"
       }
     ]
