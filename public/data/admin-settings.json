@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-27T11:02:31.206Z",
-    "autoPublishedCount": 289,
+    "lastRunAt": "2026-12-27T11:31:51.755Z",
+    "autoPublishedCount": 290,
     "logs": [
+      {
+        "id": "news-log-1798371111755",
+        "timestamp": "2026-12-27T11:31:51.755Z",
+        "trendTitle": "Thái Nguyên thông xe cây cầu hơn 800 tỷ, kết nối hai bờ sông Cầu",
+        "generatedTitle": "Thái Nguyên thông xe cây cầu hơn 800 tỷ, kết nối hai bờ sông Cầu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/thai-nguyen-thong-xe-cay-cau-hon-800-ty-ket-noi-hai-bo-song-cau-7448.html",
+        "wordCount": 811,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1798369351205",
         "timestamp": "2026-12-27T11:02:31.206Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/tp-hcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7-000-ty-dong-ket-noi-cao-toc-ben-luc---long-thanh-va-vanh-dai-4-4105.html",
         "wordCount": 814,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797856223732",
-        "timestamp": "2026-12-21T12:30:23.732Z",
-        "trendTitle": "Hà Nội định hướng mặt cắt các trục Phạm Hùng, Cầu Giấy, Nguyễn Trãi lên đến 68 m",
-        "generatedTitle": "Hà Nội định hướng mặt cắt các trục Phạm Hùng, Cầu Giấy, Nguyễn Trãi lên đến 68 m: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-dinh-huong-mat-cat-cac-truc-pham-hung-cau-giay-nguyen-trai-len-den-68-m-1833.html",
-        "wordCount": 840,
-        "trendScore": 82,
         "status": "published"
       }
     ]
