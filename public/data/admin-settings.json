@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-27T05:02:12.419Z",
-    "autoPublishedCount": 288,
+    "lastRunAt": "2026-12-27T11:02:31.206Z",
+    "autoPublishedCount": 289,
     "logs": [
+      {
+        "id": "news-log-1798369351205",
+        "timestamp": "2026-12-27T11:02:31.206Z",
+        "trendTitle": "Mở rộng cao tốc Bắc - Nam: Huy động mọi nguồn lực, tạo đột phá hạ tầng",
+        "generatedTitle": "Mở rộng cao tốc Bắc - Nam: Huy động mọi nguồn lực, tạo đột phá hạ tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/mo-rong-cao-toc-bac---nam-huy-dong-moi-nguon-luc-tao-dot-pha-ha-tang-7106.html",
+        "wordCount": 812,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798347732419",
         "timestamp": "2026-12-27T05:02:12.419Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-dinh-huong-mat-cat-cac-truc-pham-hung-cau-giay-nguyen-trai-len-den-68-m-1833.html",
         "wordCount": 840,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797850953856",
-        "timestamp": "2026-12-21T11:02:33.856Z",
-        "trendTitle": "Thi công mở rộng QL6 đoạn Ba La - Xuân Mai: Thiếu nhân công, vật liệu xây dựng khan hiếm",
-        "generatedTitle": "Thi công mở rộng QL6 đoạn Ba La - Xuân Mai: Thiếu nhân công, vật liệu xây dựng khan hiếm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thi-cong-mo-rong-ql6-doan-ba-la---xuan-mai-thieu-nhan-cong-vat-lieu-xay-dung-khan-hiem-8415.html",
-        "wordCount": 807,
-        "trendScore": 88,
         "status": "published"
       }
     ]
