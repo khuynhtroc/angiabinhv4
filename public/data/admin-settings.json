@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-27T11:31:51.755Z",
-    "autoPublishedCount": 290,
+    "lastRunAt": "2026-12-27T23:02:08.983Z",
+    "autoPublishedCount": 291,
     "logs": [
+      {
+        "id": "news-log-1798412528983",
+        "timestamp": "2026-12-27T23:02:08.983Z",
+        "trendTitle": "Tiến độ dự án Metro số 2 TPHCM hiện ra sao?",
+        "generatedTitle": "Tiến độ dự án Metro số 2 TPHCM hiện ra sao?: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tien-do-du-an-metro-so-2-tphcm-hien-ra-sao-0336.html",
+        "wordCount": 816,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798371111755",
         "timestamp": "2026-12-27T11:31:51.755Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thanh-pho-dang-song-bac-nhat-viet-nam-du-kien-xay-2-nut-giao-khac-muc-tai-cua-ngo-san-bay-va-phia-tay-cau-rong-co-them-2-cong-vien-ket-hop-bai-do-xe-ngam-8597.html",
         "wordCount": 821,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797894135521",
-        "timestamp": "2026-12-21T23:02:15.521Z",
-        "trendTitle": "TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4",
-        "generatedTitle": "TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/tp-hcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7-000-ty-dong-ket-noi-cao-toc-ben-luc---long-thanh-va-vanh-dai-4-4105.html",
-        "wordCount": 814,
-        "trendScore": 75,
         "status": "published"
       }
     ]
