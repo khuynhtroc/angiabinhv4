@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-28T02:33:00.023Z",
-    "autoPublishedCount": 292,
+    "lastRunAt": "2026-12-28T05:02:30.919Z",
+    "autoPublishedCount": 293,
     "logs": [
+      {
+        "id": "news-log-1798434150919",
+        "timestamp": "2026-12-28T05:02:30.919Z",
+        "trendTitle": "Phá dỡ sân vận động từng đón 200.000 người, có tháp đôi cao 38m để xây siêu công trình mới có sức chứa 90.000 người, lớn gấp đôi sân Mỹ Đình, vốn đầu tư 27.500 tỷ đồng",
+        "generatedTitle": "Phá dỡ sân vận động từng đón 200.000 người, có tháp đôi cao 38m để xây siêu công trình mới có sức chứa 90.000 người, lớn gấp đôi sân Mỹ Đình, vốn đầu tư 27.500 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/pha-do-san-van-dong-tung-don-200-000-nguoi-co-thap-doi-cao-38m-de-xay-sieu-cong-trinh-moi-co-suc-chua-90-000-nguoi-lon-gap-doi-san-my-dinh-von-dau-tu-27-500-ty-dong-8238.html",
+        "wordCount": 808,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798425180023",
         "timestamp": "2026-12-28T02:33:00.023Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Đường Vành đai 2,5(Hà Nội): Đoạn vỉa hè vừa được làm xong đã bị đục lên cải tạo: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/duong-vanh-dai-2-5-ha-noi-doan-via-he-vua-duoc-lam-xong-da-bi-duc-len-cai-tao-6269.html",
         "wordCount": 797,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797915738390",
-        "timestamp": "2026-12-22T05:02:18.390Z",
-        "trendTitle": "Không còn cái tên FLC Faros...doanh nghiệp của ông Trịnh Văn Quyết nhắm thẳng vào lĩnh hạ tầng giao thông",
-        "generatedTitle": "Không còn cái tên FLC Faros...doanh nghiệp của ông Trịnh Văn Quyết nhắm thẳng vào lĩnh hạ tầng giao thông: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/khong-con-cai-ten-flc-faros-doanh-nghiep-cua-ong-trinh-van-quyet-nham-thang-vao-linh-ha-tang-giao-thong-7678.html",
-        "wordCount": 775,
         "trendScore": 82,
         "status": "published"
       }
