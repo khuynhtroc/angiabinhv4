@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-28T11:02:30.731Z",
-    "autoPublishedCount": 294,
+    "lastRunAt": "2026-12-28T13:49:11.483Z",
+    "autoPublishedCount": 295,
     "logs": [
+      {
+        "id": "news-log-1798465751483",
+        "timestamp": "2026-12-28T13:49:11.483Z",
+        "trendTitle": "Phú Mỹ Hưng bàn giao những biệt thự đầu tiên tại Hồng Hạc City",
+        "generatedTitle": "Phú Mỹ Hưng bàn giao những biệt thự đầu tiên tại Hồng Hạc City: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/phu-my-hung-ban-giao-nhung-biet-thu-dau-tien-tai-hong-hac-city-7562.html",
+        "wordCount": 786,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798455750731",
         "timestamp": "2026-12-28T11:02:30.731Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/it-nguoi-biet-cay-cau-hon-13-600-ty-dong-tai-ha-noi-duoc-xay-bang-cong-nghe-hien-dai-hang-loat-coc-thep-khong-lo-cam-sau-38m-duoi-long-song-dung-5-tru-thap-cao-tuong-duong-toa-nha-37-tang-3815.html",
         "wordCount": 841,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797942056314",
-        "timestamp": "2026-12-22T12:20:56.314Z",
-        "trendTitle": "Dấu chân người \"lính thợ\" trên công trường giao thông huyết mạch",
-        "generatedTitle": "Dấu chân người \"lính thợ\" trên công trường giao thông huyết mạch: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dau-chan-nguoi-linh-tho-tren-cong-truong-giao-thong-huyet-mach-2287.html",
-        "wordCount": 790,
-        "trendScore": 78,
         "status": "published"
       }
     ]
