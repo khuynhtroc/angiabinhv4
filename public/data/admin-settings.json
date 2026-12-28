@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-28T05:02:30.919Z",
-    "autoPublishedCount": 293,
+    "lastRunAt": "2026-12-28T11:02:30.731Z",
+    "autoPublishedCount": 294,
     "logs": [
+      {
+        "id": "news-log-1798455750731",
+        "timestamp": "2026-12-28T11:02:30.731Z",
+        "trendTitle": "Sau gần 2 năm thi công, cây cầu vượt sông Hồng 1.500 tỷ đồng nối thẳng Việt Nam – Trung Quốc chính thức hợp long",
+        "generatedTitle": "Sau gần 2 năm thi công, cây cầu vượt sông Hồng 1.500 tỷ đồng nối thẳng Việt Nam – Trung Quốc chính thức hợp long: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/sau-gan-2-nam-thi-cong-cay-cau-vuot-song-hong-1-500-ty-dong-noi-thang-viet-nam-trung-quoc-chinh-thuc-hop-long-8462.html",
+        "wordCount": 801,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798434150919",
         "timestamp": "2026-12-28T05:02:30.919Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dau-chan-nguoi-linh-tho-tren-cong-truong-giao-thong-huyet-mach-2287.html",
         "wordCount": 790,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797937359885",
-        "timestamp": "2026-12-22T11:02:39.885Z",
-        "trendTitle": "Đường Vành đai 2,5(Hà Nội): Đoạn vỉa hè vừa được làm xong đã bị đục lên cải tạo",
-        "generatedTitle": "Đường Vành đai 2,5(Hà Nội): Đoạn vỉa hè vừa được làm xong đã bị đục lên cải tạo: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/duong-vanh-dai-2-5-ha-noi-doan-via-he-vua-duoc-lam-xong-da-bi-duc-len-cai-tao-6269.html",
-        "wordCount": 797,
-        "trendScore": 82,
         "status": "published"
       }
     ]
