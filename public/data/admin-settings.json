@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-28T13:49:11.483Z",
-    "autoPublishedCount": 295,
+    "lastRunAt": "2026-12-28T23:02:25.271Z",
+    "autoPublishedCount": 296,
     "logs": [
+      {
+        "id": "news-log-1798498945271",
+        "timestamp": "2026-12-28T23:02:25.271Z",
+        "trendTitle": "Metro thành ‘xương sống’ cho giao thông công cộng TP HCM ra sao",
+        "generatedTitle": "Metro thành ‘xương sống’ cho giao thông công cộng TP HCM ra sao: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/metro-thanh-xuong-song-cho-giao-thong-cong-cong-tp-hcm-ra-sao-5309.html",
+        "wordCount": 801,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798465751483",
         "timestamp": "2026-12-28T13:49:11.483Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/bui-mu-mit-duong-sa-ngon-ngang-tai-cac-cong-truong-giao-thong-o-ha-noi-8849.html",
         "wordCount": 803,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797980549019",
-        "timestamp": "2026-12-22T23:02:29.019Z",
-        "trendTitle": "Ít người biết cây cầu hơn 13.600 tỷ đồng tại Hà Nội được xây bằng công nghệ hiện đại: Hàng loạt cọc thép khổng lồ cắm sâu 38m dưới lòng sông, dựng 5 trụ tháp cao tương đương toà nhà 37 tầng",
-        "generatedTitle": "Ít người biết cây cầu hơn 13.600 tỷ đồng tại Hà Nội được xây bằng công nghệ hiện đại: Hàng loạt cọc thép khổng lồ cắm sâu 38m dưới lòng sông, dựng 5 trụ tháp cao tương đương toà nhà 37 tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/it-nguoi-biet-cay-cau-hon-13-600-ty-dong-tai-ha-noi-duoc-xay-bang-cong-nghe-hien-dai-hang-loat-coc-thep-khong-lo-cam-sau-38m-duoi-long-song-dung-5-tru-thap-cao-tuong-duong-toa-nha-37-tang-3815.html",
-        "wordCount": 841,
-        "trendScore": 85,
         "status": "published"
       }
     ]
