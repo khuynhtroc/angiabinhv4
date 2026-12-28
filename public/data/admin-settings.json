@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-27T23:02:08.983Z",
-    "autoPublishedCount": 291,
+    "lastRunAt": "2026-12-28T02:33:00.023Z",
+    "autoPublishedCount": 292,
     "logs": [
+      {
+        "id": "news-log-1798425180023",
+        "timestamp": "2026-12-28T02:33:00.023Z",
+        "trendTitle": "Sở Xây dựng TPHCM lý giải việc vỉa hè còn đẹp vẫn bị đào lên thay gạch",
+        "generatedTitle": "Sở Xây dựng TPHCM lý giải việc vỉa hè còn đẹp vẫn bị đào lên thay gạch: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/so-xay-dung-tphcm-ly-giai-viec-via-he-con-dep-van-bi-dao-len-thay-gach-1371.html",
+        "wordCount": 807,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798412528983",
         "timestamp": "2026-12-27T23:02:08.983Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Không còn cái tên FLC Faros...doanh nghiệp của ông Trịnh Văn Quyết nhắm thẳng vào lĩnh hạ tầng giao thông: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/khong-con-cai-ten-flc-faros-doanh-nghiep-cua-ong-trinh-van-quyet-nham-thang-vao-linh-ha-tang-giao-thong-7678.html",
         "wordCount": 775,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797910721383",
-        "timestamp": "2026-12-22T03:38:41.383Z",
-        "trendTitle": "Thành phố đáng sống bậc nhất Việt Nam dự kiến xây 2 nút giao khác mức tại cửa ngõ sân bay và phía Tây cầu Rồng, có thêm 2 công viên kết hợp bãi đỗ xe ngầm",
-        "generatedTitle": "Thành phố đáng sống bậc nhất Việt Nam dự kiến xây 2 nút giao khác mức tại cửa ngõ sân bay và phía Tây cầu Rồng, có thêm 2 công viên kết hợp bãi đỗ xe ngầm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/thanh-pho-dang-song-bac-nhat-viet-nam-du-kien-xay-2-nut-giao-khac-muc-tai-cua-ngo-san-bay-va-phia-tay-cau-rong-co-them-2-cong-vien-ket-hop-bai-do-xe-ngam-8597.html",
-        "wordCount": 821,
         "trendScore": 82,
         "status": "published"
       }
