@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-29T05:02:20.306Z",
-    "autoPublishedCount": 298,
+    "lastRunAt": "2026-12-29T11:02:28.655Z",
+    "autoPublishedCount": 299,
     "logs": [
+      {
+        "id": "news-log-1798542148655",
+        "timestamp": "2026-12-29T11:02:28.655Z",
+        "trendTitle": "Hạ tầng mở rộng không gian phát triển đô thị Vinh",
+        "generatedTitle": "Hạ tầng mở rộng không gian phát triển đô thị Vinh: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ha-tang-mo-rong-khong-gian-phat-trien-do-thi-vinh-1486.html",
+        "wordCount": 795,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798520540306",
         "timestamp": "2026-12-29T05:02:20.306Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Diễn biến mới nhất về tuyến đường rộng 90m do Vingroup của tỷ phú Phạm Nhật Vượng đầu tư tại thành phố giàu nhất miền Bắc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/dien-bien-moi-nhat-ve-tuyen-duong-rong-90m-do-vingroup-cua-ty-phu-pham-nhat-vuong-dau-tu-tai-thanh-pho-giau-nhat-mien-bac-9855.html",
         "wordCount": 822,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798023736440",
-        "timestamp": "2026-12-23T11:02:16.440Z",
-        "trendTitle": "Hà Nội rào chắn 1,25 km đường Cổ Linh, hạn chế xe tải lớn và xe khách ban ngày",
-        "generatedTitle": "Hà Nội rào chắn 1,25 km đường Cổ Linh, hạn chế xe tải lớn và xe khách ban ngày: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-rao-chan-1-25-km-duong-co-linh-han-che-xe-tai-lon-va-xe-khach-ban-ngay-5472.html",
-        "wordCount": 825,
         "trendScore": 82,
         "status": "published"
       }
