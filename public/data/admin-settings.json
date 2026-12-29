@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-29T11:02:28.655Z",
-    "autoPublishedCount": 299,
+    "lastRunAt": "2026-12-29T13:14:51.590Z",
+    "autoPublishedCount": 300,
     "logs": [
+      {
+        "id": "news-log-1798550091590",
+        "timestamp": "2026-12-29T13:14:51.590Z",
+        "trendTitle": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
+        "generatedTitle": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/xe-tai-chen-oto-5-cho-tren-cao-toc-tp-hcm---trung-luong-4046.html",
+        "wordCount": 784,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798542148655",
         "timestamp": "2026-12-29T11:02:28.655Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dien-bien-moi-nhat-ve-cau-day-vang-rong-nhat-hai-phong-so-huu-tru-thap-cao-bang-toa-nha-40-tang-nam-sat-vach-du-an-hon-2-ty-usd-cua-vingroup-9417.html",
         "wordCount": 802,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798027040098",
-        "timestamp": "2026-12-23T11:57:20.098Z",
-        "trendTitle": "Diễn biến mới nhất về tuyến đường rộng 90m do Vingroup của tỷ phú Phạm Nhật Vượng đầu tư tại thành phố giàu nhất miền Bắc",
-        "generatedTitle": "Diễn biến mới nhất về tuyến đường rộng 90m do Vingroup của tỷ phú Phạm Nhật Vượng đầu tư tại thành phố giàu nhất miền Bắc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dien-bien-moi-nhat-ve-tuyen-duong-rong-90m-do-vingroup-cua-ty-phu-pham-nhat-vuong-dau-tu-tai-thanh-pho-giau-nhat-mien-bac-9855.html",
-        "wordCount": 822,
-        "trendScore": 82,
         "status": "published"
       }
     ]
