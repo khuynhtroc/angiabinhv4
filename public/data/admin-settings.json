@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-28T23:02:25.271Z",
-    "autoPublishedCount": 296,
+    "lastRunAt": "2026-12-29T04:31:43.211Z",
+    "autoPublishedCount": 297,
     "logs": [
+      {
+        "id": "news-log-1798518703211",
+        "timestamp": "2026-12-29T04:31:43.211Z",
+        "trendTitle": "Huy động 1.405 đốt dầm bê tông, hơn 1.100 cọc ống thép để xây dựng cây cầu vượt biển dài nhất Việt Nam, vốn đầu tư gần 11.850 tỷ đồng",
+        "generatedTitle": "Huy động 1.405 đốt dầm bê tông, hơn 1.100 cọc ống thép để xây dựng cây cầu vượt biển dài nhất Việt Nam, vốn đầu tư gần 11.850 tỷ đồng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/huy-dong-1-405-dot-dam-be-tong-hon-1-100-coc-ong-thep-de-xay-dung-cay-cau-vuot-bien-dai-nhat-viet-nam-von-dau-tu-gan-11-850-ty-dong-2965.html",
+        "wordCount": 789,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798498945271",
         "timestamp": "2026-12-28T23:02:25.271Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/qua-nhanh-nha-ga-hinh-phuong-hoang-lua-tai-san-bay-58-000-ty-dong-da-hoan-thanh-mai-thep-33-000-tan-lap-9-500-tam-kinh-chuan-bi-thu-nghiem-chuyen-bay-ky-thuat-1071.html",
         "wordCount": 814,
-        "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1797994872662",
-        "timestamp": "2026-12-23T03:01:12.662Z",
-        "trendTitle": "Bụi mù mịt, đường sá ngổn ngang tại các công trường giao thông ở Hà Nội",
-        "generatedTitle": "Bụi mù mịt, đường sá ngổn ngang tại các công trường giao thông ở Hà Nội: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/bui-mu-mit-duong-sa-ngon-ngang-tai-cac-cong-truong-giao-thong-o-ha-noi-8849.html",
-        "wordCount": 803,
         "trendScore": 92,
         "status": "published"
       }
