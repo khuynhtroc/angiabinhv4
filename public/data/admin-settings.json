@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-29T04:31:43.211Z",
-    "autoPublishedCount": 297,
+    "lastRunAt": "2026-12-29T05:02:20.306Z",
+    "autoPublishedCount": 298,
     "logs": [
+      {
+        "id": "news-log-1798520540306",
+        "timestamp": "2026-12-29T05:02:20.306Z",
+        "trendTitle": "Việt Nam chuẩn bị xây hầm vượt biển gần 4km đầu tiên: Những đốt hầm bê tông sẽ được kéo ra biển rồi đánh chìm, công nghệ từng tạo kỳ tích tại hầm vượt sông lớn nhất ASEAN được áp dụng",
+        "generatedTitle": "Việt Nam chuẩn bị xây hầm vượt biển gần 4km đầu tiên: Những đốt hầm bê tông sẽ được kéo ra biển rồi đánh chìm, công nghệ từng tạo kỳ tích tại hầm vượt sông lớn nhất ASEAN được áp dụng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/viet-nam-chuan-bi-xay-ham-vuot-bien-gan-4km-dau-tien-nhung-dot-ham-be-tong-se-duoc-keo-ra-bien-roi-danh-chim-cong-nghe-tung-tao-ky-tich-tai-ham-vuot-song-lon-nhat-asean-duoc-ap-dung-5261.html",
+        "wordCount": 808,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798518703211",
         "timestamp": "2026-12-29T04:31:43.211Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-rao-chan-1-25-km-duong-co-linh-han-che-xe-tai-lon-va-xe-khach-ban-ngay-5472.html",
         "wordCount": 825,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798002158602",
-        "timestamp": "2026-12-23T05:02:38.602Z",
-        "trendTitle": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật",
-        "generatedTitle": "Quá nhanh: Nhà ga hình Phượng hoàng lửa tại sân bay 58.000 tỷ đồng đã hoàn thành mái thép 33.000 tấn, lắp 9.500 tấm kính, chuẩn bị thử nghiệm chuyến bay kỹ thuật: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/qua-nhanh-nha-ga-hinh-phuong-hoang-lua-tai-san-bay-58-000-ty-dong-da-hoan-thanh-mai-thep-33-000-tan-lap-9-500-tam-kinh-chuan-bi-thu-nghiem-chuyen-bay-ky-thuat-1071.html",
-        "wordCount": 814,
-        "trendScore": 92,
         "status": "published"
       }
     ]
