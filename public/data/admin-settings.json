@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-29T13:14:51.590Z",
-    "autoPublishedCount": 300,
+    "lastRunAt": "2026-12-29T23:02:27.307Z",
+    "autoPublishedCount": 301,
     "logs": [
+      {
+        "id": "news-log-1798585347307",
+        "timestamp": "2026-12-29T23:02:27.307Z",
+        "trendTitle": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
+        "generatedTitle": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tau-hoi-nuoc-66-tuoi-truoc-ngay-don-khach-tro-lai-8087.html",
+        "wordCount": 780,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1798550091590",
         "timestamp": "2026-12-29T13:14:51.590Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/phe-duyet-phuong-an-to-chuc-giao-thong-cao-toc-cao-bo-mai-son-sau-mo-rong-6-lan-xe-6558.html",
         "wordCount": 828,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798066944546",
-        "timestamp": "2026-12-23T23:02:24.546Z",
-        "trendTitle": "Diễn biến mới nhất về cầu dây văng rộng nhất Hải Phòng, sở hữu trụ tháp cao bằng tòa nhà 40 tầng, nằm sát vách dự án hơn 2 tỷ USD của Vingroup",
-        "generatedTitle": "Diễn biến mới nhất về cầu dây văng rộng nhất Hải Phòng, sở hữu trụ tháp cao bằng tòa nhà 40 tầng, nằm sát vách dự án hơn 2 tỷ USD của Vingroup: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dien-bien-moi-nhat-ve-cau-day-vang-rong-nhat-hai-phong-so-huu-tru-thap-cao-bang-toa-nha-40-tang-nam-sat-vach-du-an-hon-2-ty-usd-cua-vingroup-9417.html",
-        "wordCount": 802,
-        "trendScore": 75,
         "status": "published"
       }
     ]
