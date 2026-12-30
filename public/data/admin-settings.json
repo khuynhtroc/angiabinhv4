@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-30T05:02:00.040Z",
-    "autoPublishedCount": 303,
+    "lastRunAt": "2026-12-30T11:02:30.985Z",
+    "autoPublishedCount": 304,
     "logs": [
+      {
+        "id": "news-log-1798628550985",
+        "timestamp": "2026-12-30T11:02:30.985Z",
+        "trendTitle": "Vị trí dự kiến ga metro S2.25 có hai lối lên xuống trên đường Nguyễn Trãi",
+        "generatedTitle": "Vị trí dự kiến ga metro S2.25 có hai lối lên xuống trên đường Nguyễn Trãi: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/vi-tri-du-kien-ga-metro-s2-25-co-hai-loi-len-xuong-tren-duong-nguyen-trai-3240.html",
+        "wordCount": 801,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798606920040",
         "timestamp": "2026-12-30T05:02:00.040Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/tinh-duoc-loat-ong-lon-vingroup-t-t-tap-doan-trump-tim-den-dau-tu-sap-co-tuyen-duong-rong-gap-hon-2-lan-duong-bang-san-bay-chay-xuyen-khu-do-thi-ecopark-5350.html",
         "wordCount": 831,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798110150824",
-        "timestamp": "2026-12-24T11:02:30.824Z",
-        "trendTitle": "3 ông lớn Vingroup, Sun Group, Sunshine Group đồng loạt kích hoạt cuộc chơi lớn: Người nhắm siêu đô thị 1,2 triệu tỷ, người đặt cược vào Phú Quốc, người hút 2 tỷ USD vốn ngoại",
-        "generatedTitle": "3 ông lớn Vingroup, Sun Group, Sunshine Group đồng loạt kích hoạt cuộc chơi lớn: Người nhắm siêu đô thị 1,2 triệu tỷ, người đặt cược vào Phú Quốc, người hút 2 tỷ USD vốn ngoại: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/3-ong-lon-vingroup-sun-group-sunshine-group-dong-loat-kich-hoat-cuoc-choi-lon-nguoi-nham-sieu-do-thi-1-2-trieu-ty-nguoi-dat-cuoc-vao-phu-quoc-nguoi-hut-2-ty-usd-von-ngoai-7409.html",
-        "wordCount": 820,
-        "trendScore": 92,
         "status": "published"
       }
     ]
