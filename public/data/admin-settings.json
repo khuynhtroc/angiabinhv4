@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-30T03:10:48.082Z",
-    "autoPublishedCount": 302,
+    "lastRunAt": "2026-12-30T05:02:00.040Z",
+    "autoPublishedCount": 303,
     "logs": [
+      {
+        "id": "news-log-1798606920040",
+        "timestamp": "2026-12-30T05:02:00.040Z",
+        "trendTitle": "Diễn biến mới tại siêu dự án hơn 75.000 tỷ đồng cải tạo dòng sông ô nhiễm bậc nhất Thủ đô, do Geleximco của đại gia Vũ Văn Tiền đầu tư",
+        "generatedTitle": "Diễn biến mới tại siêu dự án hơn 75.000 tỷ đồng cải tạo dòng sông ô nhiễm bậc nhất Thủ đô, do Geleximco của đại gia Vũ Văn Tiền đầu tư: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dien-bien-moi-tai-sieu-du-an-hon-75-000-ty-dong-cai-tao-dong-song-o-nhiem-bac-nhat-thu-do-do-geleximco-cua-dai-gia-vu-van-tien-dau-tu-5814.html",
+        "wordCount": 816,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798600248082",
         "timestamp": "2026-12-30T03:10:48.082Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/3-ong-lon-vingroup-sun-group-sunshine-group-dong-loat-kich-hoat-cuoc-choi-lon-nguoi-nham-sieu-do-thi-1-2-trieu-ty-nguoi-dat-cuoc-vao-phu-quoc-nguoi-hut-2-ty-usd-von-ngoai-7409.html",
         "wordCount": 820,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798088519874",
-        "timestamp": "2026-12-24T05:01:59.874Z",
-        "trendTitle": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí đến ngày 1-6-2027",
-        "generatedTitle": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí đến ngày 1-6-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cao-toc-dien-chau---bai-vot-lui-thoi-diem-tang-phi-den-ngay-1-6-2027-7005.html",
-        "wordCount": 821,
-        "trendScore": 82,
         "status": "published"
       }
     ]
