@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-30T12:27:48.258Z",
-    "autoPublishedCount": 305,
+    "lastRunAt": "2026-12-30T23:02:11.038Z",
+    "autoPublishedCount": 306,
     "logs": [
+      {
+        "id": "news-log-1798671731038",
+        "timestamp": "2026-12-30T23:02:11.038Z",
+        "trendTitle": "Gia Lai: Tháng 1/2027 sẽ hoàn thiện thủ tục cấp mỏ thi công cao tốc Quy Nhơn - Pleiku",
+        "generatedTitle": "Gia Lai: Tháng 1/2027 sẽ hoàn thiện thủ tục cấp mỏ thi công cao tốc Quy Nhơn - Pleiku: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/gia-lai-thang-1-2027-se-hoan-thien-thu-tuc-cap-mo-thi-cong-cao-toc-quy-nhon---pleiku-4208.html",
+        "wordCount": 809,
+        "trendScore": 81,
+        "status": "published"
+      },
       {
         "id": "news-log-1798633668258",
         "timestamp": "2026-12-30T12:27:48.258Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/san-xuat-gach-tu-rac-thai-nhua-1859.html",
         "wordCount": 788,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798153348790",
-        "timestamp": "2026-12-24T23:02:28.790Z",
-        "trendTitle": "Việt Nam dựng con rồng thép dài 568m, nặng gần 9.000 tấn giữa sông Hàn: Kỹ sư dùng thiết bị nâng 200 tấn để lắp vòm thép",
-        "generatedTitle": "Việt Nam dựng con rồng thép dài 568m, nặng gần 9.000 tấn giữa sông Hàn: Kỹ sư dùng thiết bị nâng 200 tấn để lắp vòm thép: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/viet-nam-dung-con-rong-thep-dai-568m-nang-gan-9-000-tan-giua-song-han-ky-su-dung-thiet-bi-nang-200-tan-de-lap-vom-thep-4295.html",
-        "wordCount": 795,
-        "trendScore": 85,
         "status": "published"
       }
     ]
