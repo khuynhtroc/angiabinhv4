@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-30T11:02:30.985Z",
-    "autoPublishedCount": 304,
+    "lastRunAt": "2026-12-30T12:27:48.258Z",
+    "autoPublishedCount": 305,
     "logs": [
+      {
+        "id": "news-log-1798633668258",
+        "timestamp": "2026-12-30T12:27:48.258Z",
+        "trendTitle": "Vingroup huy động 6.000 người cùng hàng trăm máy móc thi công tuyến đường rộng 90m kết nối trung tâm Hà Nội tới đại đô thị hơn 9.100 ha sở hữu sân vận động lớn nhất thế giới",
+        "generatedTitle": "Vingroup huy động 6.000 người cùng hàng trăm máy móc thi công tuyến đường rộng 90m kết nối trung tâm Hà Nội tới đại đô thị hơn 9.100 ha sở hữu sân vận động lớn nhất thế giới: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/vingroup-huy-dong-6-000-nguoi-cung-hang-tram-may-moc-thi-cong-tuyen-duong-rong-90m-ket-noi-trung-tam-ha-noi-toi-dai-do-thi-hon-9-100-ha-so-huu-san-van-dong-lon-nhat-the-gioi-6901.html",
+        "wordCount": 800,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798628550985",
         "timestamp": "2026-12-30T11:02:30.985Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/viet-nam-dung-con-rong-thep-dai-568m-nang-gan-9-000-tan-giua-song-han-ky-su-dung-thiet-bi-nang-200-tan-de-lap-vom-thep-4295.html",
         "wordCount": 795,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798113728155",
-        "timestamp": "2026-12-24T12:02:08.155Z",
-        "trendTitle": "Tỉnh được loạt “ông lớn” Vingroup, T&T, Tập đoàn Trump tìm đến đầu tư: Sắp có tuyến đường rộng gấp hơn 2 lần đường băng sân bay, chạy xuyên khu đô thị Ecopark",
-        "generatedTitle": "Tỉnh được loạt “ông lớn” Vingroup, T&T, Tập đoàn Trump tìm đến đầu tư: Sắp có tuyến đường rộng gấp hơn 2 lần đường băng sân bay, chạy xuyên khu đô thị Ecopark: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/tinh-duoc-loat-ong-lon-vingroup-t-t-tap-doan-trump-tim-den-dau-tu-sap-co-tuyen-duong-rong-gap-hon-2-lan-duong-bang-san-bay-chay-xuyen-khu-do-thi-ecopark-5350.html",
-        "wordCount": 831,
-        "trendScore": 82,
         "status": "published"
       }
     ]
