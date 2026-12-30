@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-29T23:02:27.307Z",
-    "autoPublishedCount": 301,
+    "lastRunAt": "2026-12-30T03:10:48.082Z",
+    "autoPublishedCount": 302,
     "logs": [
+      {
+        "id": "news-log-1798600248082",
+        "timestamp": "2026-12-30T03:10:48.082Z",
+        "trendTitle": "Metro xuyên rừng ngập mặn Cần Giờ sau một năm thi công",
+        "generatedTitle": "Metro xuyên rừng ngập mặn Cần Giờ sau một năm thi công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/metro-xuyen-rung-ngap-man-can-gio-sau-mot-nam-thi-cong-6774.html",
+        "wordCount": 780,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1798585347307",
         "timestamp": "2026-12-29T23:02:27.307Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí đến ngày 1-6-2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/cao-toc-dien-chau---bai-vot-lui-thoi-diem-tang-phi-den-ngay-1-6-2027-7005.html",
         "wordCount": 821,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798081170335",
-        "timestamp": "2026-12-24T02:59:30.335Z",
-        "trendTitle": "Phê duyệt phương án tổ chức giao thông cao tốc Cao Bồ-Mai Sơn sau mở rộng 6 làn xe",
-        "generatedTitle": "Phê duyệt phương án tổ chức giao thông cao tốc Cao Bồ-Mai Sơn sau mở rộng 6 làn xe: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/phe-duyet-phuong-an-to-chuc-giao-thong-cao-toc-cao-bo-mai-son-sau-mo-rong-6-lan-xe-6558.html",
-        "wordCount": 828,
         "trendScore": 82,
         "status": "published"
       }
