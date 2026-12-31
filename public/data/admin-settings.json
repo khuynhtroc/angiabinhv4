@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-31T05:02:43.693Z",
-    "autoPublishedCount": 308,
+    "lastRunAt": "2026-12-31T11:02:08.496Z",
+    "autoPublishedCount": 309,
     "logs": [
+      {
+        "id": "news-log-1798714928496",
+        "timestamp": "2026-12-31T11:02:08.496Z",
+        "trendTitle": "Công nghệ Nhật Bản lần đầu được ứng dụng tại cây cầu “khó làm và chưa từng có trên thế giới”, doanh nghiệp Việt đảm nhận thi công",
+        "generatedTitle": "Công nghệ Nhật Bản lần đầu được ứng dụng tại cây cầu “khó làm và chưa từng có trên thế giới”, doanh nghiệp Việt đảm nhận thi công: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/cong-nghe-nhat-ban-lan-dau-duoc-ung-dung-tai-cay-cau-kho-lam-va-chua-tung-co-tren-the-gioi-doanh-nghiep-viet-dam-nhan-thi-cong-1366.html",
+        "wordCount": 825,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798693363693",
         "timestamp": "2026-12-31T05:02:43.693Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/lao-cai-khanh-thanh-duong-noi-hon-600-ty-dong-voi-cao-toc-2168.html",
         "wordCount": 797,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798196537799",
-        "timestamp": "2026-12-25T11:02:17.799Z",
-        "trendTitle": "Siết an toàn thi công trạm dừng nghỉ trên cao tốc Cam Lộ - La Sơn",
-        "generatedTitle": "Siết an toàn thi công trạm dừng nghỉ trên cao tốc Cam Lộ - La Sơn: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/siet-an-toan-thi-cong-tram-dung-nghi-tren-cao-toc-cam-lo---la-son-5649.html",
-        "wordCount": 809,
-        "trendScore": 88,
         "status": "published"
       }
     ]
