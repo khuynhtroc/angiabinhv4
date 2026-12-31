@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-31T11:02:08.496Z",
-    "autoPublishedCount": 309,
+    "lastRunAt": "2026-12-31T12:50:03.467Z",
+    "autoPublishedCount": 310,
     "logs": [
+      {
+        "id": "news-log-1798721403467",
+        "timestamp": "2026-12-31T12:50:03.467Z",
+        "trendTitle": "Ngày cuối năm, công trường nút giao Võ Văn Kiệt rộn ràng thảm nhựa",
+        "generatedTitle": "Ngày cuối năm, công trường nút giao Võ Văn Kiệt rộn ràng thảm nhựa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/ngay-cuoi-nam-cong-truong-nut-giao-vo-van-kiet-ron-rang-tham-nhua-1413.html",
+        "wordCount": 802,
+        "trendScore": 88,
+        "status": "published"
+      },
       {
         "id": "news-log-1798714928496",
         "timestamp": "2026-12-31T11:02:08.496Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/nha-vuon-130-m2-lay-cam-hung-tu-lo-nung-gach-0340.html",
         "wordCount": 782,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798199644342",
-        "timestamp": "2026-12-25T11:54:04.342Z",
-        "trendTitle": "Lào Cai khánh thành đường nối hơn 600 tỷ đồng với cao tốc",
-        "generatedTitle": "Lào Cai khánh thành đường nối hơn 600 tỷ đồng với cao tốc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/lao-cai-khanh-thanh-duong-noi-hon-600-ty-dong-voi-cao-toc-2168.html",
-        "wordCount": 797,
-        "trendScore": 82,
         "status": "published"
       }
     ]
