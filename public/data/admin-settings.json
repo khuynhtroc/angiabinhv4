@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-31T12:50:03.467Z",
-    "autoPublishedCount": 310,
+    "lastRunAt": "2026-12-31T23:02:11.057Z",
+    "autoPublishedCount": 311,
     "logs": [
+      {
+        "id": "news-log-1798758131057",
+        "timestamp": "2026-12-31T23:02:11.057Z",
+        "trendTitle": "Nhìn lại xu hướng nội thất nổi bật năm 2026",
+        "generatedTitle": "Nhìn lại xu hướng nội thất nổi bật năm 2026: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nhin-lai-xu-huong-noi-that-noi-bat-nam-2026-3377.html",
+        "wordCount": 775,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798721403467",
         "timestamp": "2026-12-31T12:50:03.467Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/cay-cau-hinh-hoa-doc-dao-o-ha-noi-truoc-ngay-thong-xe-1425.html",
         "wordCount": 807,
         "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798239760288",
-        "timestamp": "2026-12-25T23:02:40.288Z",
-        "trendTitle": "Nhà vườn 130 m2 lấy cảm hứng từ lò nung gạch",
-        "generatedTitle": "Nhà vườn 130 m2 lấy cảm hứng từ lò nung gạch: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/nha-vuon-130-m2-lay-cam-hung-tu-lo-nung-gach-0340.html",
-        "wordCount": 782,
-        "trendScore": 85,
         "status": "published"
       }
     ]
