@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-30T23:02:11.038Z",
-    "autoPublishedCount": 306,
+    "lastRunAt": "2026-12-31T03:16:40.055Z",
+    "autoPublishedCount": 307,
     "logs": [
+      {
+        "id": "news-log-1798687000055",
+        "timestamp": "2026-12-31T03:16:40.055Z",
+        "trendTitle": "Bịt mũi qua đường Vành đai 2,5 những ngày cuối năm",
+        "generatedTitle": "Bịt mũi qua đường Vành đai 2,5 những ngày cuối năm: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/bit-mui-qua-duong-vanh-dai-2-5-nhung-ngay-cuoi-nam-5942.html",
+        "wordCount": 802,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798671731038",
         "timestamp": "2026-12-30T23:02:11.038Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Chưa từng có: Khách sạn 1,1 tỷ USD cao 160m có 3 khoảng rỗng khổng lồ xuyên tòa nhà, tiêu tốn hơn 28.000 tấn thép, do kiến trúc sư lừng danh thế giới thiết kế: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/chua-tung-co-khach-san-1-1-ty-usd-cao-160m-co-3-khoang-rong-khong-lo-xuyen-toa-nha-tieu-ton-hon-28-000-tan-thep-do-kien-truc-su-lung-danh-the-gioi-thiet-ke-9874.html",
         "wordCount": 814,
-        "trendScore": 92,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798167154672",
-        "timestamp": "2026-12-25T02:52:34.672Z",
-        "trendTitle": "Sản xuất gạch từ rác thải nhựa",
-        "generatedTitle": "Sản xuất gạch từ rác thải nhựa: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/san-xuat-gach-tu-rac-thai-nhua-1859.html",
-        "wordCount": 788,
         "trendScore": 92,
         "status": "published"
       }
