@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2026-12-31T23:02:11.057Z",
-    "autoPublishedCount": 311,
+    "lastRunAt": "2027-01-01T03:26:44.208Z",
+    "autoPublishedCount": 312,
     "logs": [
+      {
+        "id": "news-log-1798774004208",
+        "timestamp": "2027-01-01T03:26:44.208Z",
+        "trendTitle": "Sun Group đang xây công trình 58.000 tỷ đồng rộng hơn 50 sân bóng đá: Nhịp vòm lớn nhất của mái thép 33.000 tấn cao ngang tòa nhà 20 tầng, bên trong có dây chuyền công nghệ từ một nước châu Âu",
+        "generatedTitle": "Sun Group đang xây công trình 58.000 tỷ đồng rộng hơn 50 sân bóng đá: Nhịp vòm lớn nhất của mái thép 33.000 tấn cao ngang tòa nhà 20 tầng, bên trong có dây chuyền công nghệ từ một nước châu Âu: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/sun-group-dang-xay-cong-trinh-58-000-ty-dong-rong-hon-50-san-bong-da-nhip-vom-lon-nhat-cua-mai-thep-33-000-tan-cao-ngang-toa-nha-20-tang-ben-trong-co-day-chuyen-cong-nghe-tu-mot-nuoc-chau-au-9723.html",
+        "wordCount": 813,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798758131057",
         "timestamp": "2026-12-31T23:02:11.057Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-tang-toc-thi-cong-ham-chui-gan-750-ty-dong-phan-dau-ve-dich-som-8-thang-0686.html",
         "wordCount": 794,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798253009330",
-        "timestamp": "2026-12-26T02:43:29.330Z",
-        "trendTitle": "Cây cầu hình hoa độc đáo ở Hà Nội trước ngày thông xe",
-        "generatedTitle": "Cây cầu hình hoa độc đáo ở Hà Nội trước ngày thông xe: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cay-cau-hinh-hoa-doc-dao-o-ha-noi-truoc-ngay-thong-xe-1425.html",
-        "wordCount": 807,
-        "trendScore": 92,
         "status": "published"
       }
     ]
