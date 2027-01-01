@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-01T03:26:44.208Z",
-    "autoPublishedCount": 312,
+    "lastRunAt": "2027-01-01T05:02:13.490Z",
+    "autoPublishedCount": 313,
     "logs": [
+      {
+        "id": "news-log-1798779733490",
+        "timestamp": "2027-01-01T05:02:13.490Z",
+        "trendTitle": "Trung Quốc xây siêu cầu vượt biển dài 55 km, dùng khoảng 400.000 tấn thép đủ dựng 60 tháp Eiffel, đóng 120 trụ thép khổng lồ nặng tương đương máy bay Airbus A380 xuống đáy biển",
+        "generatedTitle": "Trung Quốc xây siêu cầu vượt biển dài 55 km, dùng khoảng 400.000 tấn thép đủ dựng 60 tháp Eiffel, đóng 120 trụ thép khổng lồ nặng tương đương máy bay Airbus A380 xuống đáy biển: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/trung-quoc-xay-sieu-cau-vuot-bien-dai-55-km-dung-khoang-400-000-tan-thep-du-dung-60-thap-eiffel-dong-120-tru-thep-khong-lo-nang-tuong-duong-may-bay-airbus-a380-xuong-day-bien-4184.html",
+        "wordCount": 827,
+        "trendScore": 92,
+        "status": "published"
+      },
       {
         "id": "news-log-1798774004208",
         "timestamp": "2027-01-01T03:26:44.208Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/can-cau-do-ra-duong-de-nguoi-di-xe-may-o-tp-hcm-9683.html",
         "wordCount": 787,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798261334175",
-        "timestamp": "2026-12-26T05:02:14.175Z",
-        "trendTitle": "Hà Nội tăng tốc thi công hầm chui gần 750 tỷ đồng, phấn đấu về đích sớm 8 tháng",
-        "generatedTitle": "Hà Nội tăng tốc thi công hầm chui gần 750 tỷ đồng, phấn đấu về đích sớm 8 tháng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-tang-toc-thi-cong-ham-chui-gan-750-ty-dong-phan-dau-ve-dich-som-8-thang-0686.html",
-        "wordCount": 794,
-        "trendScore": 82,
         "status": "published"
       }
     ]
