@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-01T11:02:25.943Z",
-    "autoPublishedCount": 314,
+    "lastRunAt": "2027-01-01T13:20:21.601Z",
+    "autoPublishedCount": 315,
     "logs": [
+      {
+        "id": "news-log-1798809621601",
+        "timestamp": "2027-01-01T13:20:21.601Z",
+        "trendTitle": "Loạt ôtô bị ném đá trên cao tốc Cần Thơ - Cà Mau",
+        "generatedTitle": "Loạt ôtô bị ném đá trên cao tốc Cần Thơ - Cà Mau: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/loat-oto-bi-nem-da-tren-cao-toc-can-tho---ca-mau-7812.html",
+        "wordCount": 784,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798801345943",
         "timestamp": "2027-01-01T11:02:25.943Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/cong-trinh-cao-hon-170m-o-thu-thiem-dang-duoc-xay-dung-voi-thiet-ke-4-toa-thap-noi-voi-nhau-bang-9-cay-cau-thep-tren-cao-do-sun-group-dau-tu-7634.html",
         "wordCount": 804,
         "trendScore": 85,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798284219003",
-        "timestamp": "2026-12-26T11:23:39.003Z",
-        "trendTitle": "Dòng xe nối dài ở cửa ngõ Hà Nội những ngày cận Tết",
-        "generatedTitle": "Dòng xe nối dài ở cửa ngõ Hà Nội những ngày cận Tết: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dong-xe-noi-dai-o-cua-ngo-ha-noi-nhung-ngay-can-tet-2889.html",
-        "wordCount": 790,
-        "trendScore": 78,
         "status": "published"
       }
     ]
