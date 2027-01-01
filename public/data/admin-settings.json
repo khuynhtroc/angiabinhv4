@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-01T05:02:13.490Z",
-    "autoPublishedCount": 313,
+    "lastRunAt": "2027-01-01T11:02:25.943Z",
+    "autoPublishedCount": 314,
     "logs": [
+      {
+        "id": "news-log-1798801345943",
+        "timestamp": "2027-01-01T11:02:25.943Z",
+        "trendTitle": "Ít ai biết, đứng sau thi công mái che nặng 40.000 tấn của sân vận động lớn nhất thế giới là doanh nghiệp Việt từng góp mặt ở 2 sân vận động phục vụ World Cup 2022",
+        "generatedTitle": "Ít ai biết, đứng sau thi công mái che nặng 40.000 tấn của sân vận động lớn nhất thế giới là doanh nghiệp Việt từng góp mặt ở 2 sân vận động phục vụ World Cup 2022: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/it-ai-biet-dung-sau-thi-cong-mai-che-nang-40-000-tan-cua-san-van-dong-lon-nhat-the-gioi-la-doanh-nghiep-viet-tung-gop-mat-o-2-san-van-dong-phuc-vu-world-cup-2022-9979.html",
+        "wordCount": 816,
+        "trendScore": 85,
+        "status": "published"
+      },
       {
         "id": "news-log-1798779733490",
         "timestamp": "2027-01-01T05:02:13.490Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dong-xe-noi-dai-o-cua-ngo-ha-noi-nhung-ngay-can-tet-2889.html",
         "wordCount": 790,
         "trendScore": 78,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798282941716",
-        "timestamp": "2026-12-26T11:02:21.716Z",
-        "trendTitle": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM",
-        "generatedTitle": "Cần cẩu đổ ra đường, đè người đi xe máy ở TP HCM: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/can-cau-do-ra-duong-de-nguoi-di-xe-may-o-tp-hcm-9683.html",
-        "wordCount": 787,
-        "trendScore": 85,
         "status": "published"
       }
     ]
