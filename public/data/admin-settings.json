@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-01T13:20:21.601Z",
-    "autoPublishedCount": 315,
+    "lastRunAt": "2027-01-01T23:02:34.512Z",
+    "autoPublishedCount": 316,
     "logs": [
+      {
+        "id": "news-log-1798844554512",
+        "timestamp": "2027-01-01T23:02:34.512Z",
+        "trendTitle": "Người đàn ông bị ôtô tông tử vong khi đi nhầm vào cao tốc",
+        "generatedTitle": "Người đàn ông bị ôtô tông tử vong khi đi nhầm vào cao tốc: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/nguoi-dan-ong-bi-oto-tong-tu-vong-khi-di-nham-vao-cao-toc-5728.html",
+        "wordCount": 785,
+        "trendScore": 75,
+        "status": "published"
+      },
       {
         "id": "news-log-1798809621601",
         "timestamp": "2027-01-01T13:20:21.601Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/dieu-kien-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-9410.html",
         "wordCount": 816,
         "trendScore": 72,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798326154948",
-        "timestamp": "2026-12-26T23:02:34.948Z",
-        "trendTitle": "Công trình cao hơn 170m ở Thủ Thiêm đang được xây dựng với thiết kế 4 tòa tháp nối với nhau bằng 9 cây cầu thép trên cao do Sun Group đầu tư",
-        "generatedTitle": "Công trình cao hơn 170m ở Thủ Thiêm đang được xây dựng với thiết kế 4 tòa tháp nối với nhau bằng 9 cây cầu thép trên cao do Sun Group đầu tư: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/cong-trinh-cao-hon-170m-o-thu-thiem-dang-duoc-xay-dung-voi-thiet-ke-4-toa-thap-noi-voi-nhau-bang-9-cay-cau-thep-tren-cao-do-sun-group-dau-tu-7634.html",
-        "wordCount": 804,
-        "trendScore": 85,
         "status": "published"
       }
     ]
