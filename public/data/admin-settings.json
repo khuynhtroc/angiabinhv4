@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-02T03:00:52.286Z",
-    "autoPublishedCount": 317,
+    "lastRunAt": "2027-01-02T05:02:31.700Z",
+    "autoPublishedCount": 318,
     "logs": [
+      {
+        "id": "news-log-1798866151700",
+        "timestamp": "2027-01-02T05:02:31.700Z",
+        "trendTitle": "Đồng Nai đặt mục tiêu 30% xe buýt xanh trong năm 2027",
+        "generatedTitle": "Đồng Nai đặt mục tiêu 30% xe buýt xanh trong năm 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/dong-nai-dat-muc-tieu-30-xe-buyt-xanh-trong-nam-2027-5795.html",
+        "wordCount": 795,
+        "trendScore": 78,
+        "status": "published"
+      },
       {
         "id": "news-log-1798858852286",
         "timestamp": "2027-01-02T03:00:52.286Z",
@@ -377,16 +387,6 @@
         "generatedTitle": "Mở rộng cao tốc Bắc - Nam: Huy động mọi nguồn lực, tạo đột phá hạ tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
         "permalink": "/blog/tin-tuc/mo-rong-cao-toc-bac---nam-huy-dong-moi-nguon-luc-tao-dot-pha-ha-tang-7106.html",
         "wordCount": 812,
-        "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798347732419",
-        "timestamp": "2026-12-27T05:02:12.419Z",
-        "trendTitle": "Hà Nội cấm phương tiện lưu thông trên một đoạn đường Lĩnh Nam từ ngày 27-12",
-        "generatedTitle": "Hà Nội cấm phương tiện lưu thông trên một đoạn đường Lĩnh Nam từ ngày 27-12: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/ha-noi-cam-phuong-tien-luu-thong-tren-mot-doan-duong-linh-nam-tu-ngay-27-12-3992.html",
-        "wordCount": 825,
         "trendScore": 82,
         "status": "published"
       }
