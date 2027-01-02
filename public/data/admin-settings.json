@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-01T23:02:34.512Z",
-    "autoPublishedCount": 316,
+    "lastRunAt": "2027-01-02T03:00:52.286Z",
+    "autoPublishedCount": 317,
     "logs": [
+      {
+        "id": "news-log-1798858852286",
+        "timestamp": "2027-01-02T03:00:52.286Z",
+        "trendTitle": "TPHCM dự kiến khởi công 12 dự án vốn hơn 38.600 tỷ đồng đầu năm mới 2027",
+        "generatedTitle": "TPHCM dự kiến khởi công 12 dự án vốn hơn 38.600 tỷ đồng đầu năm mới 2027: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/tphcm-du-kien-khoi-cong-12-du-an-von-hon-38-600-ty-dong-dau-nam-moi-2027-2756.html",
+        "wordCount": 788,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798844554512",
         "timestamp": "2027-01-01T23:02:34.512Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/ha-noi-cam-phuong-tien-luu-thong-tren-mot-doan-duong-linh-nam-tu-ngay-27-12-3992.html",
         "wordCount": 825,
         "trendScore": 82,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798337317721",
-        "timestamp": "2026-12-27T02:08:37.721Z",
-        "trendTitle": "Điều kiện bồi thường về đất khi Nhà nước thu hồi đất",
-        "generatedTitle": "Điều kiện bồi thường về đất khi Nhà nước thu hồi đất: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/dieu-kien-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-9410.html",
-        "wordCount": 816,
-        "trendScore": 72,
         "status": "published"
       }
     ]
