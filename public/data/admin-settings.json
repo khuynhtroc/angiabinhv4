@@ -87,9 +87,19 @@
   },
   "updatedAt": "2026-10-31T16:44:53.539Z",
   "socialListening": {
-    "lastRunAt": "2027-01-02T05:02:31.700Z",
-    "autoPublishedCount": 318,
+    "lastRunAt": "2027-01-02T11:02:20.323Z",
+    "autoPublishedCount": 319,
     "logs": [
+      {
+        "id": "news-log-1798887740323",
+        "timestamp": "2027-01-02T11:02:20.323Z",
+        "trendTitle": "Huy động tối đa máy móc, nhân lực thi công cao tốc Quy Nhơn - Pleiku",
+        "generatedTitle": "Huy động tối đa máy móc, nhân lực thi công cao tốc Quy Nhơn - Pleiku: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
+        "permalink": "/blog/tin-tuc/huy-dong-toi-da-may-moc-nhan-luc-thi-cong-cao-toc-quy-nhon---pleiku-6161.html",
+        "wordCount": 806,
+        "trendScore": 82,
+        "status": "published"
+      },
       {
         "id": "news-log-1798866151700",
         "timestamp": "2027-01-02T05:02:31.700Z",
@@ -378,16 +388,6 @@
         "permalink": "/blog/tin-tuc/thai-nguyen-thong-xe-cay-cau-hon-800-ty-ket-noi-hai-bo-song-cau-7448.html",
         "wordCount": 811,
         "trendScore": 75,
-        "status": "published"
-      },
-      {
-        "id": "news-log-1798369351205",
-        "timestamp": "2026-12-27T11:02:31.206Z",
-        "trendTitle": "Mở rộng cao tốc Bắc - Nam: Huy động mọi nguồn lực, tạo đột phá hạ tầng",
-        "generatedTitle": "Mở rộng cao tốc Bắc - Nam: Huy động mọi nguồn lực, tạo đột phá hạ tầng: Phân Tích Dưới Góc Nhìn Kỹ Thuật Bê Tông An Gia Bình",
-        "permalink": "/blog/tin-tuc/mo-rong-cao-toc-bac---nam-huy-dong-moi-nguon-luc-tao-dot-pha-ha-tang-7106.html",
-        "wordCount": 812,
-        "trendScore": 82,
         "status": "published"
       }
     ]
